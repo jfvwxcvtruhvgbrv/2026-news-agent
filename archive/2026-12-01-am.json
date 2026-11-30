@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-01",
+  "session": "am",
+  "time": "05:01",
+  "global_picture": {
+    "world_right_now": [
+      "김정은이 시진핑 초청으로 중국 국빈 방문에 나서며 중국이 미·북 대화의 중재자로 부상하고 있다",
+      "스페인 총선에서 극우 복스 연정 참여가 현실화되며 유럽 우파 물결이 임계점을 넘고 있다",
+      "두테르테 ICC 재판이 개시됐으나 무죄 주장과 법정 분노가 엇갈리며 국제 사법의 실효성이 시험대에 올랐다",
+      "에스토니아가 사보타주를 이유로 러시아 국경 검문소를 전면 폐쇄하며 유럽-러시아 단절이 가속되고 있다",
+      "AI 활용 사이버 공격이 영국 정부 연금 시스템을 타격하며 국가 인프라 취약성 경보가 울렸다",
+      "OPEC 내부에서 이라크가 탈퇴·정지를 검토하고 사우디가 부인하는 가운데 카르텔 결속이 균열 조짐을 보이고 있다",
+      "호르무즈 해협에서 세 번째 유조선 기뢰 피격이 주장되며 중동 에너지 물류 위험이 고조되고 있다",
+      "미국이 AI 반도체 수출규제 허점을 차단하고 엔비디아 CEO가 의회 청문회에 소환되며 미중 기술 전쟁이 새 국면에 진입했다",
+      "가자 국제안정화군(ISF) 1월 진입이 가시화됐지만 하마스 반발과 이스라엘 연정 교착이 동시에 진행 중이다",
+      "미국의 HIV 원조 삭감으로 아프리카 예방 서비스가 무너지며 세계 에이즈의 날을 앞두고 보건 위기가 경고됐다"
+    ],
+    "emerging_signals": [
+      "Anthropic이 AI 자기개선 우려로 모델 학습을 지연하고 14일 대기 기간을 도입하며 안전 우선 개발 담론이 산업 표준을 향해 움직이고 있다",
+      "말레이시아 첫 샤리아 준거 비트코인 ETF 출시로 이슬람 금융권의 가상자산 접근이 제도화 단계에 진입했다",
+      "중국이 로봇 핵심 부품 수출통제를 도입하며 미중 기술 패권 경쟁이 반도체를 넘어 물리 로봇으로 확산되고 있다",
+      "니제르 군정이 중국 CNPC 유전을 회수하며 아프리카 사헬 자원 민족주의가 중국 자본에도 적용되기 시작했다",
+      "과테말라 기후 난민 북상이 미국 강제추방 단속과 충돌하며 기후-이민 복합 위기의 구조적 패턴이 선명해지고 있다"
+    ],
+    "structural_trends": [
+      "유럽 전역에서 극우 정당이 주류 연정의 필수 파트너로 자리 잡으며 정치 지형의 무게중심이 우측으로 이동하는 구조적 전환이 진행 중이다",
+      "미국의 AI 반도체 수출규제와 중국의 맞대응 수출통제가 기술 블록 분화를 가속하며 글로벌 공급망 재편이 돌이킬 수 없는 단계로 접어들고 있다",
+      "전직·현직 지도자들이 ICC, ICJ, 국내 법원에서 잇따라 재판을 받으며 국제 사법 책임의 지리적 범위가 역사적으로 확장되고 있다",
+      "AI 활용 사이버 공격이 국가 인프라를 겨냥하기 시작하며 사이버 안보와 AI 거버넌스가 별개 의제에서 단일 의제로 수렴되고 있다",
+      "서아프리카-카나리아, 지중해, 카리브해 등 복수의 이주 경로에서 동시 위기가 발생하며 이주 압력이 단일 지역 문제를 넘어 구조적 글로벌 현상으로 굳어지고 있다"
+    ],
+    "what_changed_today": [
+      "스페인 총선이 완료되며 극우 복스의 연정 참여가 선거 전망에서 실제 협상 의제로 전환됐다",
+      "김정은이 실제로 중국 국경을 넘어 방문을 개시하며 북중 정상회담이 현실이 됐다",
+      "에스토니아가 러시아 국경 검문소를 12월 1일부터 실제로 폐쇄 시행하며 EU-러시아 육로 연결이 한 단계 더 단절됐다",
+      "두테르테 ICC 재판이 실제 첫 공판에서 무죄 주장으로 시작되며 재판 구도가 본격 형성됐다",
+      "영국 정부가 DWP 사이버 공격을 'AI 활용 공격'으로 공식 규정하며 AI 보안 위협이 정부 공식 담론으로 격상됐다"
+    ],
+    "what_to_watch_next": [
+      "김정은-시진핑 회담에서 북미 대화 조건이 어떻게 설정되는지, 트럼프 행정부의 반응",
+      "스페인 국민당과 복스의 연정 협상 타결 여부 및 구체적 정책 합의 내용",
+      "가자 국제안정화군 1월 진입 준비 상황과 하마스·이스라엘 양측 대응",
+      "이라크의 OPEC 정지·탈퇴 결정 여부와 유가에 미치는 영향",
+      "엔비디아 젠슨 황 의회 청문회 결과 및 추가 반도체 수출규제 조치 발표 가능성",
+      "Anthropic AI 자기개선 대기 정책에 대한 경쟁사(OpenAI, Google) 대응 여부"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "김정은이 중국 국경을 넘었다—시진핑이 북미 협상의 중재자 자리를 선점하고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "시진핑의 국빈 초청으로 김정은이 열차편으로 중국을 방문했다. 양국 국영매체가 공식 확인했으며, 신압록강대교 개통과 맞물려 북중 경제 협력 확대 신호도 함께 나왔다. 김정은의 이번 방문은 최근 수개월 내 두 번째이지만 공식 국빈 형식은 처음이다.",
+        "why_it_matters": "트럼프 행정부가 북한과의 직접 대화 가능성을 열어 둔 상황에서, 중국이 의제 설정 단계부터 개입함으로써 미·북 협상의 구도와 조건을 선점하려는 의도로 읽힌다.",
+        "what_is_changing": "과거 북중 관계가 주로 제재 완충과 경제 지원 역할에 머물렀다면, 이번에는 중국이 미·북 간 중재자로 명시적 역할을 자임하는 단계로 격상되는 양상이다.",
+        "connection": "한국 사법부의 계엄 관련 재판, 일본의 비핵 원칙 개정 검토와 맞물려 동북아 안보 구도 전반이 동시에 흔들리고 있다.",
+        "signal": "북중 밀착이 미·중 대립 구도 속 대안 외교 축 형성의 초기 신호일 수 있다.",
+        "what_to_watch": "회담에서 북미 대화 조건이 어떻게 설정되는지, 트럼프 행정부가 중국의 중재 역할을 수용할지 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "중국은 북한을 협상 테이블로 이끌며 미·중 경쟁에서 외교적 레버리지를 확보하려 한다. 트럼프 행정부가 직접 채널을 선호한다면 중국의 중재 시도는 역효과가 날 수도 있다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "신압록강대교 개통과 함께 북중 교역 정상화가 가속될 경우, 국제 제재의 실효성이 다시 약화될 위험이 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+          "region": "Europe"
+        },
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+          "region": "Europe"
+        },
+        {
+          "source": "Yonhap English",
+          "link": "https://en.yna.co.kr/view/AEN20261130003756315",
+          "region": "Korea"
+        },
+        {
+          "source": "Straits Times",
+          "link": "https://www.straitstimes.com/asia/east-asia/xi-kim-summit-china-stands-to-gain-leverage-in-role-as-trump-kim-intermediary",
+          "region": "Southeast Asia"
+        }
+      ]
+    },
+    {
+      "headline": "스페인 총선 뒤 극우 복스가 연정으로 걸어 들어온다—프랑코 이후 처음, 유럽 우파 물결의 임계점",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "스페인 조기 총선에서 보수 국민당(PP)이 1위를 했지만 단독 과반에 미치지 못해 극우 복스와의 연정이 유력해졌다. 산체스 사회당 총리는 패배를 인정하고 당 대표직을 사임했다. 국민당의 페이호 역시 사임하며 당 지도부 교체도 동시에 진행 중이다.",
+        "why_it_matters": "실현되면 프랑코 독재 종식 이후 반세기 만에 처음으로 극우 세력이 스페인 집권 연정에 합류하는 사례가 된다. 이탈리아 멜로니, 아르헨티나 밀레이 등 해외 우파 지도자들이 환영 메시지를 보내며 국제 우파 네트워크의 연대를 과시했다.",
+        "what_is_changing": "극우의 연정 참여가 프랑스, 독일, 이탈리아, 오스트리아에 이어 스페인으로 확대되며 유럽 중도·중도좌파의 집권 기반이 구조적으로 약화되고 있다.",
+        "connection": "독일에서 BSW·FDP가 AfD와의 협력을 검토하기 시작하며, 극우에 대한 '방화벽(firewall)' 원칙이 동시에 여러 국가에서 흔들리고 있다.",
+        "signal": "유럽 전역에서 이민, 물가, 안보 불안이 맞물리며 기존 중도 연합의 집권 공식이 더 이상 작동하지 않는다는 광범위한 신호다.",
+        "what_to_watch": "국민당과 복스의 연정 협상 구체 조건, 이민·EU 정책에서 복스의 요구가 어디까지 반영되는지"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "이민 반대와 긴축 피로를 흡수한 복스의 약진은 단순 항의 투표가 아니라 이념적 이동을 반영한다는 분석이 많다. 반면 극우의 집권 참여가 오히려 중도 유권자의 반작용을 불러올 수 있다는 시각도 존재한다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "파시즘에 대한 사회적 금기가 약화됐다는 해석과, 복스 지지층이 경제적 불안에 반응한 것뿐이라는 해석이 충돌하고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/video/20261130-spain-sanchez-resigns-as-socialist-party-leader-after-election-loss",
+          "region": "Europe"
+        },
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+          "region": "North America"
+        }
+      ]
+    },
+    {
+      "headline": "두테르테 ICC 재판이 시작됐다—아시아 지도자 최초, 그러나 법정 밖 분노가 더 크다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "로드리고 두테르테 전 필리핀 대통령에 대한 국제형사재판소(ICC) 첫 공판이 헤이그에서 열렸다. 그는 마약과의 전쟁 중 발생한 살인에 관한 인도에 반한 죄 혐의 전부에 무죄를 주장했다. 법정 밖에서는 피해 유족들의 야유와 분노가 표출됐다.",
+        "why_it_matters": "아시아 국가 지도자가 ICC 재판대에 서는 것은 처음이다. 전통적으로 ICC 기소가 아프리카에 집중됐다는 비판을 넘어 국제 사법의 지리적 범위가 확장되는 역사적 선례가 된다.",
+        "what_is_changing": "트럼프 행정부의 ICC 제재로 미국이 국제 사법 질서에서 이탈한 상황에서, ICC는 오히려 아시아를 비롯한 새로운 영역으로 적용 범위를 넓히는 역설적 흐름이 나타나고 있다.",
+        "connection": "레바논에서 시리아 전 화학무기 프로그램 책임자가 체포되는 등 국제 사법 책임 추궁이 복수의 전선에서 동시에 전개되고 있다.",
+        "signal": "권위주의 지도자들이 임기 중 저지른 행위에 대해 퇴임 후 국제 사법으로 책임을 묻는 흐름이 가속되고 있다는 신호다.",
+        "what_to_watch": "재판이 증거 제시 단계로 넘어가는 시점, 필리핀 현 정부의 ICC 협력 수준"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "필리핀 국내에서는 두테르테 지지 세력과 피해 유족 사이의 사회적 갈등이 재판을 계기로 재점화될 가능성이 있다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "수천 명의 사망자를 낳은 마약 단속에 대해 '질서 대 인권'이라는 사회적 프레임이 필리핀 내에서 여전히 팽팽히 맞서고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        },
+        {
+          "source": "Straits Times",
+          "link": "https://www.straitstimes.com/asia/se-asia/hes-a-liar-grief-turns-to-fury-as-duterte-pleads-not-guilty-in-landmark-trial",
+          "region": "Southeast Asia"
+        }
+      ]
+    },
+    {
+      "headline": "에스토니아가 러시아 국경을 닫았다—사보타주 이후 EU 동부 경계가 물리적으로 봉쇄되기 시작했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "에스토니아 정부가 드론 공장 방화 시도 등 러시아 연루 파괴공작을 이유로 12월 1일부터 러시아와의 국경 검문소를 최소 6개월간 전면 폐쇄했다. EU와 러시아를 잇는 몇 안 되는 육로 통로 중 하나가 차단됐다.",
+        "why_it_matters": "에스토니아는 NATO 동부 최전선 국가다. 국경 폐쇄는 단순한 통행 차단을 넘어 러시아의 하이브리드 전쟁 위협에 대한 선제적 방어 조치라는 신호를 보낸다.",
+        "what_is_changing": "우크라이나 전쟁 발발 이후 외교적 관계 단절이 이루어졌던 것과 달리, 이제는 물리적 국경 봉쇄라는 더 강력한 형태의 단절이 시작되고 있다.",
+        "connection": "독일 메르츠 총리가 우크라이나 전쟁의 지중해 확산 가능성을 경고하고, 우크라이나가 러시아 전력망 공격을 맞받아치는 상황과 맞물려 유럽 안보 긴장이 다층적으로 고조되고 있다.",
+        "signal": "러시아의 하이브리드 작전이 NATO 회원국 영내에서 직접적 위협으로 간주될 만큼 에스컬레이션이 진행됐다는 신호다.",
+        "what_to_watch": "다른 발트 3국이나 핀란드가 유사한 국경 조치를 취할지, 러시아의 대응 방식"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "에스토니아는 작은 국가지만 NATO 집단 방위 원칙 아래 과감한 선제 조치를 취하며 동맹 내 기준점을 세우려 하고 있다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "러시아-에스토니아 국경 통행에 의존하던 양측 소규모 교역과 운송 업체들이 직격탄을 맞게 된다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions",
+          "region": "China"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
+          "region": "Middle East"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/11/30/world/estonia-border-russia-tensions/",
+          "region": "Japan"
+        }
+      ]
+    },
+    {
+      "headline": "AI가 영국 연금 시스템을 공격했다—국가 인프라 사이버 위협이 새로운 단계에 진입했다",
+      "trend_status": "Emerging",
+      "insight": {
+        "what_happened": "영국 앤디 버넘 총리가 의회에서 국민연금 복지부(DWP) 시스템을 겨냥한 사이버 공격이 AI를 활용한 것이라고 공식 발표했다. 시스템은 아직 완전히 복구되지 않았으며, 총리는 AI가 인간의 통제 능력보다 빠르게 발전할 경우 중대한 피해를 낳을 수 있다고 경고했다.",
+        "why_it_matters": "정부가 공식적으로 AI 활용 공격을 인정한 것은 사이버 위협의 성격이 질적으로 달라졌음을 의미한다. 복지 급여 지급 시스템이 타격받으면 취약 계층이 직접적 피해를 입는다.",
+        "what_is_changing": "기존 사이버 공격이 인간 해커의 수작업에 의존했다면, AI 활용 공격은 속도·규모·정교함에서 근본적으로 다른 위협 수준을 만들어 낸다. AI 거버넌스와 사이버 안보가 별개 의제가 아님이 명확해지고 있다.",
+        "connection": "가나에서도 사이버 공격으로 금융 시스템이 마비돼 은행 인출 한도가 제한됐다. 국가 인프라를 겨냥한 사이버 공격이 복수의 국가에서 동시 패턴으로 등장하고 있다.",
+        "signal": "AI가 공격 도구로 실제 국가 시스템에 활용되기 시작했다는 첫 공식 확인 사례로, 향후 각국 정부의 AI 보안 의무화 입법을 촉진할 수 있다.",
+        "what_to_watch": "피해 규모와 개인정보 유출 여부 공개, 영국 정부의 AI 보안 대응 정책 발표"
+      },
+      "perspectives": [
+        {
+          "frame": "Technology View",
+          "summary": "AI를 방어에 활용하는 것과 공격에 활용하는 것 사이의 군비 경쟁이 국가 인프라 차원에서 본격화됐다는 평가가 나온다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "버넘 총리는 이를 AI 국제 규제 협력 촉구의 계기로 활용하고 있으며, 영국 AI 안전연구소의 역할 확대를 정당화하는 근거로 삼고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Mirror (UK)",
+          "link": "https://www.mirror.co.uk/news/politics/andy-burnham-ai-warning-hack-37929693",
+          "region": "Europe"
+        },
+        {
+          "source": "Daily Mail (UK)",
+          "link": "https://www.dailymail.com/news/article-16333175/Cyber-attack-took-DWP-services-AI-enabled-says-Burnham.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+          "region": "Europe"
+        },
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+          "region": "US"
+        }
+      ]
+    }
+  ]
+}
