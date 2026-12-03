@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-03",
+  "session": "pm",
+  "time": "17:42",
+  "global_picture": {
+    "world_right_now": [
+      "러시아의 대규모 드론·미사일 공습이 우크라이나 민간 인프라와 외교 공관을 동시에 타격하며 전쟁의 성격이 바뀌고 있다",
+      "김정은 방중 완료로 북중 관계가 격상됐고, 중국이 북미 협상의 중재자 위상을 굳히며 한반도 외교 지형이 재편되고 있다",
+      "11월 지구 월평균 기온이 처음으로 산업화 이전 대비 2°C를 돌파해 기후과학자들이 충격을 표명했다",
+      "엔비디아 CEO 젠슨 황이 의회 청문회에서 중국 칩 우회 공급 의혹에 대해 증언하는 가운데 법률총괄의 진술과 엇갈려 조사가 확대됐다",
+      "NSA가 AI 발전에 따른 암호 위험을 경고하며 양자내성암호 전환을 촉구했고 주요 빅테크 기업들이 공동 성명을 냈다",
+      "서아프리카에서 카나리아 제도로 향하는 이주민이 11월 한 달간 15,754명으로 기록을 경신하고 모리타니아 연안에서 100명 이상이 사망했다",
+      "이스라엘 정국이 아이젠코트의 네타냐후 축출 시도와 연립 협상 교착으로 임계점에 도달했다",
+      "이란이 자국 에너지 시설 공격 시 중동 에너지 인프라 보복을 위협하며 호르무즈 긴장이 고조됐다",
+      "인도 의회에서 선거구 재획정 법안이 야권 균열 속에 통과되어 정치 지형을 바꿀 구조적 개편이 시작됐다",
+      "WEF 보고서가 AI로 2032년까지 순고용 8,900만 명 증가를 전망하면서도 근로자 64%의 재교육 필요성을 경고했다"
+    ],
+    "emerging_signals": [
+      "엔비디아가 스페이스X와 협력해 데이터센터를 우주 궤도로 보내는 계획을 추진 중으로, AI 컴퓨팅 인프라 경쟁이 지상을 넘어서고 있다",
+      "AI 법률 스타트업 Manifest의 로펌 인수는 AI 기업이 전통 전문직 시장을 직접 통합하는 새로운 패턴의 시작일 수 있다",
+      "일본이 홋카이도에 극초음속 활공탄을 배치하고 원자력 잠수함 보유를 검토하며 전후 방위 원칙의 경계를 넘고 있다",
+      "수퍼 엘니뇨가 태평양 먹이사슬을 교란해 해양 조류와 바다사자 대량 폐사가 보고됐으며 생태계 충격이 가시화되고 있다",
+      "인도네시아가 2,600억 달러 규모 희토류 매장을 발표하며 글로벌 광물 공급망 재편의 새로운 변수로 떠올랐다"
+    ],
+    "structural_trends": [
+      "미중 기술 패권 경쟁이 반도체 수출 통제에서 우주 무기·AI 암호 안보까지 전선을 확장하고 있다",
+      "서아프리카-유럽 이주 경로에서 사망자가 급증하며 이주 위기가 구조적·계절적이 아닌 연중 위기로 고착화되고 있다",
+      "AI 수요가 메모리 반도체·데이터센터·에너지 소비를 압박하며 경제·환경 비용이 가시화되는 단계로 진입했다",
+      "러시아-우크라이나 전쟁에서 드론·미사일 공습이 군사 목표를 넘어 외교 공관과 교통 인프라를 체계적으로 타격하는 패턴이 정착됐다",
+      "유럽 극우 정당들이 EU 제도 안에서 자금과 의석을 잃는 동시에 선거에서는 약진하는 역설적 구도가 지속되고 있다"
+    ],
+    "what_changed_today": [
+      "11월 지구 기온이 2°C 선을 처음 돌파했다는 사실이 공식 확인됐다—어제까지는 슈퍼 엘니뇨 경고 수준이었으나 오늘 임계값 돌파가 추가됐다",
+      "김정은 방중이 완료되고 귀국함으로써 북중 관계 격상이 외교적 사실로 확정됐고, 중국이 북한의 핵 지위를 묵인했는지를 두고 한국 정부가 공식 입장을 냈다",
+      "엔비디아 조사가 CEO 증언에서 법률총괄 증언과의 불일치로 확대되며 기업 거버넌스 문제로 번졌다",
+      "NSA가 AI에 의한 암호 취약성을 공식 경고하고 빅테크들이 공동 성명을 냈다—어제까지는 개별 사이버보안 경고 수준이었다",
+      "이스라엘 연립 협상에서 베넷 계열 의원 6명이 이탈해 아이젠코트 측과 협상을 개시하며 정권 교체 가능성이 한 단계 높아졌다"
+    ],
+    "what_to_watch_next": [
+      "이스라엘 연립정부 구성 협상 마감일(일요일)—아이젠코트가 과반 확보에 성공하면 네타냐후 정권 교체가 현실화된다",
+      "엔비디아 상무장관 하워드 루트닉의 12월 17일 상원 은행위원회 출석—수출통제 집행 체계의 정치적 책임 범위가 드러날 것이다",
+      "미국 의회 12월 11일 예산 시한—셧다운 여부가 트럼프 2기 초반 국정 운영 능력의 신호탄이 된다",
+      "에티오피아 유로본드 교환 마감(12월 11일)—75% 찬성 충족 여부로 아프리카 채무 재조정 도미노 여부가 가늠된다",
+      "WMO의 슈퍼 엘니뇨 12~1월 정점 이후 2월 기온 추이—2°C 돌파가 단일 월 이상(異常)인지 추세 전환인지 판단할 수 있다",
+      "중국 자동차 업체 미국 시장 진입 차단 법안 의회 표결 결과"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "11월 지구 기온이 처음으로 2°C 선을 돌파했다—기후 모델이 예상했던 시점보다 7~8년 앞당겨졌다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "11월 전 지구 월평균 기온이 산업화 이전 대비 2°C 기준을 관측 사상 처음 돌파했다. WMO는 관측 사상 가장 강한 슈퍼 엘니뇨가 12~1월 정점에 달할 것이라고 경고했으며, 과학자들은 이 수치가 기후 모델의 예상보다 7~8년 앞서 나타났다는 점에 충격을 표명했다.",
+        "why_it_matters": "파리협정의 2°C 목표는 단순한 연간 평균 기준이지만, 월 단위로 이 선이 처음 돌파됐다는 사실은 온난화 속도가 과학계의 기존 가정보다 훨씬 빠르다는 신호다. 태평양 해수면 온도도 1950년 이후 최고 수준을 기록했다.",
+        "what_is_changing": "기존의 기후 위기는 '수십 년 뒤의 문제'로 인식됐지만, 지금은 현재 진행형 가속 현상으로 전환되고 있다. 기후 모델의 예측 범위 자체가 현실을 따라잡지 못하는 상황이 연출되고 있다.",
+        "connection": "슈퍼 엘니뇨로 인한 태평양 생태계 교란이 해양 조류와 바다사자 대량 폐사로 이어지고 있으며, 호주의 석탄광 운영 연장 승인과 같은 화석연료 정책과 정면으로 충돌한다.",
+        "signal": "월 단위 2°C 돌파는 단기 이상 현상이 아닌 가속화 추세의 초기 신호일 수 있으며, 향후 기후 정책 목표 재설정과 보험·금융 시장의 위험 재산정으로 이어질 수 있다.",
+        "what_to_watch": "2월 이후 엘니뇨 정점 통과 후 기온이 하락하는지, 아니면 2°C 돌파가 반복되는지가 추세 전환의 핵심 지표가 된다."
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "2°C 돌파는 각국 정부의 기후 공약 이행 압박을 급격히 높이지만, 호주의 석탄광 연장 승인에서 보듯 에너지 안보와의 갈등이 정책 결정을 복잡하게 만들고 있다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "기후 위험의 조기 현실화는 보험·재보험 업계의 모델 재산정과 인프라 투자의 위험 프리미엄 상승으로 연결되며, 탄소 집약적 자산의 가치 하락을 앞당길 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+          "region": "미국"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°C-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-all-1573-rdf",
+          "region": "유럽"
+        },
+        {
+          "source": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-03/world-breaches-2c-for-first-time-ever/107455224",
+          "region": "오세아니아"
+        },
+        {
+          "source": "The Hindu (International)",
+          "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+          "region": "인도"
+        }
+      ]
+    },
+    {
+      "headline": "러시아 드론이 키이우 독일 대사관과 하르키우 버스터미널을 동시에 타격—외교 공관과 민간 교통이 전쟁의 목표물이 됐다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "러시아 드론·미사일 공습으로 우크라이나 전역에서 25명이 사망했다. 키이우의 독일 대사관이 피해를 입었고 독일은 러시아 대사를 초치했다. 하르키우 버스터미널 공격으로 6명이 추가로 사망했으며, 우크라이나는 보복으로 수백 대의 드론을 러시아 본토에 발사했다. 나토 외무장관 회의에서는 러시아 미사일 격추 방안에 대한 합의 도출에 실패했다.",
+        "why_it_matters": "외교 공관 피격은 전쟁의 경계를 외교적 영역까지 확장한 사건이다. 나토 동맹국 독일의 대사관이 직접 피해를 입으면서 나토의 집단 방위 원칙 적용 여부에 대한 논쟁이 고조되고 있다.",
+        "what_is_changing": "초기 전장 중심 공습에서 외교 공관·민간 교통 인프라를 체계적으로 타격하는 방향으로 전술이 고착화되고 있다. 루비오 국무장관은 전쟁이 타국으로 확산될 위험을 경고했다.",
+        "connection": "나토 내 러시아 미사일 격추 합의 실패는 미국과 유럽 사이의 안보 접근 차이를 반영하며, 에스토니아의 육상 국경 폐쇄 준비 등 동유럽 국가들의 자체 방어 태세 강화로 이어지고 있다.",
+        "signal": "외교 공관 피격이 의도적이라면, 러시아는 서방의 지원 비용을 외교적 압박 수단으로 계산하고 있다는 신호로 읽을 수 있다.",
+        "what_to_watch": "독일의 외교적 대응 수위와 나토 차원의 추가 조치 여부, 그리고 미국의 우크라이나 추가 군사 지원 결정이 향후 전황의 분기점이 될 것이다."
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "독일 대사관 피격은 나토 동맹의 단결력과 대러 대응 방식을 시험하는 사건이다. 나토 미사일 격추 합의 불발은 동맹 내 균열이 여전히 존재함을 보여준다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "우크라이나 인프라 타격이 장기화되면 재건 비용이 눈덩이처럼 불어나며, 유럽 국가들의 방위비 증가 압박도 커진다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+          "region": "유럽"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+          "region": "유럽"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/ukraine-germany-summons-russian-ambassador-over-attack-near-kyiv-embassy/live-80126045?maca=en-rss-en-all-1573-rdf",
+          "region": "유럽"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf",
+          "region": "유럽"
+        }
+      ]
+    },
+    {
+      "headline": "김정은 방중 완료로 북중 관계가 격상됐다—중국이 북미 협상의 중재자이자 북핵 묵인의 의혹을 동시에 받고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "김정은이 중국 첫 국빈 방문을 마치고 귀국했다. 시진핑은 트럼프 방중과 동일한 수준의 의전을 김정은에게 제공했다. 김정은은 중국과의 관계를 '최우선 전략 과제'라고 표현했으며, 시진핑은 사회주의 노선에 대한 지지를 약속했다. 한국 정부는 중국이 북한을 핵보유국으로 인정하지 않았다는 공식 입장을 냈다.",
+        "why_it_matters": "김정은이 트럼프와의 회담 요청을 거부한 상황에서 베이징을 먼저 방문한 것은 중국이 북한을 외교적으로 활용할 수 있는 카드를 쥐었음을 의미한다. 중국은 미·북 협상의 중재자 위상을 굳히면서 동시에 대러 견제 카드도 확보했다.",
+        "what_is_changing": "1982년 이후 처음으로 북한 최고지도자가 중국을 국빈 방문했다는 점에서 북중 관계의 격을 높인 것 자체가 외교적 사건이다. 북한이 러시아보다 베이징을 선택한 신호이기도 하다.",
+        "connection": "미·EU의 대중 정책 협의 재개와 맞물려 중국이 북한 핵 문제에서 묵인자가 되는지 중재자가 되는지에 따라 미국의 대한반도 전략이 근본적으로 재설정될 수 있다.",
+        "signal": "중국이 의전 수준을 높인 것은 대미 협상에서 북한 카드의 가치를 최대화하려는 전략적 포지셔닝으로 읽힌다.",
+        "what_to_watch": "트럼프-김정은 회담 성사 여부와 중국의 중재 역할 공식화 가능성, 그리고 한국과 일본의 외교적 대응이 핵심 관전 포인트다."
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "중국의 대북 의전 격상은 미국과의 협상에서 레버리지를 확보하는 동시에 러시아-북한 밀착을 견제하는 이중 목적을 가진다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "북중 관계 강화는 대북 제재 체계의 실효성을 더욱 약화시킬 수 있으며, 이는 에너지·광물 거래를 통한 제재 우회 경로가 넓어짐을 의미한다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "region": "유럽"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/xi-kim-jong-un-red-carpet-trump/",
+          "region": "일본"
+        },
+        {
+          "source": "Straits Times (Singapore)",
+          "link": "https://www.straitstimes.com/asia/south-korea-says-china-has-not-accepted-north-korea-as-nuclear-weapons-state-yonhap-reports",
+          "region": "동남아시아"
+        },
+        {
+          "source": "Yonhap English",
+          "link": "https://en.yna.co.kr/view/AEN20261203000353315",
+          "region": "한국"
+        }
+      ]
+    },
+    {
+      "headline": "엔비디아 조사가 CEO 증언에서 법률총괄 불일치로 확대됐다—수출통제 집행의 허점이 기업 거버넌스 위기로 번지고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "엔비디아 CEO 젠슨 황이 의회 청문회에서 중국으로의 AI 칩 우회 공급을 부인했지만, 법률총괄 팀 테터의 별도 증언과 내용이 엇갈린다고 의원들이 주장했다. 황은 중국 간첩 혐의와 연관된 Alice Huang에게 기밀을 제공한 사실도 없다고 진술했다. JD 밴스 부통령이 이사회에 황의 복귀를 압박했다는 주장도 나왔다.",
+        "why_it_matters": "세계 최대 AI 칩 기업의 최고 임원들이 의회에서 엇갈린 진술을 했다는 사실 자체가 반도체 수출통제 체계의 신뢰성 문제를 드러낸다. 미국의 대중 기술 봉쇄 전략이 집행 단계에서 무력화되고 있다는 비판이 초당적으로 제기되고 있다.",
+        "what_is_changing": "기존에는 수출통제 위반이 개별 중개업자의 문제로 여겨졌으나, 이제 대형 기업의 내부 지식 여부와 의도성이 조사 초점이 됐다. 기업 임원이 의회에서 직접 책임을 추궁당하는 구도가 정착되고 있다.",
+        "connection": "상무장관 루트닉이 12월 17일 상원 은행위원회에 출석할 예정으로, 조사가 행정부 차원으로 확장될 가능성이 있다. 미·EU의 대중 반도체 정책 협의 재개와도 연동된다.",
+        "signal": "이 사건이 미국 기술 수출통제 체계의 전면 재설계로 이어진다면, AI 반도체 공급망 전반이 더욱 엄격한 추적·인증 시스템을 요구받게 된다.",
+        "what_to_watch": "12월 17일 루트닉 출석, 엔비디아 이사회의 추가 조치, 그리고 증언 불일치가 형사 수사로 이어지는지 여부."
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "초당적 의원들이 엔비디아를 압박하는 것은 AI 패권 경쟁에서 미국 행정부와 의회가 서로 다른 접근법을 가지고 있음을 보여준다. 트럼프 행정부는 엔비디아를 옹호하는 방향이지만 의회 공화당 위원장들은 비판적이다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "엔비디아의 법적 불확실성은 주가와 기업 평판에 지속적인 압박 요인이 되며, 경쟁자들에게 고객 이탈의 기회가 될 수 있다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "AI 칩 추적 체계의 부재가 수출통제 집행의 근본적 취약점이며, 칩 단위 추적 기술 도입이나 클라우드 기반 사용 모니터링이 차세대 규제 방향으로 부상할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+          "region": "미국"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss",
+          "region": "중동"
+        },
+        {
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+          "region": "미국"
+        },
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "region": "미국"
+        }
+      ]
+    }
+  ]
+}
