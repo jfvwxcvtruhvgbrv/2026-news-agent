@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-08",
+  "session": "pm",
+  "time": "15:30",
+  "global_picture": {
+    "world_right_now": [
+      "미국 셧다운 위기가 유럽·아시아 주둔 미군 철수와 우크라이나 지원 삭감 위협으로 번지며 동맹 불안을 증폭시키고 있다",
+      "호르무즈 해협에서 유조선 기뢰 피격·미군 오인 격추가 이어지며 에너지 공급망 충격이 가시화되고 있다",
+      "이스라엘 아이젠코트 정부 구성안이 크네셋 신임 투표를 앞두고 네타냐후 체제 교체의 마지막 관문에 서 있다",
+      "엔비디아가 중국 당국과 비공개 조건에 합의해 중국 AI 추격을 도왔다는 의혹이 의회 청문회로 확산되고 있다",
+      "비트코인 급락 변동성이 FTX 붕괴 수준을 넘어서며 양자컴퓨팅 위협 대비 보안 업그레이드 논의를 가속화하고 있다",
+      "영국이 2027년 5월부터 16세 미만 소셜미디어 금지를 공식화하며 아동 디지털 보호 규제의 글로벌 기준 경쟁을 촉발하고 있다",
+      "독일 작센안할트주 AfD 첫 집권 가능성을 앞두고 주류 정당들이 단일 후보로 맞서는 방화벽 전략이 시험대에 올랐다",
+      "LG에너지솔루션 사이버 공격으로 글로벌 배터리 생산망이 일시 중단되며 핵심 제조 인프라 보안 취약성이 드러났다",
+      "말레이시아가 아동 포함 미얀마인 1,450명을 추방하면서 동남아 난민 처우를 둘러싼 국제 인권 논쟁이 격화되고 있다",
+      "이란 외무장관이 최고지도자 사망으로 핵무기 금지 종교 칙령이 사라졌다고 발언하며 이란 핵 정책의 불확실성이 고조되고 있다"
+    ],
+    "emerging_signals": [
+      "AI·양자컴퓨팅 발전이 기존 암호 체계를 실질적으로 위협하는 단계에 진입했다는 경고가 정부·기업에서 동시에 나오고 있다",
+      "중국이 외국인 우주비행사를 포함한 궤도 임무를 추진하며 ISS 이후 시대의 우주 외교 주도권 경쟁을 선점하려 하고 있다",
+      "글로벌 자금이 미국 자산 집중에서 벗어나 홍콩·일본·신흥국으로 분산되는 움직임이 금융 패널에서 공개적으로 거론되고 있다",
+      "콜롬비아에서 무장단체의 드론 폭탄 공격이 급증하며 비국가 행위자의 저비용 무기화가 분쟁 양상을 바꾸고 있다",
+      "미국이 레이저 우라늄 농축 첫 상업 라이선스를 발급하며 핵연료 공급망의 자국화 경쟁에 새 국면을 열고 있다"
+    ],
+    "structural_trends": [
+      "미국 셧다운 협박이 동맹 안보 지원을 예산 협상 카드로 전용하는 패턴이 반복되며 동맹 신뢰 비용이 누적되고 있다",
+      "유럽 방산 매출이 사상 최고치를 기록하고 군사 AI 기업이 100대 무기 기업에 처음 진입하며 전쟁의 기술화가 가속되고 있다",
+      "서방 주요국이 소셜미디어 플랫폼에 아동 접근 차단 의무를 부과하며 플랫폼 책임 규제 패러다임이 전환되고 있다",
+      "유럽 자유무역론자들이 중국에 강경론으로 선회하며 EU의 대중 경제 전략이 보호주의로 재편되고 있다",
+      "AI·양자컴퓨팅 위협에 대응해 금융·정부·암호화폐 인프라 전반에서 포스트 퀀텀 보안으로의 전환 압력이 동시에 커지고 있다",
+      "핵심 제조·금융 인프라를 겨냥한 사이버 공격 빈도가 높아지며 공급망 보안이 지정학 경쟁의 새 전선으로 부상하고 있다"
+    ],
+    "what_changed_today": [
+      "아이젠코트 정부 구성안이 발표 단계에서 크네셋 신임 투표 대기 단계로 진입했다",
+      "호르무즈 해협 미군 오인 격추에서 이란이 유조선 4척 기뢰 피격을 추가 발표하며 충돌의 범위와 규모가 확대됐다",
+      "엔비디아 사안이 주가 하락·내부통제 취약점 공시에서 중국 당국과의 비공개 합의 의혹과 의회 증언 상충으로 질적으로 악화됐다",
+      "테슬라·스페이스X 합병이 결렬 발표로 완전히 종결됐다"
+    ],
+    "what_to_watch_next": [
+      "12월 11일 미국 예산 시한—셧다운 여부와 우크라이나·해외 주둔 미군 지원 실제 삭감 범위",
+      "이스라엘 크네셋 7일 내 아이젠코트 신임 투표 결과—네타냐후 체제 교체 현실화 여부",
+      "호르무즈 해협 추가 충돌 여부와 유가·LNG 공급망에 미치는 연쇄 충격",
+      "엔비디아 CEO 추가 의회 청문회 및 중국 비공개 합의 조건 공개 여부",
+      "이란 핵무기 금지 칙령 공백 발언에 대한 IAEA·미국·이스라엘의 공식 반응",
+      "영국 소셜미디어 금지 발표 이후 TikTok·Instagram 등 플랫폼의 연령 검증 이행 계획 제출 시한"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "미국 셧다운 위기가 주한·주일 미군과 우크라이나 지원을 협상 카드로 삼는 외교 무기화로 전환됐다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "트럼프 대통령은 12월 11일 예산 시한을 앞두고 셧다운 발생 시 한국·일본을 포함한 해외 주둔 미군을 감축하고 우크라이나 지원을 삭감하겠다고 경고했다. 국방부는 유럽 주둔군 철수 방안을 실제로 준비 중인 것으로 알려졌으며, 젤렌스키는 핀란드에서 유럽 민방위 정상회의를 열어 대안 지지를 모으고 있다.",
+        "why_it_matters": "미국의 안보 공약이 국내 예산 협상의 흥정 대상이 된다면 동맹 신뢰도 비용이 단기를 넘어 구조적으로 훼손될 수 있다. 특히 한국·일본은 북한·중국 억지 계산을 재조정해야 하는 압박을 받게 된다.",
+        "what_is_changing": "과거에는 셧다운이 국내 행정 중단에 그쳤지만, 이번에는 동맹 군사 배치와 전쟁 지원을 협박 수단으로 사용하는 선례가 만들어지고 있다.",
+        "connection": "영국이 젤렌스키에게 스톰 섀도 추가 공급을 약속하고 유럽이 자체 안보 역량 강화를 서두르는 흐름과 직결된다. 아시아 동맹국들의 자체 국방비 증대 압력도 가중될 것이다.",
+        "signal": "미국 행정부가 동맹 안보를 국내 정치 협상의 레버리지로 활용하는 패턴이 반복적으로 확인되고 있다는 점에서, 이는 일시적 위협이 아닌 새로운 외교 운영 방식의 정착 신호다.",
+        "what_to_watch": "12월 11일 예산 합의 여부, 합의 없을 경우 실제 군 배치 변경 명령 발동 여부, 한국·일본·NATO의 공식 반응"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "민주당 압박용 벼랑끝 전술이지만, 동맹들은 허풍과 실제 정책 의도를 구분하기 어렵다. 협박 자체가 동맹 행동을 바꾼다는 점에서 발언 효과가 이미 현실화된 셈이다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "우크라이나 지원 삭감 현실화 시 유럽 방산 지출과 미국 무기 수출 구조 모두에 단기 충격이 발생할 수 있으며, 아시아 동맹국들의 자체 군비 지출 가속화가 뒤따를 가능성이 높다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841",
+          "region": "Europe"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+          "region": "Europe"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
+          "region": "Japan"
+        }
+      ]
+    },
+    {
+      "headline": "호르무즈 해협이 중동 분쟁의 에너지 압박 지점으로 굳어지며 유조선 피격과 미군 오인 격추가 연속으로 발생했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "이란은 호르무즈 해협에서 유조선 4척이 기뢰에 충돌해 화재가 발생했다고 발표했다. 인도 국적 선원 23명이 탑승한 탱커도 같은 해역에서 발사체에 피격됐으나 전원 무사한 것으로 확인됐다. 호르무즈 해협 인근에서는 미군 항공기 간 오인 사격으로 전투기가 격추되는 사건도 별도로 발생했다.",
+        "why_it_matters": "세계 원유의 약 20%가 통과하는 호르무즈 해협에서 충돌이 반복되면 에너지 보험료와 운송 비용이 급등하고 아시아 수입국들이 직격탄을 맞는다. 카타르 LNG 긴축이 2029년까지 이어질 전망인 상황에서 해협 안전 불확실성은 에너지 위기를 중첩시킨다.",
+        "what_is_changing": "과거에는 산발적 충돌이 외교로 소화됐지만, 이제 기뢰·드론·오인 사격이 같은 해역에서 동시다발로 발생하며 충돌의 형태가 복합화되고 있다.",
+        "connection": "이란 외무장관의 핵무기 금지 칙령 공백 발언, 트럼프의 이란 추가 협상 불필요 발언과 맞물려 중동 긴장이 에너지·핵·군사 세 차원에서 동시에 고조되고 있다.",
+        "signal": "호르무즈 해협의 충돌 복합화는 한 행위자의 단발성 도발이 아닌 여러 주체가 개입된 구조적 불안 지대로의 전환을 알리는 초기 신호다.",
+        "what_to_watch": "유가 90달러 선 재돌파 여부, 인도·중국·일본의 대체 수송 경로 확보 움직임, 이란 측 추가 발표와 미국의 군사적 대응 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "브렌트유는 현재 90달러 아래에 머물며 시장이 충격을 과소평가하고 있지만, 카타르 LNG 긴축이 2029년까지 이어질 경우 에너지 수급 압박은 지속적으로 누적될 것이다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "이란이 핵 협상 레버리지를 높이기 위해 해협 긴장을 의도적으로 관리하고 있다는 해석과, 비국가 행위자들의 독립적 행동이 복합 충돌을 만들고 있다는 해석이 공존한다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "The Hindu (International)",
+          "link": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
+          "region": "India"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+          "region": "Europe"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html",
+          "region": "Global"
+        }
+      ]
+    },
+    {
+      "headline": "엔비디아의 중국 비공개 합의 의혹이 반도체 수출통제의 구조적 허점을 드러내며 의회·법무부·시장이 삼중 충돌하고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "엔비디아가 핵심 거래 승인을 위해 중국 규제당국과 비공개 조건에 합의했다는 사실이 의회 증언록을 통해 공개됐다. 법률총괄 팀 테터의 진술이 젠슨 황 CEO의 발언과 상충한다는 사실도 드러났으며, 회사는 CEO 관련 사안이 재무보고 내부통제의 중대한 취약점에 연결됐다고 공시하며 보고서 제출을 지연했다. 주가는 추가 하락했다.",
+        "why_it_matters": "세계 최대 AI 반도체 공급업체가 미국의 수출통제 체계를 우회하는 방식으로 중국 AI 추격을 도왔다면, 미국의 기술 패권 전략 전체에 허점이 생겼다는 의미다.",
+        "what_is_changing": "반도체 수출통제가 행정 규제에서 의회 조사·법무부 판단·기업 거버넌스 위기가 맞물리는 복합적 사법 쟁점으로 격상되고 있다.",
+        "connection": "DeepSeek가 엔비디아와 중국 당국 간 합의로 접근한 기술로 프론티어 AI를 개발했다는 분석이 나오며, 미중 기술 격차 가정 자체가 흔들리고 있다.",
+        "signal": "기업이 지정학적 규제를 양쪽 정부를 대상으로 동시에 협상하는 사례가 가시화된 첫 주요 케이스다. 반도체를 넘어 AI·바이오·항공우주 등 이중용도 기술 전반에 적용될 선례가 될 수 있다.",
+        "what_to_watch": "비공개 합의 조건의 실제 내용 공개 여부, 법무장관의 무혐의 판단이 유지될지, AMD 등 다른 반도체 기업으로 조사 확대 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "법무장관이 엔비디아 무혐의를 시사한 반면 의회 양당이 강경 질의를 이어가고 있어, 행정부와 입법부 사이의 중국 기술 견제 온도 차이가 가시화되고 있다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "중국 AI 연구소들이 비공개 합의로 확보한 엔비디아 기술로 프론티어 모델 개발에 성공했다면, 수출통제 중심의 기술 패권 전략이 근본적으로 재검토돼야 한다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "재무보고 내부통제 취약점 공시와 CEO 관련 지배구조 위기가 동시에 터지면서 기관 투자자들의 엔비디아 보유 리스크 평가가 재조정될 가능성이 높다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
+          "region": "Europe"
+        },
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "region": "US"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+          "region": "Business"
+        }
+      ]
+    },
+    {
+      "headline": "이스라엘 아이젠코트 정부 구성안이 크네셋 신임 투표 단계로 진입했다—네타냐후 18년 체제의 의회 카운트다운",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "전직 IDF 참모총장 출신 가디 아이젠코트가 연정 구성에 충분한 지지를 확보했다고 발표하고 헤르초그 대통령에게 내각 구성을 보고했다. 크네셋 신임 투표를 7일 내에 통과해야 하며, 의회 분열 상황에서 절차 성공은 아직 확정되지 않았다.",
+        "why_it_matters": "아이젠코트가 집권하면 가자 전쟁과 하마스 협상 방식, 이란 대응 전략, 트럼프 행정부와의 관계 설정이 모두 재조정될 수 있다. 네타냐후 이후 이스라엘의 외교 방향이 중동 전체 역학에 영향을 미친다.",
+        "what_is_changing": "군 출신 중도 세력이 선거가 아닌 의회 연합을 통해 집권을 시도하는 방식으로, 이스라엘 정치의 세력 재편이 진행되고 있다.",
+        "connection": "이스라엘군의 가자 하마스 군사 책임자 공습, 남부 시리아 지하디스트 작전이 정권 교체기에 이뤄지고 있어 새 정부의 초기 대외 정책 행보가 주목된다.",
+        "signal": "군사 엘리트 출신이 정치 지형을 주도하는 패턴은 이스라엘 내부에서 '안보 우선 정치'의 새로운 형태로 등장하는 신호일 수 있다.",
+        "what_to_watch": "7일 내 크네셋 신임 투표 결과, 하마스와의 인질 협상 방향 변화 여부, 이란·헤즈볼라에 대한 초기 정책 신호"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "아이젠코트는 중도 성향이지만 군 출신이라는 배경 덕분에 안보 강경파로부터도 수용 가능성이 있다. 그러나 의회 과반 유지가 쉽지 않아 단기 불안정이 지속될 수 있다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "네타냐후 체제에 반발한 이스라엘 시민사회가 오랜 시위 끝에 정치 변화를 보게 될 가능성이 커졌지만, 체제 교체가 근본 구조를 바꾸는지는 별개의 문제다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+          "region": "North America"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o",
+          "region": "Europe"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot",
+          "region": "Europe"
+        }
+      ]
+    },
+    {
+      "headline": "독일 AfD가 첫 주지사 취임을 눈앞에 두며 홀로코스트 추모 문화와 의회 방화벽이 동시에 시험대에 올랐다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "AfD 울리히 지그문트가 작센안할트주 최초의 AfD 주지사가 될 전망이며, 독일 주류 정당들은 AfD 집권 차단을 위해 단일 후보를 지지하기로 했다. 동시에 AfD의 영향력 확대로 나치 범죄를 기억해 온 독일의 추모 문화가 도전받고 있다는 역사학자들의 우려가 제기됐다.",
+        "why_it_matters": "독일에서 극우 정당이 주 정부를 처음으로 장악하면 연방 차원의 정치 방화벽 전략의 실효성이 흔들리고, 유럽 전반의 극우 주류화 흐름에 상징적 가속 신호를 줄 수 있다.",
+        "what_is_changing": "독일의 '방화벽'은 그동안 극우를 연정에서 배제하는 비공식 규범이었는데, 지방 차원에서 이 규범이 처음으로 무너질 가능성에 직면했다.",
+        "connection": "프랑스 대선에서 리스나르의 여론조사 급등, 유럽 전역의 극우 주류화 추세와 연결된다. 독일 자동차 산업의 미국 이전 가속도 경제 불안과 맞물려 있다.",
+        "signal": "지방 선거에서 시작된 극우의 행정 권력 진입이 연방 수준으로 확대되는 경로의 첫 단계가 현실화될 수 있다.",
+        "what_to_watch": "작센안할트주 최종 의회 표결 결과, 연방 차원에서 AfD와의 협력 금지 규범 유지 여부, 프랑스·이탈리아 등 주변국의 반응"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "주류 정당의 단일 후보 전략은 단기 저지 효과가 있지만, AfD의 지지 기반이 경제 불만과 이민 반감에 뿌리를 두는 한 근본 원인은 해소되지 않는다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "홀로코스트 추모 문화에 대한 도전은 역사 교육과 집단 기억이 정치적 도구가 되는 과정을 보여주며, 독일 사회 내부의 세대 간 역사 인식 차이가 표면화되고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+          "region": "North America"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd",
+          "region": "Middle East"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/far-right-afd-takes-aim-at-germanys-holocaust-remembrance-culture/a-80159376",
+          "region": "Europe"
+        }
+      ]
+    }
+  ]
+}
