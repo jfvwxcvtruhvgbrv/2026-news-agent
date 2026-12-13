@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-13",
+  "session": "pm",
+  "time": "17:01",
+  "global_picture": {
+    "world_right_now": [
+      "미국 주최 G20이 마이애미에서 개막하며 트럼프-시진핑 회동, 러·우 연말 휴전 발표, 베트남 무역협정 서명이 동시에 맞물려 단기 외교 국면이 형성됐다",
+      "밴스 부통령의 '세계화 종언' 선언이 G20 현장에서 울려 퍼지며 미국이 주도했던 무역 질서의 공식적 해체 신호가 나왔다",
+      "이스라엘에서 아이젠코트 신정부가 출범하며 네타냐후 체제가 막을 내렸고, 텔아비브에서 찬반 집회가 충돌했다",
+      "벨기에 연립정부가 예산 협상 결렬로 붕괴되며 더 베버 총리가 사임했다",
+      "세르비아 베오그라드 인근 폭발물 공장 폭발로 11명이 숨지고 1,700명 이상이 다쳤으며 사보타주 의혹이 일고 있다",
+      "후티 반군이 사우디 리야드 고층 건물과 송유관을 겨냥한 드론 공격을 이어가며 중동 긴장이 가중되고 있다",
+      "독일 작센안할트주에서 AfD 주지사가 선출되며 전국 반AfD 시위가 확산됐다",
+      "미국에서 쿠바 최고위층에 튀르키예 망명을 제안하고 거부 시 침공을 압박했다는 보도가 나왔다",
+      "AI 발전에 따른 사이버 공격이 전세계 주요 인프라를 흔들며 보안 인재 쟁탈전이 심화되고 있다",
+      "NeurIPS 2026에서 AI 연구자들이 자신들이 만든 기술을 더 이상 통제하지 못할 수 있다는 불안을 공개적으로 공유했다"
+    ],
+    "emerging_signals": [
+      "AI가 리만 가설 확장판 증명을 형식 검증 통과시켰다는 주장이 나오며 수학 난제 해결의 경계가 흔들리고 있다",
+      "양자컴퓨팅 위협에 대응한 양자 내성 암호화폐 업그레이드가 처음 테스트넷에서 가동됐다",
+      "쿼드가 자체 명의로 첫 공식 해상 초계기 훈련을 계획하며 인도태평양 안보 협력이 제도화 단계로 진입하고 있다",
+      "부르키나파소가 중국산 장거리 로켓과 방공 시스템을 공개하며 서아프리카 무기 시장에서 중국의 존재감이 가시화됐다",
+      "미국의 제3국 추방 정책이 쿠바 이민자를 중앙아프리카공화국으로 보내며 국제 인권 기준의 경계선을 시험하고 있다",
+      "AlphaFold 신모델이 세포 내 키나아제 활성 예측으로 가상 세포 구현에 한 걸음 다가서며 생물학 연구의 패러다임 전환이 임박했다"
+    ],
+    "structural_trends": [
+      "미국이 세계화 해체를 공식화하며 수십 년간 유지된 다자 무역 질서가 양자·지역 협정 중심으로 재편되고 있다",
+      "AI 가속화로 인한 사이버 공격 증가가 국가·기업·개인 차원 모두에서 새로운 안보 비용으로 구조화되고 있다",
+      "유럽 전반에서 극우 세력이 지방 정부를 넘어 중앙 권력에 근접하며 기존 연립 정치 구도를 흔들고 있다",
+      "인도-캐나다 무역협정이 타결되며 미국 관세 압박 속에서 글로벌 사우스와 선진국 간 복수의 무역 축이 형성되고 있다",
+      "중동에서 이스라엘 정권 교체, 후티 공세 확대, 이란 내부 권력 재편이 동시에 진행되며 지역 세력 균형이 유동화되고 있다"
+    ],
+    "what_changed_today": [
+      "러시아-우크라이나 연말 휴전이 어제 외교 협상 단계에서 오늘 트럼프의 공식 발표로 한 단계 진전됐다",
+      "인도-캐나다 무역협정이 어제 협상 종료 발표에서 오늘 CEPA 타결 공식 선언과 세부 내용 공개로 구체화됐다",
+      "OpenAI의 수학 난제 접근이 어제 GitHub 공개 단계에서 오늘 리만 가설 확장판 형식 검증 통과 주장으로 확대됐다",
+      "이스라엘 정권 교체가 어제 과정에서 오늘 아이젠코트 공식 취임과 텔아비브 집회 충돌로 현실화됐다",
+      "벨기에 정부 붕괴가 오늘 더 베버 총리 공식 사임으로 확정됐다"
+    ],
+    "what_to_watch_next": [
+      "트럼프-시진핑 G20 회동 결과: 미중 무역 휴전이 1월 10일 만료 전 연장될지",
+      "러·우 연말 휴전이 실제 이행될지, 양측의 공식 확인과 현장 준수 여부",
+      "이스라엘 아이젠코트 신정부의 가자 정책이 전임 네타냐후 체제와 실질적으로 달라질지",
+      "세르비아 폭발물 공장 폭발의 사보타주 여부 수사 결과: 발칸 방산 안보에 미칠 파장",
+      "벨기에 정부 붕괴 이후 조기 총선과 새 연정 구성 중 어느 방향으로 갈지",
+      "독일 AfD 주도 내각의 추방 전담팀과 공직 개편이 실제 집행될지",
+      "AI 리만 가설 증명 주장의 독립 검증 결과",
+      "미국의 쿠바 압박이 군사 개입으로 이어질지 아니면 외교 협상으로 전환될지"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "트럼프 주최 G20에서 세계화 종언이 선언됐다—미국이 직접 짜온 무역 질서를 스스로 해체하고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국 마이애미에서 개막한 G20 정상회의에서 밴스 부통령은 세계화 시대가 끝났다고 선언하며 해외 생산 이전을 더 이상 효율성으로 보지 않겠다고 경고했다. 트럼프 대통령은 시진핑 주석과 만찬을 함께하고 베트남과 무역협정을 서명할 예정이며, 푸틴은 화상으로 참여한다. 독일 메르츠 총리는 이번 G20의 기대치가 낮다고 공개적으로 언급했다.",
+        "why_it_matters": "미국이 스스로 주도해 구축한 다자 자유무역 체제를 미국이 의장국으로 앉은 자리에서 공식 해체 선언하는 역설적 장면이다. 이 발언은 단순한 수사가 아니라 미국의 공급망 재편, 관세 부과, 양자 협정 중심 외교로의 전환을 뒷받침하는 기조 선언으로 읽힌다.",
+        "what_is_changing": "과거 G20은 자유무역 확대와 다자 협력의 무대였으나 이제는 미국이 양자 딜을 체결하는 협상 플랫폼으로 성격이 바뀌고 있다. 베트남, 인도 등과의 개별 협정이 WTO 중심 다자 체제를 대체하는 구도가 가시화됐다.",
+        "connection": "캐나다-인도 CEPA 타결, 미국-베트남 협정 서명 예정, 미중 무역 휴전 만료 임박이 모두 이 G20 시점에 겹치며 새 무역 질서의 윤곽이 동시에 그려지고 있다.",
+        "signal": "미국 부통령이 국제 무대에서 세계화 종언을 공식화한 것은 정책 선언을 넘어 글로벌 공급망 재설계와 각국의 대미 협상 전략 재조정을 압박하는 신호다.",
+        "what_to_watch": "트럼프-시진핑 회동 결과, 1월 10일 미중 무역 휴전 만료 전 연장 여부, G20 공동선언문에서 자유무역 조항이 어떻게 처리될지"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "세계화 해체 선언은 글로벌 공급망 비용 상승과 인플레이션 재점화 압력을 높인다. 양자 협정으로 분절된 무역 체계는 단기 협상력은 강화하지만 장기적으로 효율성 손실이 불가피하다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "미국이 의장국으로서 다자주의 플랫폼을 양자 협상 창구로 전환하는 것은 동맹국에게도 대미 종속 심화 또는 독자 노선 선택이라는 양자택일을 강요하는 구조를 만든다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "기업 입장에서 세계화 종언 선언은 생산 거점과 공급망을 재검토해야 한다는 신호다. 리쇼어링 압박과 함께 아시아 공장에 의존하는 다국적 기업의 비용 구조 재편이 불가피해진다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-xi-dinner-golf-club/",
+          "region": "Japan"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/",
+          "region": "Japan"
+        },
+        {
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20",
+          "region": "Hong Kong"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695",
+          "region": "Europe"
+        },
+        {
+          "source": "Straits Times",
+          "link": "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
+          "region": "Southeast Asia"
+        }
+      ]
+    },
+    {
+      "headline": "러·우 연말 휴전이 발표됐지만 키이우에는 미사일이 떨어지고 있다—외교 시계와 전장 시계가 여전히 따로 돈다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "트럼프 대통령이 러시아와 우크라이나가 새해 및 정교회 성탄절 기간 단기 휴전에 합의했다고 발표했다. 젤렌스키는 트럼프에게 우크라이나 방문을 재초청했고, 푸틴과 젤렌스키 모두 트럼프와 각각 통화해 포로 교환 등을 논의했다. 같은 시점 러시아는 키이우에 미사일과 드론 공격을 강화하며 외교공관 피해가 발생했고, 러시아는 주재 외교관들이 스스로 위험을 감수해야 한다고 밝혔다.",
+        "why_it_matters": "미국 주도 휴전 발표가 나왔음에도 실제 교전은 멈추지 않았다. 양측의 공식 확인 없는 단기 휴전 발표는 전장 현실보다 외교적 모멘텀을 위한 선언에 가까울 수 있으며, 향후 협상 틀 자체에 대한 신뢰를 시험하고 있다.",
+        "what_is_changing": "어제까지 협상 가능성 단계에 머물렀던 휴전 논의가 오늘 트럼프의 공식 발표로 한 단계 진전됐다. 그러나 러시아의 공격 지속은 발표가 실질적 합의가 아닌 선언적 성격임을 시사한다.",
+        "connection": "러시아의 외교공관 위협 발언은 국제법상 외교관 보호 의무를 정면으로 흔드는 것으로, 서방 국가들의 키이우 대사관 운영 결정에 직접 영향을 줄 수 있다.",
+        "signal": "미국이 중재자로서 단기 휴전을 선언하고 양측이 형식적 동의를 표한 패턴이 반복된다면, 이는 더 큰 평화 협상 틀 구축을 위한 의도적 단계 밟기일 수 있다.",
+        "what_to_watch": "휴전 기간 동안 실제 교전이 중단되는지, 러시아의 키이우 추가 공격 여부, 젤렌스키의 트럼프 방문 초청에 대한 미국 측 반응"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프가 G20 무대에서 휴전 발표를 통해 평화 중재자 이미지를 구축하려는 의도가 있다. 그러나 러시아의 공격 지속은 발표가 실질적 합의보다 국내 정치 연출에 가까울 수 있음을 드러낸다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "우크라이나 민간인 입장에서 휴전 발표와 실제 미사일 공격 사이의 간극은 안전 계획을 세울 수 없는 불확실성의 연속이다. 외교공관 직원들의 위험도 같은 맥락에서 증가하고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+          "region": "North America"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+          "region": "Europe"
+        },
+        {
+          "source": "MercoPress",
+          "link": "https://en.mercopress.com/2026/12/12/russia-and-ukraine-agree-new-year-and-orthodox-christmas-truce-trump-says",
+          "region": "Latin America"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/article71810009.ece",
+          "region": "India"
+        }
+      ]
+    },
+    {
+      "headline": "인도-캐나다 CEPA 타결—미국 관세 압박 속에서 두 나라가 무역 다각화를 선택했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "모디 총리와 카니 총리가 캐나다에서 직접 만나 인도-캐나다 포괄적경제동반자협정(CEPA) 협상 타결을 공식 선언했다. 협정은 양국 교역의 95% 이상에 대한 관세를 인하 또는 철폐하며, 국방·안보 협력 강화와 학생·숙련노동자 이동을 위한 5개 협정도 함께 체결됐다. 고얄 상무장관은 70억 캐나다달러를 첫 무역 목표 기준선으로 제시했다.",
+        "why_it_matters": "2023년 시크교 분리주의자 피살 사건으로 외교 관계가 최악으로 치달았던 두 나라가 불과 2~3년 만에 무역협정 타결로 전환한 것은 경제적 필요가 외교 갈등을 압도할 수 있음을 보여준다. 미국의 25% 관세 위협이 양측 모두에 대안 파트너를 찾게 하는 구조적 압력으로 작용했다.",
+        "what_is_changing": "미국 중심 무역 의존에서 벗어나려는 캐나다와 서방 시장 접근성을 넓히려는 인도의 이해가 맞아떨어지며, 중국을 거치지 않는 새로운 무역 경로가 형성되고 있다.",
+        "connection": "모디의 4개국 순방(캐나다·미국·벨기에·기타)이 G20 개막에 맞춰 이루어지며, 인도가 미국과의 협상에서도 협력 가능성을 열어두고 있다는 신호를 동시에 발신하고 있다.",
+        "signal": "양국이 테러 대응과 원자력 협력까지 포함한 협정을 체결한 것은 단순 무역을 넘어 안보 파트너십으로 관계를 격상시키는 구조적 전환의 시작이다.",
+        "what_to_watch": "협정 비준 절차와 4~5개월 내 발효 여부, 캐나다 내 친칼리스탄 세력 문제가 협정 이행의 걸림돌이 될지, 미국-인도 협상에서 유사한 양보가 이루어질지"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "관세 95% 철폐는 캐나다 농산물과 에너지, 인도 제조품·서비스 양방향으로 새로운 시장을 열며 미국 관세 충격을 완충하는 경제 보험 역할을 한다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "2023년 외교 위기를 겪은 양국이 협정을 타결한 것은 경제 이익이 정치 갈등을 뛰어넘을 수 있다는 사례지만, 인도 측이 여전히 캐나다 내 친칼리스탄 세력 활동에 우려를 표한 만큼 협정 이행 과정에서 긴장이 재발할 가능성이 남아 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/",
+          "region": "Japan"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+          "region": "India"
+        },
+        {
+          "source": "Economic Times",
+          "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/50-billion-trade-pact-defence-cooperation-student-mobility-20-outcomes-of-pm-modis-visit-as-india-canada-rebuild-ties/articleshow/136693298.cms",
+          "region": "India"
+        },
+        {
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/article/3377858/canada-seals-india-trade-deal-after-china-outreach-trump-tariff-threat-looms",
+          "region": "Hong Kong"
+        }
+      ]
+    },
+    {
+      "headline": "이스라엘에서 네타냐후 체제가 막을 내렸다—전 참모총장이 총리가 됐지만 거리는 갈라졌다",
+      "trend_status": "Emerging",
+      "insight": {
+        "what_happened": "전 참모총장 가디 아이젠코트가 국회 신임투표에서 승리해 이스라엘 총리에 취임했다. 초정통파·시온주의·아랍계 정당을 아우르는 연합으로 17년 중 16년을 집권한 네타냐후를 야당으로 밀어냈다. 텔아비브에서는 신정부 지지와 반대 집회가 동시에 열려 경찰과 충돌이 발생하고 16~30명이 체포됐다.",
+        "why_it_matters": "이스라엘 정치 지형에서 네타냐후 체제의 종료는 중동 외교 전반의 변수 재설정을 의미한다. 그러나 분석가들은 아이젠코트의 안보 정책이 전임자와 큰 차이를 보이지 않을 것이라고 지적하며, 가자 정책의 실질적 변화는 불확실하다.",
+        "what_is_changing": "이스라엘 정치의 최대 변수였던 네타냐후 개인의 사법 리스크와 극우 연정 유지 압박이 제거됐다. 대신 이질적 정당들의 연합이 얼마나 오래 유지될지가 새로운 불안 요인으로 부상했다.",
+        "connection": "모로코의 가자 국제안정화군 파견 계획, 미국 허커비 대사의 서안 폭력 발언, 가자 공습 지속 등이 신정부 출범 첫 며칠과 겹치며 아이젠코트 정부의 대외 정책 시험대가 즉각 마련됐다.",
+        "signal": "군 출신 정치인이 복잡한 연합을 이끌며 집권하는 패턴이 이스라엘에서 반복되는 것은 사회 분열 속에서 안보 신뢰도를 가장 중요한 정치 자산으로 삼는 구조가 고착되고 있음을 보여준다.",
+        "what_to_watch": "아이젠코트 정부의 가자 작전 지속 여부, 연정 유지 가능성, 네타냐후의 야당 조직화와 사법 절차 향방"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "아이젠코트 연합은 이념적으로 이질적인 정당들로 구성돼 내부 균열 가능성이 크다. 네타냐후 지지층은 여전히 강력하며 조직화된 반정부 운동으로 전환될 가능성이 있다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "텔아비브 집회에서 드러난 찬반 충돌은 이스라엘 사회 내 정치적 양극화가 정권 교체 이후에도 해소되지 않았음을 보여준다. 특히 네타냐후 지지층의 거리 집회 조직화는 갈등의 외화(外化) 가능성을 시사한다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
+          "region": "Japan"
+        },
+        {
+          "source": "France24",
+          "link": "https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt",
+          "region": "Europe"
+        },
+        {
+          "source": "MercoPress",
+          "link": "https://en.mercopress.com/2026/12/11/eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into-opposition",
+          "region": "Latin America"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/eisenkot-and-his-coalition-the-man-who-brought-down-king-bibi/article71808742.ece",
+          "region": "India"
+        }
+      ]
+    }
+  ]
+}
