@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-15",
+  "session": "pm",
+  "time": "12:11",
+  "global_picture": {
+    "world_right_now": [
+      "플로리다 G20에서 미국-인도 무역협정 서명, 미국-베트남 합의 확정—트럼프식 양자 무역 재편이 실행 단계로 진입했다",
+      "푸틴이 G20 화상 연설에서 우크라이나 침공을 부인했고 유럽 정상들이 강하게 맞섰다—전선 외교가 국제 무대로 옮겨졌다",
+      "러시아가 크리스마스·새해 휴전을 확인했지만 자포리자 버스 공습이 같은 날 발생해 이행 가능성이 불투명하다",
+      "이란이 호르무즈 해협 봉쇄 해제 명령을 내렸고 카타르 LNG 공급이 3분의 1 삭감됐다—중동 전쟁의 에너지 충격이 가시화됐다",
+      "이스라엘 아이젠코트 신정부가 10·7 공격 조사위원회를 승인했고 모로코가 첫 이스라엘 주재 대사를 임명했다",
+      "호주 대형 사이버 공격이 Woolworths 공급망을 마비시켜 식료품 품귀 현상이 확산됐다",
+      "북한 김정은이 일본을 핵 표적으로 명시하며 핵 증강 계획 확대를 선언했다",
+      "Microsoft 365·Azure 연쇄 장애가 유럽과 아시아 항공·업무 인프라에 동시 타격을 줬다",
+      "OpenAI Skydive·Astra 등 AI 에이전트 제품들이 잇달아 출시되며 AI가 컴퓨터 조작 단계로 진화했다",
+      "ACLED 2026 보고서에서 전 세계 정치 폭력이 16% 증가—14억 명이 분쟁에 노출됐다"
+    ],
+    "emerging_signals": [
+      "AI 칩 담보 부채 2,320억 달러 돌파—AI 인프라 과열에 채권시장이 경고 신호를 보내고 있다",
+      "러시아 연계 기업 A7이 테더 USDT 약 104억 달러를 제재 우회 결제에 활용—스테이블코인이 국가 연계 금융 경로로 부상했다",
+      "AI가 수론 난제를 해결하는 논문을 발표—과학 연구 자동화가 실질적 단계로 진입할 가능성이 나타났다",
+      "소프트뱅크가 중국 연계 우려로 스카이볼트를 재매각—AI 인프라 기업의 중국 연결고리가 미국 스타게이트 사업에서 새로운 심사 기준이 됐다",
+      "케냐 정치 폭력 조직이 TikTok으로 용역 서비스를 광고—플랫폼이 오프라인 폭력 중개 시장이 되는 패턴이 확인됐다"
+    ],
+    "structural_trends": [
+      "트럼프 행정부가 다자 무역 체제를 양자 협상으로 대체하는 속도가 G20을 계기로 가속되고 있다",
+      "러시아와 이란이 국가 차원에서 에너지·통신 인프라를 사이버 공격 표적으로 삼는 하이브리드전이 서유럽과 중동으로 확산 중이다",
+      "미국의 AI 칩 수출 통제에 대응해 화웨이 어센드 중심의 중국 반도체 국산화가 구조적 전환점에 도달했다",
+      "이란 전쟁으로 인한 LNG·원유 공급 차질이 카타르·중동발 에너지 공급망을 장기적으로 재편하고 있다",
+      "홍역 사망자 급증과 미국의 제거 지위 상실로 선진국 내 백신 공백 문제가 구조적 공중보건 위협으로 굳어지고 있다"
+    ],
+    "what_changed_today": [
+      "미국-인도 무역협정이 타결 임박 단계에서 실제 서명으로 완료됐다",
+      "러시아가 연말 휴전을 공식 확인했으나 같은 날 자포리자 공습이 발생해 이행 가능성이 즉각 의문시됐다",
+      "이스라엘 신정부가 출범 직후 10·7 조사위원회를 승인하며 네타냐후 체제와 명시적으로 거리를 뒀다",
+      "호주 Woolworths 사이버 공격 피해가 단순 운영 차질에서 전국 단위 식료품 품귀로 확대됐다",
+      "북한이 비핵화 요구를 거부하고 일본을 핵 표적으로 명시하며 핵 증강 계획을 공식화했다"
+    ],
+    "what_to_watch_next": [
+      "러시아 크리스마스 휴전 선언 이후 실제 전선에서 교전이 멈추는지 24~48시간 내 확인",
+      "트럼프-시진핑 G20 회담 결과물—원유 정제 거래 구상이 구체적 합의로 이어지는지 여부",
+      "이란의 호르무즈 해협 봉쇄 해제 대응 조치와 카타르 LNG 가격 추가 상승 여부",
+      "이스라엘 10·7 조사위원회의 최종 권한 범위—네타냐후 등 전 정부 인사를 소환할 수 있는지",
+      "호주 Woolworths 공급망 복구 시한과 사이버 공격 배후 귀속 발표 여부",
+      "미국 스테이블코인 발행사 인가 절차 진행 속도와 OCC의 첫 승인 사례"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "트럼프 G20이 양자 무역 협정 서명 무대가 됐다—미국이 다자주의를 거래 외교로 대체하는 속도가 빨라졌다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국과 인도가 플로리다 G20 계기에 17% 관세를 골자로 한 잠정 무역협정에 서명했다. 인도는 향후 5년간 미국산 에너지·항공기·GPU·석탄 5,000억 달러어치를 구매하기로 했다. 미국과 베트남도 별도 무역 협정에 서명했으며, 캐나다는 대체 무역 파트너 다변화 현황을 트럼프에게 직접 설명했다.",
+        "why_it_matters": "세계 1·5위 경제국 간 무역 협정이 WTO 다자 체계가 아닌 정상 간 양자 협상으로 체결됐다. 이는 전후 국제 무역 질서의 구조적 전환점이 될 수 있다.",
+        "what_is_changing": "기존 다자 무역 협상 체제 대신 트럼프식 양자 거래 외교가 실질적 협정 생산 경로로 자리 잡고 있다. 각국이 미국과 개별 협상에서 유리한 조건을 얻기 위해 경쟁하는 구도가 굳어지고 있다.",
+        "connection": "인도-캐나다 CEPA 협상 타결도 같은 날 발표됐다. 미국 관세 압박이 타국들에 무역 상대 다변화를 압박하면서 역설적으로 미국 외 양자 협정도 동시에 증가하고 있다.",
+        "signal": "G20 정상회의 자체가 다자 협의 무대에서 미국 주도 양자 협정 체결 이벤트로 기능이 전환되고 있다는 초기 신호다.",
+        "what_to_watch": "미국-인도 협정의 의회 비준 절차, 협정에서 제외된 유제품·농산물 민감 품목의 후속 협상, 다른 아시아 국가들의 유사 협정 추진 동향"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "인도 입장에서는 미국 시장 접근을 보장받는 대신 에너지와 첨단 장비 수입원을 미국으로 고정하는 구조다. 단기 수출 이익은 명확하지만 에너지 수입 의존 다양성이 줄어드는 비용이 발생한다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "트럼프 행정부는 각국 지도자가 직접 협상 테이블에 나오도록 관세라는 압박 수단을 활용했다. G20 개최지를 자신의 골프 리조트로 삼은 점과 맞물려 외교와 비즈니스 이익이 혼합됐다는 비판이 제기된다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "인도 섬유·보석·해산물 수출업체는 관세 혜택으로 수혜를 받는 반면, 미국산 GPU 수입 의무화는 엔비디아 등 반도체 기업에 새로운 수요처를 열어준다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Times of India",
+          "link": "https://timesofindia.indiatimes.com/business/india-business/india-us-sign-historic-trade-deal-after-pm-modi-trump-meet-on-sidelines-of-g20-summit/articleshow/136733690.cms",
+          "region": "India"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+          "region": "India"
+        },
+        {
+          "source": "CBC News",
+          "link": "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss",
+          "region": "Canada"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+          "region": "Middle East"
+        }
+      ]
+    },
+    {
+      "headline": "G20 무대에서 푸틴이 침공을 부인하고 유럽이 반박했다—러시아-우크라이나 전쟁의 외교 전선이 마이애미로 옮겨졌다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "푸틴 대통령이 G20 화상 연설에서 우크라이나 전쟁을 침공이 아닌 '자결권의 문제'로 규정했다. 메르츠 독일 총리와 버넘 영국 총리가 강하게 반박했고, 메르츠는 시진핑에게 대러 압박을 통한 종전 중재를 직접 요청했다. 트럼프는 러시아의 크리스마스·새해 휴전 합의를 별도로 발표했으나, 같은 날 자포리자에서 버스 공습 사망자가 발생했다.",
+        "why_it_matters": "미국 주최 G20이 러시아-우크라이나 전쟁의 공개 외교 전장으로 변했다. 트럼프가 푸틴의 휴전 약속을 중재 성과로 발표하면서 유럽의 대러 압박 기조와 미국의 중재 노선이 충돌하고 있다.",
+        "what_is_changing": "과거 G20이 우크라이나 전쟁 비난 공동성명을 채택하던 패턴에서 벗어나, 미국이 러시아를 무대에 올리고 유럽이 개별 반박하는 구도로 바뀌었다.",
+        "connection": "독일 SPD의 슈베지히 신임 대표 체제 전환, 영국 버넘의 EU 관계 강화 움직임과 맞물려 유럽 내 대러 압박 연대 구조가 재편되고 있다.",
+        "signal": "트럼프가 휴전을 성과로 포장하는 반면 유럽이 독자 외교 행보를 강화하면서, 대서양 동맹의 우크라이나 전략 균열이 가시화되는 단계에 진입했다.",
+        "what_to_watch": "크리스마스 휴전 기간 실제 교전 중단 여부, 메르츠-시진핑 중재 요청에 대한 중국의 공식 반응, 트럼프의 포로 교환 발표 이행 일정"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프는 휴전 중재자 역할을 선점해 외교 성과로 제시하려 하지만, 유럽은 이를 러시아에 정당성을 부여하는 구도로 본다. 두 입장의 간극이 대서양 동맹의 균열로 이어질 수 있다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "휴전이 실현될 경우 에너지 가격과 유럽 재건 투자 흐름에 영향을 미치지만, 불안정한 휴전이 반복될수록 불확실성 프리미엄은 오히려 고착된다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        },
+        {
+          "source": "France24",
+          "link": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+          "region": "Europe"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+          "region": "Europe"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/trump-hosts-g20-amid-tensions-over-russia/article71815236.ece",
+          "region": "India"
+        }
+      ]
+    },
+    {
+      "headline": "이란이 호르무즈 봉쇄 해제 명령을 내리고 카타르 LNG가 삭감됐다—중동 전쟁의 에너지 충격이 글로벌 공급망에 직격했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국이 이란 해상 봉쇄를 재가동하고 항공·육상 운송 제재를 추가한 데 맞서 이란 최고 안보 당국자가 봉쇄 해제를 위한 명령을 발동했다. 같은 시기 카타르에너지는 인도 최대 LNG 계약 물량을 2027년에 3분의 1 삭감한다고 통보했으며, 이탈리아 에디슨도 계약 물량 중 3분의 1 삭감을 받아들였다. LNG 가격은 이란 전쟁 이후 25달러/MMBtu 수준을 유지하고 있다.",
+        "why_it_matters": "세계 LNG 물량의 약 20%가 호르무즈 해협을 통과한다. 이란의 봉쇄 대응 조치와 카타르 LNG 삭감이 동시에 진행될 경우 유럽과 아시아의 에너지 가격에 추가 상승 압력이 가해진다.",
+        "what_is_changing": "카타르가 그간 '안정적 LNG 공급국' 역할을 했으나 중동 전쟁 여파로 계약 이행 능력이 흔들리기 시작했다. 에너지 수입국들이 공급선 다변화 압박에 직면했다.",
+        "connection": "영국 전력망 운영 위기 경고, OECD 원유 재고 감소 지속, 미국 전략비축유 하락과 겹치면서 글로벌 에너지 완충 여력이 동시에 줄고 있다.",
+        "signal": "이란 전쟁이 호르무즈를 실질적 분쟁 해역으로 만들 경우, 과거 이론적 위험으로 취급되던 해협 봉쇄 시나리오가 현실화될 수 있다는 첫 번째 가시적 신호다.",
+        "what_to_watch": "이란의 호르무즈 봉쇄 해제 작전 실행 여부, 카타르 LNG 삭감에 대한 인도와 유럽의 대체 공급 계약 체결 속도, 미국의 추가 대이란 제재 범위"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "LNG 가격 고착화는 유럽 산업 경쟁력 약화와 아시아 수입국의 에너지 비용 급증으로 이어진다. 대체 공급원 확보 경쟁이 에너지 외교의 핵심 의제로 부상할 것이다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "미국의 해상 봉쇄 재가동은 이란 경제 압박 수단이지만, 호르무즈 긴장 고조는 미국의 중동 군사 운용 비용도 높인다. 사우디-이스라엘 관계 정상화 등 지역 외교와 연결된 복잡한 셈법이 작동한다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece",
+          "region": "India"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Cuts-Indias-Biggest-LNG-Contract-by-a-Third-for-2027.html",
+          "region": "Energy"
+        },
+        {
+          "source": "Economic Times",
+          "link": "https://economictimes.indiatimes.com/news/international/world-news/iran-drone-attack-kuwait-us-ali-al-salem-airbase-oil-exports-naval-blockade-economic-crisis-strait-of-hormuz-trump-saudi-arabia/articleshow/136731164.cms",
+          "region": "India"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+          "region": "Middle East"
+        }
+      ]
+    },
+    {
+      "headline": "이스라엘 신정부가 10·7 공격 조사위원회를 열었다—책임 규명 정치가 중동 외교 재편의 출발점이 됐다",
+      "trend_status": "Emerging",
+      "insight": {
+        "what_happened": "아이젠코트 신임 이스라엘 총리가 이끄는 새 내각이 2023년 10월 7일 하마스 공격에 대한 정보·안보 실패를 조사할 독립 위원회 설치를 승인했다. 이는 공격 이후 처음 이뤄지는 공식 조사로, 위원회 권한이 전임 네타냐후 총리의 책임에까지 미칠지가 최대 쟁점이다. 같은 날 모로코는 첫 이스라엘 주재 대사를 임명했고, 트럼프는 다음 주 아이젠코트와의 첫 회담을 예고했다.",
+        "why_it_matters": "조사위 설치는 이스라엘 내부 정치 재편의 신호탄이자, 주변 아랍 국가들이 이스라엘 신정부와 관계를 재설정하는 외교적 계기가 되고 있다.",
+        "what_is_changing": "네타냐후 체제에서 가자 전쟁 책임을 덮어두던 패턴에서 벗어나 공식 책임 규명 절차가 시작됐다. 모로코 대사 임명, EU 칼라스의 이스라엘 방문 등 외교 정상화 움직임이 신정부 출범과 동시에 진행되고 있다.",
+        "connection": "트럼프-아이젠코트 첫 회담, EU의 이스라엘 관계 재설정 논의, 모로코-이스라엘 대사 교환이 연쇄적으로 연결되며 중동 외교 지형이 빠르게 재편되고 있다.",
+        "signal": "이스라엘 신정부의 등장이 가자 전쟁 이후 중동 외교 질서 재편의 촉매 역할을 할 수 있다는 초기 신호다.",
+        "what_to_watch": "조사위원회의 최종 권한 범위 발표, 네타냐후 소환 여부, 이스라엘-레바논 긴장 지속 여부, 사우디아라비아의 이스라엘 관계 정상화 재개 가능성"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "조사위 권한이 전임 총리에게까지 미칠 경우 이스라엘 국내 정치에 대규모 책임 공방이 벌어질 수 있다. 반면 범위를 정보기관 실패에 한정하면 정치적 타협의 산물로 비판받을 가능성이 있다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "10월 7일 피해자 가족들은 수년간 조사를 요구해 왔다. 조사위 설치는 사회적 치유의 출발점이 될 수 있지만, 조사 결과가 불완전하다면 오히려 불신을 심화시킬 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "region": "Europe"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss",
+          "region": "Middle East"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+          "region": "Europe"
+        },
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+          "region": "North America"
+        }
+      ]
+    }
+  ]
+}
