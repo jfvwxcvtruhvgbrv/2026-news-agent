@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-16",
+  "session": "pm",
+  "time": "18:02",
+  "global_picture": {
+    "world_right_now": [
+      "마이애미 G20이 끝났다—도럴 선언이 채택됐지만 브라질은 서명을 거부했고, 기후는 사실상 의제에서 빠졌다",
+      "트럼프가 푸틴 편을 들었다—'젤렌스키는 평화를 원하지 않는다'는 발언이 나오자 젤렌스키는 전쟁이 끝나면 사임하겠다고 응수했다",
+      "러시아·우크라이나가 전쟁 최대 규모 포로 교환을 시작했다—1,000명 이상이 벨라루스 국경을 넘었다",
+      "트럼프와 시진핑이 반도체 협력 가능성을 띄웠다—중국 국영미디어 보도 기준이지만 미국 측 확인은 불분명하다",
+      "AI 사이버 공격이 국가 단위 경보 수준으로 올라갔다—호주, 뉴질랜드, 캐나다가 거의 동시에 대응 지침을 발령했다",
+      "인도가 EU와 FTA에 서명하고 미국과 5,000억 달러 무역 합의를 발표했다—글로벌 무역 재편의 중심축이 미국·EU·인도 삼각구도로 이동하고 있다",
+      "G20에서 트럼프와 밀레이가 AI 국제 규제를 차단했다—시진핑은 중국 주도 AI 거버넌스 기구 가입을 각국에 제안했다",
+      "유럽 극우가 제도 안으로 들어왔다—독일 AfD가 주 정부 차원에서 '재이주 사무소' 계획을 공식화했다",
+      "아이티 반갱단 작전으로 300명이 숨졌다—엘살바도르 군인도 사망하면서 외국군 개입의 비용 계산이 복잡해졌다",
+      "일본은행이 금리를 31년 만에 최고 수준으로 올릴 것이 거의 확실시된다"
+    ],
+    "emerging_signals": [
+      "한국이 LNG 가격 급등을 계기로 탈석탄 계획을 뒤집고 석탄 발전을 늘리기 시작했다—에너지 안보와 탄소 목표 간 긴장이 아시아 전역으로 번질 수 있다",
+      "AI 에이전트가 기업 직원 수를 넘어섰다는 첫 공개 주장이 나왔다—노동 시장과 조직 구조의 가정이 흔들릴 임계점이 가시화되고 있다",
+      "타이베이 시장이 상하이에서 중국과의 긴장 완화를 촉구했다—대만 내부 목소리가 갈리기 시작했다",
+      "사우디가 호르무즈 우회 에너지 인프라 협력을 가속하고 있다—중동 에너지 지리가 천천히 다시 그려지고 있다",
+      "타원곡선 이산로그를 L[1/2] 시간에 푼다는 미검증 프리프린트가 등장했다—사실로 확인될 경우 현재 공개키 암호 체계 전반이 위협받는다"
+    ],
+    "structural_trends": [
+      "미국이 주도하는 양자 무역 협정 네트워크가 WTO 체제를 대체하는 속도가 빨라지고 있다",
+      "AI 사이버 공격이 단순 기술 사고에서 국가 안보 위기 범주로 격상되고 있다",
+      "유럽 극우 정당이 항의 세력에서 집권 세력으로 전환하는 패턴이 뚜렷해지고 있다",
+      "중국이 글로벌 거버넌스 공백마다 자국 주도 기구를 제안하는 전략을 체계화하고 있다",
+      "러시아가 사이버·우주·정보 등 비군사 하이브리드 전쟁 도구를 동시 가동하며 충돌 범위를 확장하고 있다",
+      "AI가 수학·생명과학 등 기초 과학을 장악하기 시작하면서 연구 방법론 자체가 바뀌고 있다"
+    ],
+    "what_changed_today": [
+      "러시아·우크라이나 포로 교환이 실제로 시작됐다—어제 외교 전선 묘사에서 오늘 인도적 행동 단계로 넘어갔다",
+      "젤렌스키가 '전쟁이 끝나면 사임하겠다'고 공개 선언했다—어제까지 없던 새로운 협상 카드가 등장했다",
+      "트럼프가 G20 종료 후 AI 국제 규제를 명시적으로 거부했다—글로벌 AI 거버넌스 논의가 미중 양자 프레임으로 굳어지기 시작했다",
+      "인도가 EU FTA 서명과 미국 무역 합의를 하루 만에 동시에 발표했다—인도의 전략적 위치가 하루 사이 구체적 경제 계약으로 전환됐다",
+      "호주·뉴질랜드·캐나다가 거의 동시에 AI 사이버 공격 국가 경보를 발령했다—지역 단위 경고에서 다국 동시 대응 체제로 격상됐다"
+    ],
+    "what_to_watch_next": [
+      "미 특사단이 벨라루스에서 성사시킨 포로 교환이 실질적 휴전 협상으로 연결될지",
+      "트럼프·이재명 마러라고 정상회담에서 방위비 분담과 대북 정책 조율 결과",
+      "일본은행 이사회 금리 결정 발표—31년 만의 최고치 인상 여부",
+      "필리핀 사라 두테르테 탄핵 평결—무죄 시 2028년 대선 판도 급변",
+      "EU의 테슬라 운전 보조 시스템 승인 이후 중국 전기차 업체의 대응 전략",
+      "가나 반LGBT 법안 대통령 서명 여부—아프리카 인권 외교 갈등 확산 가능성",
+      "타원곡선 이산로그 프리프린트에 대한 암호학 커뮤니티의 검증 결과"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "트럼프가 G20을 끝냈다—'도럴 선언'이 나왔지만 기후는 빠지고, 미중은 반도체 협력을 띄웠다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국 마이애미 도럴에서 열린 G20 정상회의가 12월 15일 종료됐다. 규제 완화·에너지 확보·AI 민간 혁신·개방 공급망을 담은 '도럴 선언'이 채택됐지만 브라질은 기후 의제 배제를 이유로 서명을 거부했다. 트럼프와 시진핑은 2시간 반 넘게 비공개 만찬을 가졌으며 중국 측은 반도체 협력 가능성이 거론됐다고 밝혔다.",
+        "why_it_matters": "G20이 더 이상 다자 합의 플랫폼이 아니라 미국이 양자 거래를 묶는 무대로 기능하고 있음을 보여준다. 반도체 협력 발언이 사실이라면 미중 기술 전쟁의 새 국면을 의미하지만, 미국 측 확인이 없어 중국의 외교적 프레이밍일 수 있다.",
+        "what_is_changing": "기후·글로벌 보건·개발금융 등 기존 G20 의제가 에너지 안보·AI·무역 양자화로 대체되고 있다. 브라질의 서명 거부는 글로벌 사우스가 미국 주도 의제 설정에 균열을 만들 수 있음을 보여주는 첫 사례 중 하나다.",
+        "connection": "남아공 대통령 배제, 푸틴 영상 연설, 인도·미국 5,000억 달러 합의 발표가 같은 무대에서 동시에 이뤄지면서 G20이 미국 대외 정책의 집행 도구로 재설계되는 양상이다.",
+        "signal": "다자주의가 도구적으로만 활용되는 세계에서 개별 국가들이 선택적으로 이탈하거나 대항 블록을 구성하는 압력이 커질 것임을 시사한다.",
+        "what_to_watch": "반도체 협력의 구체적 품목과 수출 규제 변경 여부, 브라질의 반발이 남미 국가 연대로 확산되는지, 중국 주도 AI 거버넌스 기구에 호응하는 국가 수"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프가 G20을 협상 테이블로 활용해 단기 거래를 성사시키는 동안, 기후·인권·다자 규범 등 장기 의제는 의도적으로 배제됐다. 푸틴의 영상 연설을 용인한 것은 러시아를 외교적으로 복권시키는 효과를 낳았다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "도럴 선언의 핵심은 규제 완화와 민간 혁신 우선이다. 브라질의 서명 거부는 기후 연계 무역 조건(탄소국경조정 등)을 지지하는 국가들의 협상력이 약화될 수 있음을 뜻한다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "AI 규제를 국제 규범이 아닌 미중 양자 프레임으로 처리하겠다는 트럼프의 선언은 EU와 여타 중견국이 독자적 AI 거버넌스를 구축할 동기를 더 높인다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "SCMP (Hong Kong)",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3378280/g20-summit-day-2-highlights-xi-trump-dinner-doral-declaration-minus-brazil-and-more",
+          "region": "China"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+          "region": "Europe"
+        },
+        {
+          "source": "MercoPress",
+          "link": "https://en.mercopress.com/2026/12/15/brazil-refuses-to-sign-g20-doral-declaration-as-lula-says-summit-ignored-climate",
+          "region": "Latin America"
+        },
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "region": "North America"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+          "region": "Business"
+        }
+      ]
+    },
+    {
+      "headline": "트럼프가 젤렌스키를 압박하는 사이 젤렌스키는 '전쟁이 끝나면 사임하겠다'고 선언했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "트럼프는 G20 종료 후 푸틴은 평화 합의를 원하지만 젤렌스키는 그렇지 않은 것 같다고 발언했으며, 우크라이나 내 선거 실시도 압박했다. 이에 맞서 젤렌스키는 로이터 단독 인터뷰에서 러시아가 전쟁을 끝낸다면 자신이 사임하고 향후 선거에도 출마하지 않겠다고 밝혔다. 푸틴은 G20 영상 연설에서 평화 개방성을 내비쳤으나 유럽 지도자들은 강하게 반발했다.",
+        "why_it_matters": "트럼프가 사실상 러시아의 협상 프레임(우크라이나 정부 정당성 문제)을 공개 채택했다는 점에서 대서양 동맹의 균열이 가시화됐다. 젤렌스키의 사임 조건부 발언은 협상 테이블을 열어두기 위한 최대 양보 신호로 읽힌다.",
+        "what_is_changing": "우크라이나 전쟁의 협상 주도권이 키이우와 모스크바에서 워싱턴으로 이동하고 있다. 미국이 우크라이나의 정치적 조건을 협상 카드로 쓰기 시작했다는 점에서 기존 지원 패턴과 달라진다.",
+        "connection": "같은 시기 러시아·우크라이나가 최대 규모 포로 교환을 미국 중재로 성사시킨 것은, 협상 채널이 열려 있음을 보여주는 동시에 종전과 무관한 인도적 거래임을 명심해야 한다.",
+        "signal": "2027년 협상 국면이 열릴 경우 우크라이나는 영토보다 주권 보장을 먼저 요구할 가능성이 높아졌다.",
+        "what_to_watch": "미국 특사단의 벨라루스 포로 교환 중재 성과, 유럽 국가들이 트럼프 중재안에 동조할지 아니면 독자 외교 채널을 강화할지, 젤렌스키 사임 발언에 대한 러시아 측 공식 반응"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프가 협상 편의상 러시아의 논리를 채택하면서 나토 동맹의 대우크라이나 연대가 외부 균열에 노출됐다. 젤렌스키의 사임 카드는 러시아가 '우크라이나 정부 교체'를 평화 조건으로 내세우는 논리를 무력화하려는 전술이다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "우크라이나 국내에서는 대통령 사임 가능성 발언이 전쟁 피로감과 맞물려 복잡한 여론을 형성할 수 있다. 전쟁 5년 차에 접어든 사회의 협상 수용성 변화가 변수다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+          "region": "Europe"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+          "region": "Business"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/",
+          "region": "Japan"
+        },
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "region": "North America"
+        }
+      ]
+    },
+    {
+      "headline": "AI 사이버 공격이 국가 경보 수준이 됐다—호주, 뉴질랜드, 캐나다가 거의 동시에 대피 지침을 발령했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "뉴질랜드 정부가 사이버 위협 대비 사흘치 식량·현금 비축을 권고하는 첫 공식 경보를 발령했다. 호주에서는 울워스, 분닝스 등 대형 유통사와 정부기관이 잇따라 해킹 피해를 입었고 울워스는 온라인 쇼핑을 2027년까지 재개하지 못한다고 밝혔다. 캐나다 정보기관은 AI 기반 사이버 공격이 국가 안보 위협 수준에 이르렀다고 경고하며 오프라인 백업과 현금 비축 등 개인 대응 수칙을 공개했다. 영국 총리 버넘도 G20에서 AI 공격으로 은행 현금 인출이 차단될 수 있다고 경고했으며, Allstate는 대규모 장애 원인이 AI 기반 사이버 공격이었음을 인정했다.",
+        "why_it_matters": "사이버 공격이 단일 기업의 보안 문제를 넘어 사회 기반 시설과 금융 시스템을 위협하는 국가 안보 사안으로 격상됐다. 거의 동시에 여러 선진국 정부가 민간에 물리적 대피 준비를 권고한 것은 사실상 전례가 없다.",
+        "what_is_changing": "기존 사이버 보안이 기업과 IT 부서의 영역이었다면, 이제 국가가 시민에게 디지털 중단을 대비한 물리적 비상 대비를 요청하는 단계로 넘어갔다. AI가 공격 자동화·고도화 도구로 명시적으로 지목되기 시작했다.",
+        "connection": "러시아의 하이브리드 전쟁이 우주·에너지·사이버로 동시 확장되는 흐름, MetLife·CDS 슈퍼스토어 등 금융·소매업종의 연쇄 피해, 영국의 러시아 FSB 산하 부대 제재와 맥락이 겹친다.",
+        "signal": "AI 기반 공격이 임계 인프라를 겨냥하는 패턴이 확인되면서, 사이버 공격이 전통적 전쟁 행위와 동등한 대응 수위를 요구하는 외교·안보 압력이 커질 수 있다.",
+        "what_to_watch": "호주 앨바니지 총리의 주·연방 화상 회의 결과, 울워스 온라인 서비스 복구 일정 변경 여부, 캐나다·뉴질랜드 경보가 국제 사이버 공조 논의로 이어지는지, 공격 배후 귀속(attribution)이 공개될지"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "정부가 민간에 물리적 비상 비축을 권고하는 행위는 국민이 체감하는 위협 수위를 올리는 동시에 정부 대응 능력에 대한 신뢰도 시험이 된다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "울워스 사례는 사이버 공격 한 번으로 대형 유통사의 핵심 사업 채널이 1년 가까이 마비될 수 있음을 보여준다. 보험·소매·금융 전반의 사이버 리스크 보험료와 보안 투자 기준이 재조정될 가능성이 크다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "AI가 공격 도구로 명시된 사건들이 쌓이면서, AI 안전 논의가 모델 정렬(alignment)에서 사이버 무기화 방지로 무게 중심이 이동하는 압력이 생긴다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+          "region": "Europe"
+        },
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+          "region": "Europe"
+        },
+        {
+          "source": "CBC News Top Stories",
+          "link": "https://www.cbc.ca/news/politics/ai-cyberattacks-report-9.7462628?cmp=rss",
+          "region": "North America"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+          "region": "Middle East"
+        },
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "region": "미국"
+        }
+      ]
+    }
+  ]
+}
