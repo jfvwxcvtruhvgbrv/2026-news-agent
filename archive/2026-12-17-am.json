@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-17",
+  "session": "am",
+  "time": "02:52",
+  "global_picture": {
+    "world_right_now": [
+      "러시아-우크라이나, 개전 이후 최대 규모 포로 교환을 완료했으나 같은 날 러시아 미사일 공격이 계속돼 평화의 간극은 여전히 크다",
+      "인도-EU 자유무역협정이 브뤼셀에서 공식 서명되며 세계 GDP의 25%를 아우르는 역대 최대급 무역 블록이 형성됐다",
+      "G20에서 트럼프-시진핑이 AI 칩 협력 가능성을 띄웠지만 실질 성과는 없었고, 브라질은 기후 조항 부재를 이유로 도럴 선언 서명을 거부했다",
+      "이스라엘군이 시리아 남부 유엔 평화유지군 초소를 오폭해 네팔 병사 2명이 사망하며 중동 긴장이 새 전선으로 번졌다",
+      "북한이 G20 기간 중 황해 방향으로 단거리 탄도미사일을 발사해 한반도 긴장을 재점화했다",
+      "미국 4개 주가 주요 AI 기업을 상대로 독립 안전 감독을 요구하는 소송을 제기했고, 민주당은 'AI 권리장전'을 공개했다",
+      "AI 데이터센터 전력 수요를 충당하기 위해 미국에서 가스발전소 최소 130기가 추가로 계획되며 연간 캐나다 수준의 온실가스 배출이 예고됐다",
+      "미국 주식시장이 2026년 연초 이후 상승분을 모두 반납하고 비트코인도 4만 3천 달러대로 급락하는 등 금융시장 전반에 조정 압력이 커졌다",
+      "독일 동부 작센안할트주 AfD 주정부가 재이민 사무소 설치와 공영방송 계약 종료 표결을 밀어붙이며 전후 정치 합의 구조에 균열을 냈다",
+      "유럽 전기차 등록이 사상 최대를 기록했지만 독일 완성차 업계는 전동화 전환에서 뒤처지고 있다는 경고가 나왔다"
+    ],
+    "emerging_signals": [
+      "러시아가 AI 생성 구인광고로 외국인을 용병 모집한다는 의혹이 복수 AI 기업의 공동 조사로 확인되며 AI 무기화의 새 차원이 열리고 있다",
+      "AI 에이전트를 겨냥한 설정파일 변조 악성코드가 등장하며 AI 인프라 자체가 사이버 공격의 표적이 되는 패턴이 가시화되고 있다",
+      "고압 조건에서 0℃ 부근 초전도가 세 연구팀에 의해 독립적으로 보고되며 소재 과학의 경계선이 조금씩 이동하고 있다",
+      "이스라엘 신정부 출범 직후 모로코가 첫 대사를 임명하고, 사우디아라비아가 정상화 압박을 받으며 중동 외교 지형이 빠르게 재편되고 있다",
+      "케냐 정치폭력 조직이 TikTok으로 서비스를 광고하며 디지털 플랫폼이 오프라인 폭력의 모집 채널로 진화하고 있다"
+    ],
+    "structural_trends": [
+      "AI 인프라 수요가 글로벌 에너지·탄소 예산과 정면 충돌하는 구조적 갈등이 본격화되고 있다",
+      "미국 주(州) 정부들이 AI 기업 소송·규제·입법 등 다양한 경로로 연방 정부의 AI 정책 공백을 채우려는 흐름이 가속되고 있다",
+      "유럽에서 AfD 등 극우 정당이 지방 권력을 장악한 뒤 공영방송과 이민 정책을 직접 흔드는 패턴이 반복되고 있다",
+      "러시아-우크라이나 전쟁에서 협상 형식의 제스처(포로 교환, 휴전 제안)가 미국 외교를 묶어두는 전략적 수단으로 활용되고 있다",
+      "인도가 EU, 미국과 연달아 무역협정을 체결하며 글로벌 공급망에서 대안 거점으로 부상하는 속도가 빨라지고 있다"
+    ],
+    "what_changed_today": [
+      "러시아-우크라이나 포로 교환이 단순 협상 신호에서 역대 최대 규모 실행으로 현실화됐다",
+      "인도-EU FTA가 협의 단계에서 공식 서명으로 완결되며 20억 명 대상 무역 블록이 출범했다",
+      "이스라엘군의 유엔 시설 오폭이 사상자를 낸 확인된 사건으로 보고됐고, 유엔 사무총장이 직접 거론했다",
+      "트럼프가 G20에서 젤렌스키의 협상 의지를 공개적으로 의심하는 발언을 내놓으며 미국-우크라이나 관계에 새 긴장 요소가 추가됐다"
+    ],
+    "what_to_watch_next": [
+      "이재명-트럼프 마러라고 정상회담 결과 및 전시작전통제권 전환 목표 연도 발표 여부",
+      "우크라이나-러시아 48시간 휴전 3회 합의의 실제 이행 여부와 러시아 추가 미사일 공격 지속 여부",
+      "미 대법원의 트럼프-캐럴 명예훼손 항소 심리 및 미국 AI 기업 소송 진행 상황",
+      "이스라엘군 유엔 오폭 사건에 대한 유엔 안보리 반응과 이스라엘 신정부의 대응 발표",
+      "인도-EU FTA 비준 절차 개시 시점 및 미국의 대중 AI 칩 수출 완화 가능성 구체화 여부",
+      "독일 작센안할트 AfD 정책에 대한 연방 정부의 헌법적 대응 여부"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "러시아-우크라이나, 개전 이후 최대 포로 교환 완료—그러나 미사일은 여전히 날아왔다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "벨라루스를 경유지로 러시아와 우크라이나가 이틀에 걸쳐 총 2,000명 이상의 전쟁포로를 교환했다. 미국 특사 쿠슈너와 위트코프가 현장에 참석했으며, 같은 시기 러시아의 미사일 공격으로 사망자가 발생했다.",
+        "why_it_matters": "포로 교환은 2022년 전면 침공 이후 최대 규모로, 미국이 중재자 역할을 맡았다는 신호를 준다. 그러나 공격이 동시에 계속됐다는 사실은 협상 제스처와 전장 현실 사이의 간극이 여전함을 보여준다.",
+        "what_is_changing": "트럼프 행정부가 직접 현장 외교에 나서며 우크라이나 종전 협상의 주도권을 미국이 쥐려는 움직임이 가시화되고 있다. 동시에 트럼프는 젤렌스키의 협상 의지에 공개적으로 의문을 제기하며 압박 수위를 높였다.",
+        "connection": "젤렌스키는 러시아가 전쟁을 멈추면 대통령직에서 물러날 수 있다는 입장을 밝혔다. 러시아는 한편으로 이달과 1월에 48시간 휴전 3회 합의를 내세우며 협상 의지를 과시하고 있다는 분석이 나왔다.",
+        "signal": "러시아가 제한적 제스처로 트럼프 행정부의 관여를 유지하면서 실질적 양보는 피하는 전략을 구사하고 있다는 평가가 등장하고 있다. 협상 국면 진입인지, 전술적 지연인지를 가르는 분기점이 가까워지고 있다.",
+        "what_to_watch": "48시간 휴전 합의의 실제 이행 여부, 러시아의 추가 군사 행동 지속 여부, 미국이 우크라이나에 가하는 협상 압박의 강도 변화"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프 행정부는 포로 교환 현장 참석을 통해 중재자 역할을 과시했지만, 쿠슈너가 전쟁 책임 귀속 질문에 답하지 않은 점은 미국의 중립성 의문을 낳는다."
+        },
+        {
+          "frame": "Strategic View",
+          "summary": "러시아가 포로 교환과 휴전 제안이라는 협상 신호를 보내면서도 미사일 공격을 멈추지 않는 패턴은, 국제사회 압박을 흘려보내며 전선 현상을 유지하려는 전략으로 읽힌다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867",
+          "region": "Europe"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war",
+          "region": "Middle East"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/commentary/2026/12/16/world/putins-g20-victory/",
+          "region": "Japan"
+        }
+      ]
+    },
+    {
+      "headline": "인도-EU 자유무역협정 서명—세계 GDP 25%를 묶는 역대 최대급 무역 블록이 출범했다",
+      "trend_status": "Emerging",
+      "insight": {
+        "what_happened": "인도와 EU가 브뤼셀에서 자유무역협정에 공식 서명했다. 인도는 관세 품목의 97%, 교역액 기준 최대 99.5%에서 유럽 시장 특혜 접근을 확보했으며, 모디 총리는 5년 내 교역 두 배 확대를 목표로 제시했다.",
+        "why_it_matters": "약 20억 명을 아우르고 세계 GDP의 약 25%를 포괄하는 이 협정은 미중 무역 갈등이 심화되는 가운데 인도를 글로벌 공급망의 핵심 대안 거점으로 공식화하는 의미를 갖는다.",
+        "what_is_changing": "인도는 EU 협정에 앞서 미국과도 잠정 무역협정을 체결했다. 두 협정이 동시에 작동하면 인도는 서방 주요 시장 모두에 특혜 접근권을 갖는 유일한 대형 신흥국이 된다.",
+        "connection": "미국의 대중 반도체 수출 규제 강화와 미국 매치법(동맹국 수출통제 미국 기준 맞추기) 추진이 맞물리면서, 인도의 대서방 무역 협정 체결은 공급망 재편에서 전략적 이점을 더욱 키운다.",
+        "signal": "인도가 미·중 모두와 선택적 관계를 유지하면서도 서방 무역 체계로 빠르게 편입되는 흐름은, 글로벌 공급망의 '차이나+1' 전략이 제도화 단계로 진입했음을 보여주는 신호다.",
+        "what_to_watch": "EU와 인도 의회의 비준 절차 일정, 협정이 적용되는 첫 품목 범위, 중국의 반응과 미국의 인도-EU 협력에 대한 입장"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "약 330억 달러 규모의 인도 수출이 즉각적인 무관세 혜택을 받게 되며, 노동집약적 제조업과 IT 서비스 분야를 중심으로 고용과 투자 확대가 기대된다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "EU는 미국 트럼프 행정부의 보호무역 압박에 맞서 인도라는 거대 파트너를 확보함으로써 다자 무역 체계 유지의 명분을 강화했다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Times of India",
+          "link": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-how-mother-of-all-trade-deals-benefits-india-what-gets-cheaper-for-you-sector-wise-impact-top-10-points/articleshow/136793991.cms",
+          "region": "India"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556",
+          "region": "Europe"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+          "region": "India"
+        }
+      ]
+    },
+    {
+      "headline": "AI 데이터센터가 미국에 가스발전소 130기를 추가 계획하게 만들었다—기후 비용이 가시화되고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "AI 데이터센터의 전력 수요 급증에 대응해 미국에 최소 130기의 신규 가스발전소가 계획된 것으로 분석됐다. 이 발전소들이 가동되면 연간 약 8억 6,400만 톤의 온실가스가 배출될 수 있으며, 이는 캐나다나 독일의 연간 배출량에 맞먹는다.",
+        "why_it_matters": "AI 성장이 기후 목표와 정면 충돌하는 구조적 갈등이 수치로 처음 명확히 드러났다. G20이 기후 조항을 선언에서 뺀 시점과 겹쳐, 국제 기후 거버넌스 공백이 실물 에너지 투자로 채워지는 흐름이 가속되고 있다.",
+        "what_is_changing": "과거에는 AI와 기후 목표가 별개 의제로 다뤄졌다면, 이제는 AI 인프라 투자 결정이 곧 탄소 배출 결정이 되는 단계로 진입했다. 에너지 기업과 빅테크의 이해관계가 화석연료 쪽으로 재정렬되고 있다.",
+        "connection": "브라질 룰라 대통령이 G20 도럴 선언 서명을 거부하며 '18년 만에 처음으로 기후를 외면한 정상회의'라고 비판한 것과 직결된다. 또한 유럽 전기차 호황과 독일 완성차 업계의 뒤처짐과도 에너지 전환 속도라는 하나의 맥락으로 연결된다.",
+        "signal": "AI 인프라의 에너지 소비가 국가 단위 탄소 예산에 영향을 줄 만큼 커진 것은, 향후 AI 규제 논의에 에너지·기후 기준이 반드시 포함돼야 한다는 압력으로 이어질 초기 신호다.",
+        "what_to_watch": "미국 환경 당국의 대응, AI 기업들의 에너지 조달 계획 공개 여부, 유럽의 AI 에너지 소비 규제 도입 가능성"
+      },
+      "perspectives": [
+        {
+          "frame": "Technology View",
+          "summary": "AI 기업들은 대규모 연산 인프라 없이는 경쟁력을 유지할 수 없다는 논리로 에너지 소비 확대를 정당화하지만, 이는 탈탄소화 약속과 근본적으로 충돌한다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "가스발전소 추가 건설은 에너지 기업에 단기 수익 기회를 주지만, 좌초자산 리스크와 탄소세 부담이 중장기적으로 비용을 되돌릴 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+          "region": "Europe"
+        },
+        {
+          "source": "MercoPress",
+          "link": "https://en.mercopress.com/2026/12/15/brazil-refuses-to-sign-g20-doral-declaration-as-lula-says-summit-ignored-climate",
+          "region": "Latin America"
+        }
+      ]
+    },
+    {
+      "headline": "미국 4개 주가 AI 기업을 고소했고, 민주당은 'AI 권리장전'을 꺼냈다—연방 공백을 주와 의회가 채우고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국 4개 주 정부가 주요 미·중 AI 기업들을 상대로 독립적 안전 감독을 요구하는 소송을 제기했다. 같은 날 민주당 하원 원내대표 제프리스는 AI 규제 계획을 담은 'AI 권리장전'을 공개하며 내년 다수당 취득 시 우선 과제로 삼겠다고 밝혔다.",
+        "why_it_matters": "트럼프 행정부가 G20에서 AI 국제 감독을 거부한 직후, 주 정부와 야당이 동시에 규제 공백을 메우려는 움직임을 보이는 것은 미국 AI 거버넌스 갈등이 내부로 향하고 있음을 보여준다.",
+        "what_is_changing": "AI 규제 논의가 '언젠가 필요한 것'에서 '지금 법정과 의회에서 싸우는 것'으로 전환됐다. 주 정부가 연방 정부를 앞서는 패턴은 과거 기후 규제, 개인정보 보호에서도 반복된 구조다.",
+        "connection": "구글 FTC 합의(10억 달러, 학교 AI 옵트아웃 허용), 캘리포니아 엔비디아 AI 칩 절도 사건으로 의회 유통 경로 질의 등 AI를 둘러싼 법적·정치적 압박이 동시 다발적으로 발생하고 있다.",
+        "signal": "AI 기업 소송과 입법 시도가 동시에 진행되는 것은 AI 산업에 대한 사회적 계약이 재협상되는 초입 단계임을 보여주는 신호다.",
+        "what_to_watch": "소송 법원 수리 여부 및 판결 방향, 민주당의 의회 복귀 후 AI 권리장전 입법 추진 속도, 트럼프 행정부의 대응 방식"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "주 정부 소송은 연방 규제 공백에 대한 정치적 대응이자, 2028년 대선을 겨냥한 민주당의 'AI 책임' 프레임 선점 전략으로도 읽힌다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "주마다 다른 AI 규제가 생기면 기업은 50개 주에 맞는 개별 컴플라이언스 비용을 부담하게 돼, 역설적으로 규모가 큰 빅테크에 유리한 환경이 만들어질 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "CBC News",
+          "link": "https://www.cbc.ca/news/world/us-states-sue-ai-9.7463647",
+          "region": "North America"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/article71823432.ece",
+          "region": "India"
+        },
+        {
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+          "region": "North America"
+        }
+      ]
+    },
+    {
+      "headline": "이스라엘군이 시리아 유엔 초소를 오폭해 평화유지군 2명이 숨졌다—중동 긴장이 새 전선으로 번졌다",
+      "trend_status": "Emerging",
+      "insight": {
+        "what_happened": "이스라엘군의 포격이 시리아 남부 골란고원 인근의 유엔 평화유지군 초소를 타격해 네팔 출신 평화유지군 2명이 사망하고 10여 명이 부상을 입었다. 이스라엘군은 의도치 않은 타격이었다고 해명했으나 시리아 외무부는 고의적 공격이라며 강하게 규탄했다.",
+        "why_it_matters": "유엔 평화유지군이 직접 사망한 사건은 이스라엘의 대 유엔 관계에 외교적 부담을 주고, 시리아 내 이스라엘군 작전에 대한 국제사회 비판을 높인다. 유엔 사무총장이 직접 거론하며 국제 의제로 올랐다.",
+        "what_is_changing": "이스라엘 신정부 출범 직후 발생한 이 사건은 아이젠코트 신임 총리의 대외 이미지 관리에 즉각적 도전이 됐다. 이스라엘이 시리아 내 작전을 계속하면서 유엔 시설과의 충돌 위험이 구조적으로 높아지고 있다.",
+        "connection": "이스라엘 신정부 출범에 따른 중동 각국의 기대와 우려, 레바논 평화유지군 철수 관련 유엔 안보리 결의 논의와 맞물려 유엔의 중동 평화유지 임무 전반에 대한 재검토 압력이 커지고 있다.",
+        "signal": "이스라엘군의 시리아 작전 반경이 유엔 시설과 중첩되는 빈도가 높아지는 것은 중동 긴장이 단순 분쟁 당사자를 넘어 국제 기구와 제3국 군인들을 위험에 노출시키는 단계로 진입했음을 보여준다.",
+        "what_to_watch": "유엔 안보리의 공식 반응, 이스라엘 내부 조사 결과, 프랑스 주도 레바논 평화유지군 결의 표결 결과"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "이스라엘 신정부는 취임 직후 외교적 부담을 안게 됐으며, 유럽 국가들을 중심으로 이스라엘 시리아 작전에 대한 공개 비판 목소리가 커질 가능성이 높다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "네팔 출신 유엔 평화유지군이 희생됨으로써 중동 분쟁의 비용이 분쟁 당사자가 아닌 제3세계 국가 군인들에게 전가되는 불균형 구조가 다시 주목받고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "region": "Europe"
+        },
+        {
+          "source": "France24",
+          "link": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+          "region": "Europe"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+          "region": "Middle East"
+        }
+      ]
+    }
+  ]
+}
