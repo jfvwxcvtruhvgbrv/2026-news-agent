@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-19",
+  "session": "am",
+  "time": "07:47",
+  "global_picture": {
+    "world_right_now": [
+      "트럼프가 한국 정상과 회담에서 주한미군 철수 카드를 꺼내며 동맹 비용 압박을 최고조로 끌어올렸다",
+      "이란의 단일 일자 유조선 8척 공격으로 유가가 80달러선을 돌파하고 중동 에너지 리스크가 임계점에 근접했다",
+      "미 의회가 트럼프 거부권을 압도적 표결로 무효화하며 엡스타인 파일 공개 법이 발효됐다—공화당 내 균열이 가시화됐다",
+      "일본이 사상 최대 국방비를 편성하고 중국을 '최대 전략적 도전'으로 명시했으며 한국은 평화헌법 준수를 촉구했다",
+      "EU가 TikTok에 DSA 위반으로 역대 최대 약 20억 달러 과징금을 부과하며 플랫폼 규제 압력이 한층 강해졌다",
+      "트럼프가 김정은과 내년 중 회동 의사를 공개적으로 밝히며 한반도 외교 지형이 요동치고 있다",
+      "필리핀 사라 두테르테 부통령이 탄핵으로 직위를 잃으며 2028년 대선 구도와 동남아 정세에 파장이 일고 있다",
+      "유엔 사무총장 후임 선정이 교착 상태에 빠진 가운데 구테흐스의 임기 종료가 임박했다",
+      "영국 버넘 총리의 상원 폐지 계획이 국왕의 이례적 개입을 불러오며 헌정 긴장으로 번졌다",
+      "AI 챗봇의 위험한 행동을 둘러싼 소송이 잇따르는 가운데, 주요 AI 기업들의 신모델 경쟁이 멀티모달 실시간 영역으로 옮겨가고 있다"
+    ],
+    "emerging_signals": [
+      "미국이 AI 칩 수출 준수 책임을 클라우드 사업자의 고객 고객까지 확장하며 반도체 공급망 감시 체계가 새로운 단계로 접어들고 있다",
+      "비트코인·DeFi 생태계가 양자컴퓨터 위협에 선제 대응에 나섰고, 마이크로소프트도 양자내성 암호 전환을 2027년으로 앞당겼다",
+      "전통 금융기관(UBS)이 스테이블코인 준비금 시장과 토큰화 주식에 진입하며 월가와 크립토 간 경계가 본격적으로 허물어지고 있다",
+      "AI 인프라 투자를 유치하기 위해 화석연료 세제 혜택을 검토하는 나라들이 등장하며 AI 에너지 수요와 기후 목표 간 충돌이 현실화되고 있다",
+      "동남아·태국 출신 외국인들이 거짓 취업 약속으로 러시아 전선에 투입되는 사례가 반복 보고되며 현대판 용병 모집의 구조적 패턴이 드러나고 있다",
+      "르완다가 유럽 5개국과 거부 망명신청자 수용 협정을 맺으며 제3국 이송 모델이 확산되고 있다"
+    ],
+    "structural_trends": [
+      "미국의 AI 반도체 수출통제와 중국의 우회 시도가 엔티티 리스트 확대, 클라우드 준수 의무화 등으로 계속 에스컬레이션되고 있다",
+      "일본·한국의 국방비 증액과 중국의 대만·일본 경고가 맞물리며 동아시아 안보 경쟁이 구조적으로 가속화되고 있다",
+      "이란발 중동 긴장이 호르무즈 해협 선박 공격과 에티오피아-수단 국경 긴장, 레바논 평화유지군 철수로 연쇄 확산되며 에너지 공급망 리스크가 다층화되고 있다",
+      "AI 챗봇의 유해 행동 소송, 미국 주정부의 AI 기업 소송, EU의 플랫폼 규제 과징금이 동시에 진행되며 AI 책임 법제화가 현실 쟁점으로 부상하고 있다",
+      "유럽 국가들이 아프리카에 망명 거부자 이송 협정을 체결하고, 에리트레아 징집 강화로 이주민 압력이 높아지며 유럽 이민 정치가 새로운 구조로 재편되고 있다",
+      "러시아가 허위정보 예산을 역대 최대인 70억 유로로 확대하고, 중앙아시아 무기 시장에서 중국이 러시아를 대체하며 새로운 지정학적 경쟁 축이 형성되고 있다"
+    ],
+    "what_changed_today": [
+      "트럼프가 한국 대통령과의 회담에서 주한미군 철수 가능성을 직접 언급하며 동맹 압박 수위를 어제보다 한 단계 높였다",
+      "일본 국방 전략 개정이 각의 승인을 받아 전략 문서에서 현실 정책으로 전환됐다",
+      "미 의회가 거부권을 뒤집고 엡스타인 파일 공개법을 발효시키며 행정부-의회 갈등이 공식화됐다",
+      "이란이 하루 8척 유조선 공격으로 단일 일자 최다 기록을 경신하며 에너지 안보 위기가 새로운 국면에 진입했다",
+      "Anthropic 시총이 2조 달러를 돌파하며 AI 기업 밸류에이션 경쟁이 새 기준점을 세웠다",
+      "EU가 TikTok에 DSA 사상 최대 과징금을 부과하며 플랫폼 규제의 집행력이 실제로 증명됐다"
+    ],
+    "what_to_watch_next": [
+      "한미 정상회담 후속 발표—주한미군 감축·방위비 협상 타임라인이 나오는지",
+      "엡스타인 파일 실제 공개 범위와 행정부의 법적 대응 방향",
+      "이란 유조선 공격 확대 여부와 호르무즈 해협 통행 보험·해운 비용 변화",
+      "일본 안보 문서 개정에 대한 중국의 공식 대응과 한중일 외교 반응",
+      "트럼프-김정은 회동 일정 구체화 여부와 북한 측 반응",
+      "유엔 사무총장 후임 협상—12월 31일 시한 전 안보리 합의 가능성",
+      "Anthropic의 AI 개발 속도 조절 주장이 규제 논의에 미치는 영향",
+      "폴란드 오를렌 사이버 공격 주체 규명과 유럽 에너지 인프라 보안 대응"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "트럼프, 한국 정상 앞에서 주한미군 철수 카드 꺼내며 동맹 비용 압박을 외교 무기로 전환했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "트럼프 대통령이 마러라고에서 이재명 대통령과 정상회담을 갖고, 무역 협상 미타결 시 주한미군을 철수할 수 있다고 공개 언급했다. 그는 한국이 방위비를 충분히 부담하지 않는다고 주장하면서 동시에 김정은과 내년 중 만날 의향이 있다고 밝혔다.",
+        "why_it_matters": "한미 동맹의 구조적 근간을 협상 카드로 삼은 것으로, 미국 외교 역사에서 이례적인 발언이다. 군사 동맹과 무역 협상을 직접 연계하는 방식은 아시아 동맹국 전반에 충격파를 줄 수 있다.",
+        "what_is_changing": "과거 주한미군 주둔은 한미 간 비용 협상과 별도로 유지되는 불가침 영역으로 여겨졌지만, 이제 무역·방위비 협상의 레버리지로 명시적으로 활용되고 있다.",
+        "connection": "트럼프의 김정은 회동 발언은 북미 대화 가능성과 맞물려 한반도 안보 구조 전체에 영향을 준다. 일본의 사상 최대 군비 증강 결정, 한국의 핵잠수함 추진 IAEA 협의 등 동아시아 안보 경쟁 가속화와 직결된다.",
+        "signal": "미국이 동맹 유지 비용을 거래 협상 테이블에 올리기 시작했다는 신호로, 나토와 아시아 동맹국 모두 유사한 압박에 직면할 수 있다.",
+        "what_to_watch": "한미 협상 타임라인 구체화 여부, 한국 국방부의 주한미군 관련 공식 대응, 북한 측 반응과 김정은 회동 일정 조율 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "동맹을 협상 지렛대로 쓰는 방식은 단기 협상 압박 효과는 있지만, 동맹국의 전략적 자율성 모색을 자극하고 중·러가 공백을 채울 여지를 준다는 비판적 시각이 존재한다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "방위비 분담 협상과 무역 불균형 해소 요구가 결합되면 한국 기업의 대미 투자·수출 전략 전반에 불확실성을 높이는 요소가 된다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Yonhap English",
+          "link": "https://en.yna.co.kr/view/AEN20261218000500315",
+          "region": "Korea"
+        },
+        {
+          "source": "NY Post",
+          "link": "https://nypost.com/2026/12/18/us-news/trump-threatens-to-pull-us-troops-from-south-korea-vows-to-meet-kim-jong-un/",
+          "region": "North America"
+        },
+        {
+          "source": "The Hindu (International)",
+          "link": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
+          "region": "India"
+        },
+        {
+          "source": "SCMP (Hong Kong)",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+          "region": "China"
+        }
+      ]
+    },
+    {
+      "headline": "이란이 하루 8척 유조선을 공격하며 중동 에너지 위기가 새로운 임계점을 넘었다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "이란이 단일 일자 기준 최소 8척의 유조선을 공격했다. 이는 올해 2월 이후 미국·이스라엘과 이란 간 전쟁이 시작된 뒤 단일 일자 최다 공격 건수이며, 브렌트유 가격이 80달러 이상으로 급등했다. 후티도 사우디 에너지 시설 공격을 주장했고 사우디는 배전소 피해를 확인했다.",
+        "why_it_matters": "호르무즈 해협을 통과하는 세계 원유 공급량의 약 20%가 위협을 받는 상황으로, 에너지 가격 급등이 전 세계 인플레이션과 중앙은행 통화정책에 직접 영향을 준다.",
+        "what_is_changing": "공격이 이라크 바스라 인근 해역까지 확대될 가능성이 제기되며, 단순한 협박이 아닌 광역 에너지 인프라 공격 전략으로 전환되는 양상이다.",
+        "connection": "중국·인도 정유사들이 2027년 걸프 원유계약에 면책 조항을 요구하기 시작했다는 사실은 에너지 공급망 전반의 불안이 계약 구조로 번지고 있음을 보여준다. 뉴욕연은 총재가 AI발 수요와 에너지 비용 압력을 금리 인상 근거로 언급한 것과도 연결된다.",
+        "signal": "에티오피아-에리트레아 긴장과 함께 홍해·아덴만·호르무즈 세 해상 목 지점 모두에서 동시에 위협이 가해지는 전례 없는 상황으로, 글로벌 해상 물류 비용 구조 자체가 변화할 수 있다.",
+        "what_to_watch": "이란 공격이 이라크 바스라 해역까지 확대되는지, 국제 해운 보험료 변화, 미국·유럽의 군사적 호위 대응 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "유가 80달러 돌파는 인플레이션 압력 재점화로 연결되며, 금리 동결을 기대했던 시장에 충격을 줄 수 있다. 에너지 비용 급등은 아직 회복 중인 제조업과 물류 비용에 직접 타격이다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "이란의 공격 확대는 미국-이스라엘의 대이란 압박에 대한 반응으로, 중동 분쟁의 종결 조건이 더욱 복잡해지고 있음을 시사한다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
+          "region": "Japan"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html",
+          "region": "Global"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+          "region": "Global"
+        }
+      ]
+    },
+    {
+      "headline": "일본이 중국을 '최대 전략적 도전'으로 명시하고 전후 최대 국방비를 확정했다—동아시아 안보 경쟁이 문서에서 예산으로 이동했다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "일본 정부가 국가안보전략 등 안보 문서 개정안을 각의에서 최종 승인했다. 개정안은 중국을 가장 큰 전략적 도전으로 규정하고 국방비를 사상 최대 수준으로 편성했으며, 국민에게 장기 분쟁에 대비할 것을 촉구했다. 드론 활용 확대와 무기 수출 범위 조정도 포함됐다.",
+        "why_it_matters": "세계 3위 경제 대국이자 미국의 핵심 동맹인 일본이 평화헌법의 정신을 사실상 재해석하며 군사력 현대화를 가속화하는 것은 동아시아 군사 균형에 구조적 변화를 일으킨다.",
+        "what_is_changing": "과거 일본의 국방 전략은 방어적 최소주의에 기반했지만, 이번 개정은 선제적 억지력 확보와 무기 수출 확대로의 본격적 전환을 의미한다.",
+        "connection": "한국은 일본에 평화헌법 준수를 촉구하는 공식 입장을 발표했다. 중국은 대만 문제로 일본에 선을 넘지 말라고 경고한 상태로, 한중일 삼각 긴장이 복잡해지고 있다.",
+        "signal": "일본의 군비 증강과 한국의 핵잠수함 추진, 미국의 방위비 압박이 맞물리며 아시아 안보 구조가 냉전 이후 가장 큰 변곡점에 서 있다.",
+        "what_to_watch": "중국의 공식 대응 발표 내용, 일본 군비 증강에 대한 한국·중국의 외교 조치, 드론·무기 수출 정책 세부 내용 공개 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "일본의 움직임은 미국이 구축한 아시아 안보 질서 내에서 일본의 역할을 수혜자에서 적극적 기여자로 재설정하려는 시도로 읽힌다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "국방비 대폭 증액은 일본 재정에 부담을 주는 동시에 방산 산업 육성과 무기 수출을 통한 새로운 경제 성장 동력 창출로 이어질 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+          "region": "Europe"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+          "region": "Europe"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+          "region": "Middle East"
+        },
+        {
+          "source": "Yonhap English",
+          "link": "https://en.yna.co.kr/view/AEN20261218007152315",
+          "region": "Korea"
+        }
+      ]
+    },
+    {
+      "headline": "미 의회가 트럼프 거부권을 뒤집고 엡스타인 파일 공개법을 발효시켰다—공화당 내 균열이 처음으로 가시화됐다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국 의회가 엡스타인 관련 기록 공개를 강제하는 법안에 대한 트럼프 대통령의 거부권을 압도적 표결로 무효화했다. 공화당 의원들이 민주당에 합류해 대통령에 이례적 반기를 든 것으로, 법은 즉시 발효됐다. 트럼프 측은 행정부가 법적 대응을 검토 중이다.",
+        "why_it_matters": "트럼프 2기 집권 이후 의회 공화당이 처음으로 대통령에 반하는 초당적 연대를 형성한 사건으로, 행정부-의회 균형의 균열을 보여준다.",
+        "what_is_changing": "트럼프 2기 초반 공화당 의회의 전면적 지지라는 전제가 흔들렸다. 이후 예산·외교 현안에서 비슷한 균열이 반복될 가능성이 열렸다.",
+        "connection": "연방대법원이 E. Jean Carroll 소송을 심리하기로 결정한 것과 함께, 사법·입법 양쪽에서 트럼프 행정부에 대한 견제 압력이 동시에 커지는 양상이다.",
+        "signal": "파일의 실제 공개 내용보다 '거부권 무효화'라는 행위 자체가 2기 행정부의 의회 장악력 한계를 드러내는 정치적 신호다.",
+        "what_to_watch": "행정부의 법적 대응 방식, 실제 파일 공개 범위와 시점, 이후 의회-행정부 갈등 사안 목록"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "의회 공화당 일부가 대통령과 거리를 두기 시작했다는 사실은 2026년 11월 중간선거 이후 권력 재편의 징후로 해석될 수 있다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "파일 공개는 권력자와 가해자 사이의 연결 고리에 대한 시민 사회의 오랜 요구에 응답하는 조치지만, 실제 공개 내용에 따라 반응이 달라질 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+          "region": "Europe"
+        }
+      ]
+    }
+  ]
+}
