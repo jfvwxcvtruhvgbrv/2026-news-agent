@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-20",
+  "session": "am",
+  "time": "07:02",
+  "global_picture": {
+    "world_right_now": [
+      "러시아 드론이 흑해 상선과 NATO 회원국 루마니아 영공까지 넘어 유럽 안보의 물리적 경계가 허물어지고 있다",
+      "트럼프가 한미 정상회담에서 주한미군 철수를 거론하고 김정은 면담을 예고하며 동아시아 안보 질서를 재편하고 있다",
+      "방글라데시에서 하시나 귀국 선언 이후 지지자와 보안군이 충돌해 7명이 숨지며 정국 불안이 폭발하고 있다",
+      "후티 반군이 사우디 에너지 시설을 공격했다고 주장하면서 유가가 급등하고 중동 에너지 리스크가 고조되고 있다",
+      "이란이 천연가스 부족으로 대학을 휴교하고 산업단지 전력을 제한하며 내부 붕괴 조짐이 가시화되고 있다",
+      "AI 안전 우려로 구글 딥마인드 핵심 연구원이 사직하고, Anthropic의 연구 제한 방침이 과학계 반발을 부르며 AI 개발 속도 논쟁이 임계점에 다가서고 있다",
+      "유엔 안보리가 차기 사무총장 선출에 실패해 1961년 이후 처음으로 임시 수장 체제로 이행하며 다자주의 거버넌스가 공백에 직면했다",
+      "엘니뇨가 에콰도르·페루·파라과이를 동시에 강타해 사망자가 100명을 넘어서고 수만 가구가 대피하는 복합 재난이 현실화됐다",
+      "EU가 틱톡에 19억 유로 사상 최대 과징금을 부과하고 중독적 설계 변경을 요구하며 플랫폼 규제의 새 기준을 만들었다",
+      "세르비아 폭발물 공장 사고의 배후로 러시아 GRU가 지목되며 유럽 본토의 러시아 비밀 작전 의혹이 확산되고 있다"
+    ],
+    "emerging_signals": [
+      "중국 주도 세계인공지능협력기구(WAICO) 첫 이사회 개최—미국의 AI 거버넌스 구상과 직접 경쟁하는 대안 체계가 가시화되고 있다",
+      "AI 챗봇의 미성년자·취약계층 대상 피해 소송이 미국에서 연달아 제기되며 챗봇 책임 법제화의 압력이 높아지고 있다",
+      "랜섬웨어 조직이 취약점 탐색·공격 전 과정을 24시간 AI 에이전트에 위임하기 시작하며 사이버 위협의 자동화가 현실 단계에 접어들었다",
+      "UBS·Bullish 등 전통 금융이 스테이블코인 준비금과 디지털 주식 시장에 진입하며 토큰화 금융이 실험에서 제도권 편입으로 이동하고 있다",
+      "FDA의 다중 암 선별 혈액검사 첫 승인—한 번의 채혈로 수십 종을 탐지하는 조기 검진 시대가 열렸지만 3분의 2를 놓친다는 한계도 명확하다",
+      "에리트레아가 70대 노인까지 징집 대상에 포함시키며 국가 총동원 체제를 가속하고 있다"
+    ],
+    "structural_trends": [
+      "미국이 무역·방위·기술을 하나의 협상 패키지로 묶어 동맹을 압박하는 '거래 동맹' 방식이 한국·유럽 전반으로 확산되고 있다",
+      "러시아 드론이 민간 선박·영공·육상 인프라를 가리지 않고 타격하며 전선이 국경 밖 민간 영역으로 계속 확장되고 있다",
+      "AI 개발 가속과 안전 우려의 충돌이 내부 인력 이탈·소송·규제 압력이라는 세 갈래로 동시에 폭발하고 있다",
+      "엘니뇨가 글로벌 탄소 흡수 능력을 약화시키며 대기 CO2 상승 속도를 가속하는 기후 피드백 루프가 과학적으로 확인되고 있다",
+      "트럼프 2기 행정부가 난민·망명자 추방을 제도적으로 확대하며 국제 난민 보호 체계의 실질적 약화가 진행되고 있다",
+      "폴란드 Orlen·스페인 Renfe 등 유럽 에너지·교통 기반 시설이 연속 사이버 공격을 받으며 하이브리드 전쟁의 무대가 민간 인프라로 이동하고 있다"
+    ],
+    "what_changed_today": [
+      "트럼프의 주한미군 철수 경고가 어제 한미 정상회담 맥락에서 처음 부각됐으나, 오늘 원자력 잠수함·조선 협력 등 양국 협의 의제가 구체화되며 압박과 협력이 동시에 진행 중임이 확인됐다",
+      "이란 에너지 위기가 어제 호르무즈 공격 여파로 주목됐지만, 오늘 국내 가스 부족으로 대학 휴교와 산업 전력 제한이 현실화되며 내부 붕괴 국면으로 진입했다",
+      "일본 국가안보 전략 개정이 어제 예산 확정으로 보도됐고, 오늘 한미 정상회담과 맞물려 동아시아 안보 재편의 연쇄 흐름이 선명해졌다",
+      "레바논 UN 평화유지군 철수 논의가 어제 결의안 수준이었지만, 오늘 이스라엘의 남부 레바논 공습으로 사망자가 발생하고 UNDOF 요원 4명이 포격으로 사망해 치안 공백이 즉각적 위기로 현실화됐다"
+    ],
+    "what_to_watch_next": [
+      "루마니아 F-16의 러시아 드론 격추에 대한 NATO의 공식 반응과 대러 추가 대응 조치 여부",
+      "방글라데시 하시나 귀국 시도가 실제로 이루어질 경우 치안 상황과 정부의 대응",
+      "유엔 안보리 임시 수장 체제 출범 이후 차기 사무총장 선출 협상의 재개 가능성",
+      "후티 반군의 사우디 에너지 시설 공격 주장에 대한 사우디 공식 확인 및 보복 여부",
+      "이스라엘 서안 대규모 작전에 대한 국제사회 반응과 가자 휴전 협상 연동 여부",
+      "구글 딥마인드 핵심 인력 이탈 이후 AI 안전 규제 입법 움직임의 가속화 여부",
+      "트럼프의 쿠바 '극적인 변화' 예고가 구체적 정책 행동으로 이어질지 여부"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "러시아 드론이 흑해 상선을 불태우고 NATO 회원국 루마니아 영공까지 넘어섰다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "루마니아 대통령은 흑해에서 드론 공격으로 상선 3척이 피격됐으며 그중 파나마 국적 유조선 1척에서 화재가 발생했다고 발표했다. 루마니아 공군 F-16 조종사들이 흑해 상공에서 러시아 드론을 격추했으며, 루마니아는 잔해 분석을 근거로 러시아 소행이라고 주장했다. 같은 시기 벨라루스에서 날아온 담배 밀수 풍선이 리투아니아 카우나스 공항의 여객기를 맞히는 사건도 발생했다.",
+        "why_it_matters": "NATO 회원국 영공 침범과 중립 상선 공격이 동시에 발생했다는 점에서 단순한 우크라이나 전선 이슈를 넘어 유럽 전체의 안보 경계가 도전받고 있음을 보여준다. 흑해는 세계 곡물 무역의 핵심 항로로, 상선 공격이 지속되면 글로벌 공급망에 직접 타격이 온다.",
+        "what_is_changing": "러시아의 드론 타격 범위가 우크라이나 내부에서 흑해 중립 항로와 NATO 회원국 영공으로 확장되고 있다. 이는 과거 미사일·포격 중심에서 저비용 드론을 통한 광역 압박 전술로의 이동을 의미한다.",
+        "connection": "리투아니아의 풍선 밀수 사건은 벨라루스의 하이브리드 위협 전술과 연결되며, 폴란드 Orlen·스페인 Renfe 사이버 공격과 함께 유럽 인프라 전방위 압박이라는 더 큰 패턴의 일부로 읽힌다.",
+        "signal": "NATO 회원국이 자국 영공에서 러시아 드론을 격추한 것은 분쟁 확전의 임계선이 조금씩 낮아지고 있다는 신호다.",
+        "what_to_watch": "NATO의 공식 성명과 추가 대응 조치 여부, 흑해 상선 보험료와 항로 변경 여부, EU의 대러 제재 추가 패키지 논의 가속화"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "NATO 회원국 영공 침범은 집단 방어 조항(5조)의 적용 범위 논의를 촉발할 수 있다. 그러나 드론이 우크라이나 작전에서 유탄처럼 넘어온 것인지 의도적 도발인지를 구분하는 것이 외교적으로 핵심 쟁점이 된다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "흑해 항로의 불안정화는 우크라이나·루마니아·불가리아를 통한 곡물 수출을 위협하고, 선박 보험료 급등과 항로 우회로 인한 물류비 상승을 초래할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "CBC News",
+          "link": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
+          "region": "Canada"
+        },
+        {
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+          "region": "Hong Kong"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+          "region": "Germany"
+        },
+        {
+          "source": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
+          "region": "Australia"
+        }
+      ]
+    },
+    {
+      "headline": "트럼프가 주한미군 철수를 카드로 꺼내고 김정은 면담을 예고하며 동아시아 안보 방정식을 뒤흔들었다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "이재명 한국 대통령과 트럼프 대통령이 팜비치에서 정상회담을 가졌다. 트럼프는 무역적자 축소와 방위비 부담 확대가 없으면 주한미군을 철수할 수 있다고 경고하면서, 동시에 내년 중 김정은과 만날 의향도 밝혔다. 한국 측은 원자력 추진 잠수함 협력과 조선 분야 협력을 의제로 올렸다.",
+        "why_it_matters": "주한미군은 한반도뿐 아니라 일본, 괌을 잇는 미국의 태평양 전략 허브다. 이를 무역 협상의 레버리지로 활용하는 것은 동맹 체계 자체를 거래 대상으로 전환하는 선례를 만든다.",
+        "what_is_changing": "트럼프 1기에서 협박 카드로 사용됐던 주한미군 철수 발언이 2기에서는 무역·방위비를 하나의 패키지로 묶는 더 명시적인 압박 형태로 반복되고 있다. 북미 대화 재개 의지가 동시에 표명된 것은 한국을 협상의 중간자로 위치시키는 복잡한 외교적 압력이다.",
+        "connection": "일본의 역대 최대 국방비 확정, 중국 푸젠함의 신형 미사일 장착 등 동아시아 군비 경쟁 가속화와 맞물려 미국의 동맹 관리 방식이 지역 전체의 안보 계산을 바꾸고 있다.",
+        "signal": "미국의 안보 공약이 경제 조건에 연동되기 시작했다는 것은 2차 세계대전 이후 구축된 미국 중심 동맹 체계가 근본적으로 재설계되고 있다는 신호다.",
+        "what_to_watch": "한국의 방위비 협상 진행 상황, 트럼프-김정은 접촉이 실제 채널로 연결되는지 여부, 일본의 대응 외교"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "주한미군 철수 경고는 협박 외교의 패턴이지만, 반복될수록 동맹국의 신뢰가 훼손되고 중국과 북한에 잘못된 신호를 줄 위험이 있다. 북미 대화 재개는 한국 입장에서 긍정 요소이지만, 한국이 협상 테이블에서 소외될 가능성도 존재한다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "한국의 대미 무역흑자는 반도체·자동차 산업 구조에서 비롯되어 단기 조정이 쉽지 않다. 조선 협력 카드는 미국이 원하는 군함 건조 역량과 한국의 산업 수출을 결합하는 절충안으로 떠오를 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+          "region": "Germany"
+        },
+        {
+          "source": "Yonhap English",
+          "link": "https://en.yna.co.kr/view/AEN20261219000654315",
+          "region": "South Korea"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+          "region": "Japan"
+        }
+      ]
+    },
+    {
+      "headline": "방글라데시가 하시나 귀국 선언 이후 유혈 충돌로 흔들리고 있다—민주화의 역설이 반복되고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "방글라데시 고팔간즈와 마다리푸르에서 금지된 아와미리그 지지자들과 보안군이 충돌해 최소 7명이 사망하고 60명 이상이 다쳤다. 충돌은 셰이크 하시나 전 총리가 연말 귀국 의사를 밝힌 직후 발생했으며, 부상자 다수가 총상을 입었다.",
+        "why_it_matters": "지난해 민주화 운동으로 축출된 하시나의 귀국이 현실화될 경우 정치적 충돌이 전국 단위로 확산될 위험이 있다. 방글라데시는 세계 최대 의류 수출국 중 하나로, 정치 불안이 글로벌 공급망에 영향을 미칠 수 있다.",
+        "what_is_changing": "군사 개입 없이 선거와 시민 불복종으로 정권 교체를 이뤄낸 방글라데시 모델이, 복귀를 시도하는 전 집권 세력과의 충돌로 불안정화되고 있다. 민주화 이후의 '역풍' 국면이 시작된 셈이다.",
+        "connection": "미얀마, 태국, 파키스탄 등 남아시아·동남아시아 전반에서 민주화 이후 정치 불안이 반복되는 패턴과 연결된다.",
+        "signal": "축출된 지도자의 복귀 시도가 사회 균열을 재점화하는 것은 과도기 민주주의 국가들의 공통 취약점을 드러내는 신호다.",
+        "what_to_watch": "하시나의 실제 귀국 시도 여부와 그에 대한 현 정부의 법적 대응, 군부의 개입 가능성"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "현 임시 정부가 아와미리그를 금지하고 하시나를 기소한 상황에서 귀국 허용은 사실상 불가능하다. 그러나 귀국 시도 자체가 지지자를 결집시키는 정치적 도구로 작동하면서 거리 충돌을 반복적으로 유발하고 있다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "방글라데시 의류 산업은 수백만 명의 고용과 수십억 달러의 수출에 연결돼 있다. 정치 불안이 장기화되면 외국 바이어들의 거래처 다변화가 가속될 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Times of India",
+          "link": "https://timesofindia.indiatimes.com/world/south-asia/7-die-in-clashes-between-awami-supporters-security-personnel/articleshow/136884976.cms",
+          "region": "India"
+        },
+        {
+          "source": "Straits Times",
+          "link": "https://www.straitstimes.com/asia/six-killed-in-bangladesh-as-supporters-of-former-pm-hasina-clash-with-security-forces",
+          "region": "Singapore"
+        },
+        {
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
+          "region": "Hong Kong"
+        }
+      ]
+    },
+    {
+      "headline": "AI 안전 우려로 구글 딥마인드 핵심 연구원이 사직하고 Anthropic의 연구 제한이 과학계 반발을 불렀다—업계 내부에서 균열이 시작됐다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "구글 딥마인드 해석가능성 팀장 닐 난다가 AI 발전 속도가 안전 연구를 앞서고 있다는 경고와 함께 독립 평가기관 METR로 이직했다. 같은 달 딥마인드에서 두 번째 사직 사례다. 동시에 Anthropic의 Claude가 생물학 인접 코드 작업을 거부하면서 과학 연구자들의 반발이 구독 해지 운동, 대안 라이선스 요구 등으로 번졌다.",
+        "why_it_matters": "AI 안전을 가장 중요한 가치로 표방해온 조직의 핵심 인재가 '충분히 안전하지 않다'는 이유로 떠나는 것은 AI 거버넌스의 모순을 드러낸다. 동시에 연구 제한이 과학 발전을 가로막는다는 비판은 AI 기업의 사회적 계약에 대한 근본 질문을 던진다.",
+        "what_is_changing": "AI 안전 담론이 기업 외부의 규제 논쟁에서 기업 내부의 인력 이탈과 과학계의 직접 행동으로 이동하고 있다. '개발 가속 대 안전 우선'의 갈등이 이제 조직 내부에서 폭발하기 시작했다.",
+        "connection": "Anthropic이 1억 달러를 투자해 Claude 생성 생물학 가설을 외부 과학자들이 검증하는 프로그램을 발표한 것은 연구 제한에 대한 반발을 의식한 대응으로 읽힌다. AI 기반 사이버 공격 증가, 챗봇 피해 소송 등과 결합해 AI 규제 압력이 다방면에서 동시에 높아지고 있다.",
+        "signal": "AI 개발 최전선의 연구자들이 스스로 '속도 조절'을 주장하며 떠나는 것은 기술 가속주의에 대한 내부 저항이 조직화되는 초기 신호다.",
+        "what_to_watch": "AI 안전 관련 정부 규제 입법의 가속화, 대형 AI 기업의 연구 접근 정책 변화, 사직 연구원들이 모인 독립 기관의 영향력 확대 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Technology View",
+          "summary": "6~12개월 내 단계별 추론 검토가 안전 점검 도구로서 한계에 도달할 수 있다는 경고는 현재 AI 안전 체계의 근본적 취약성을 지목한다. 개발 속도와 안전 연구 속도의 격차가 임계점을 넘으면 사고 발생 이전에 제도적 대응이 불가능해질 수 있다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "월스트리트는 Anthropic의 대규모 매출을 전망하며 개발 가속에 베팅하고 있다. 안전 명분의 연구 제한이 사실상 경쟁사 견제 수단이라는 비판이 나오는 것은, 기업의 안전 담론 신뢰성을 훼손하고 규제 당국의 개입 명분을 오히려 강화할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Times of India",
+          "link": "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms",
+          "region": "India"
+        },
+        {
+          "source": "CBC News",
+          "link": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss",
+          "region": "Canada"
+        },
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "region": "USA"
+        },
+        {
+          "source": "Hacker News",
+          "link": "https://news.ycombinator.com/item?id=50968353",
+          "region": "Global"
+        }
+      ]
+    }
+  ]
+}
