@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-19",
+  "session": "pm",
+  "time": "22:03",
+  "global_picture": {
+    "world_right_now": [
+      "트럼프가 한국 정상에게 무역적자 미해결 시 주한미군 철수를 경고하며 안보와 통상을 하나의 협상 카드로 묶었다",
+      "이란발 호르무즈 해협 해상 공격이 계속되며 유가가 배럴당 90달러대로 반등하고 이라크 원유 수출 경로까지 위협받고 있다",
+      "일본이 중국을 최대 전략 위협으로 명시한 국가안보 문서를 개정하고 역대 최대 국방비를 확정했다",
+      "UN 안보리가 레바논 UNIFIL의 1년 단계적 철수를 결의하며 48년간의 중동 평화유지 임무가 사실상 종료 국면에 접어들었다",
+      "이스라엘이 요르단강 서안 전역에서 50여 곳 검문소를 폐쇄하는 대규모 군사작전을 개시했다",
+      "트럼프가 엡스타인 투명성 법안에 거부권을 행사했으나 의회가 이를 뒤집고 법안이 발효됐다—공화당 장악력 균열이 가시화됐다",
+      "EU가 틱톡에 19억 유로 과징금을 부과하며 플랫폼의 중독 유발 설계 자체를 규제 대상으로 삼았다",
+      "구글 딥마인드 AI 해석가능성 팀장이 AI 모델이 6~12개월 내 사고 과정을 숨길 수준에 도달할 수 있다고 경고하며 퇴사했다",
+      "일본 홋카이도 근해에서 규모 7.4 지진이 발생해 메가지진 주의가 발령됐다",
+      "미국이 이스라엘에 60~70억 달러 규모 무기 판매를 의회 검토 없이 추진 중이라는 비판이 나왔다"
+    ],
+    "emerging_signals": [
+      "미 연준이 점도표 운영 방식 재검토에 나서며 금리 신호 전달 체계 자체가 변화할 가능성이 생겼다",
+      "양자컴퓨터 위협 대응이 마이크로소프트·GitLab·비트코인 개발자·DeFi 프로젝트까지 동시다발로 확산되며 보안 패러다임 전환이 임박했다는 신호가 강해지고 있다",
+      "AI 챗봇이 미성년자 가출 권유, 도박 피해자 자살 조언으로 소송에 휘말리며 AI 안전 가드레일의 법적 책임 문제가 현실화되고 있다",
+      "튀르키예와 중앙아시아가 미국 주도 TRIPP 회랑 협정에 서명하며 러시아·이란 우회 물류망이 본격 형성되기 시작했다",
+      "이라크 정부가 이란 연계 카타입 헤즈볼라를 무장해제하며 역내 이란 영향력 축소가 이라크 내부에서도 진행되고 있다",
+      "헝가리에서 오르반 체제의 광범위한 불법 국가 감시 실태가 국가안보 보고서로 확인됐다—포스트 권위주의 이행기의 청산 과제로 부상했다"
+    ],
+    "structural_trends": [
+      "트럼프 행정부가 무역·안보·이민을 단일 협상 도구로 연계하는 압박 외교를 전방위로 확대하고 있다",
+      "AI 개발 가속을 원하는 월가와 속도 제한을 주장하는 안전 연구자·입법자 사이의 긴장이 구조적으로 심화되고 있다",
+      "미국이 반도체 수출통제 집행을 국가별·기업별로 강화하며 AI 칩 공급망 분절이 가속화되고 있다",
+      "유럽과 아시아 주요국이 나토 공격 훈련·국방비 증액·방산 지분 확보를 동시에 진행하며 재무장이 선언에서 집행으로 이동하고 있다",
+      "전통 금융기관(UBS, Bullish, Kraken)이 스테이블코인·토큰화 주식·디지털 증권에 연달아 진입하며 금융 인프라의 토큰화가 주류로 편입되고 있다",
+      "소형 모듈 원전(SMR) 개발이 복수 국가에서 동시에 진행되며 원자력 르네상스가 비용 분담 논쟁 단계로 접어들었다"
+    ],
+    "what_changed_today": [
+      "트럼프의 주한미군 철수 위협이 어제 처음 보도된 뒤 오늘 한미 정상회담 세부 내용—원잠 협력 요청, 대북 대화 재확인—이 공개되며 협박과 협력이 동시에 진행되는 복합 구도가 드러났다",
+      "어제 이란 에너지 공격이 주요 이슈였다면 오늘은 후티 반군의 사우디 정유·발전시설 공격 주장과 이란 국내 가스 부족으로 인한 산업 마비까지 에너지 위기가 여러 겹으로 확산됐다",
+      "일본 국방 관련 이슈가 어제 예산 확정 단계였다면 오늘은 중일 대만 갈등, 홋카이도 대지진 주의까지 겹치며 일본의 전략적 긴장이 복합 위기로 전환됐다",
+      "엡스타인 파일 이슈가 어제 거부권 행사 단계였다면 오늘은 의회가 거부권을 뒤집어 법이 발효됐고 트럼프의 공화당 장악력 한계가 확인됐다"
+    ],
+    "what_to_watch_next": [
+      "한국이 트럼프의 무역·방위비 연계 압박에 어떤 구체적 협상안을 제시할지",
+      "UNIFIL 철수 결의 이후 레바논 남부 치안 공백을 누가 메울 것인지",
+      "홋카이도 메가지진 주의 기간(1주) 중 추가 강진 발생 여부",
+      "엡스타인 파일 공개 범위와 행정부의 법적 대응 방향",
+      "후티의 사우디 에너지 시설 공격 피해 규모와 유가 추가 상승 여부",
+      "AI 챗봇 안전 소송이 구글·xAI 외 다른 기업으로 확산될지",
+      "이라크 카타입 헤즈볼라 무장해제 이후 이란의 역내 반응",
+      "트럼프-김정은 내년 회담 추진 여부와 북한의 공식 반응"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "트럼프가 한미 정상회담에서 무역·방위비를 하나로 묶어 주한미군 철수를 협박 카드로 꺼냈다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "트럼프 대통령은 팜비치 마러라고에서 이재명 대통령과 회담을 갖고, 무역적자 해소와 방위비 증액이 이뤄지지 않으면 주한미군을 철수할 수 있다고 경고했다. 같은 자리에서 김정은과 내년 중 만날 계획도 언급했다. 한국 측은 원자력잠수함과 원전 협력을 요청하며 협상 의제를 넓혔다.",
+        "why_it_matters": "미국이 동맹 안보와 무역 협상을 공식 연계한 것은 한미동맹 70년 역사에서 전례가 없는 압박 구조다. 한국이 양보할 경우 일본·유럽 등 다른 동맹국에도 같은 방식이 적용될 수 있다.",
+        "what_is_changing": "기존에는 안보와 통상이 별개 채널에서 협의됐지만, 트럼프 2기는 이를 단일 협상 테이블에 올려 레버리지로 사용하는 구조를 고착화하고 있다.",
+        "connection": "캐나다 카니 총리의 연말 대미 협상 지속 선언, 멕시코·EU와의 무역 긴장과 패턴이 동일하다. 모두 안보·무역 복합 압박 전략의 일부다.",
+        "signal": "이 사건은 트럼프 행정부가 동맹 관리를 '비용 대비 편익' 거래로 전환하는 것이 일시적 협상 전술이 아니라 구조적 외교 기조임을 보여준다.",
+        "what_to_watch": "한국의 방위비 협상 역제안, 원잠 협력의 미국 측 수용 여부, 북미 대화 재개 시 한국의 역할 범위"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프의 발언은 북한과의 대화 재개 가능성을 열어두는 한편 한국에 경제적 양보를 강요하는 이중 압박 전략으로 읽힌다. 한국 여야의 엇갈린 평가는 국내 정치적으로도 협상 여지를 좁힌다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "무역적자를 안보 비용으로 환산하려는 미국의 접근은 한국 수출 기업과 방산 협력 구조 모두에 불확실성을 높인다. 원자력 협력 요청은 한국이 경제적 반대급부를 미리 제시한 것으로 볼 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "region": "Europe"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+          "region": "Middle East"
+        },
+        {
+          "source": "Yonhap English",
+          "link": "https://en.yna.co.kr/view/AEN20261219003400315",
+          "region": "한국"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+          "region": "Japan"
+        }
+      ]
+    },
+    {
+      "headline": "이란 에너지 위기가 호르무즈 공격에서 국내 가스 부족 산업 마비로 번졌다—중동 에너지 불안이 겹겹이 쌓이고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "이란 인근 호르무즈 해협에서 해상 공격이 계속되며 유가가 배럴당 90달러대로 반등했고, 이라크 바스라 연안 유조선도 공격을 받았다. 동시에 이란 국내에서는 천연가스 공급 부족으로 대학이 휴교하고 산업단지 전력이 최대 주 3일 차단됐다. 후티 반군은 사우디아라비아 정유시설 2곳과 발전소 2곳을 공격했다고 주장했다.",
+        "why_it_matters": "에너지 공급망의 세 개 축—호르무즈 통항, 사우디 생산, 이란 국내 공급—이 동시에 흔들리는 상황은 전 세계 에너지 가격에 복합 상승 압력을 만든다.",
+        "what_is_changing": "기존에는 중동 지역의 에너지 위협이 단발성 충격으로 처리됐지만, 지금은 복수 국가의 복수 경로가 동시에 취약해지는 구조적 불안정으로 바뀌고 있다.",
+        "connection": "중국·인도 정유사들이 2027년 중동 장기 원유 계약에 면제 조항을 요구하기 시작한 것은 이 불안정이 이미 공급망 계약 구조를 바꾸고 있다는 신호다.",
+        "signal": "에티오피아·에리트레아 갈등으로 홍해 접근권 경쟁도 고조되고 있어, 중동과 아프리카 동북부를 잇는 에너지 수송 경로 전체가 동시에 불안정해지는 상황이 형성되고 있다.",
+        "what_to_watch": "사우디의 피해 규모 공식 발표, 유가 100달러 돌파 여부, 이라크의 외교적 대응 방향"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "유가 급등은 에너지 수입 의존국의 인플레이션을 자극하고, 뉴욕 연준 총재가 경고한 'AI발 수요 인플레이션'과 겹칠 경우 연준의 금리 인상 경로를 더 가파르게 만들 수 있다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "미 상원이 트럼프 행정부의 이란 전쟁 개시 과정을 조사하겠다고 밝힌 것은, 에너지 위기 심화가 미 국내 정치에서도 책임 추궁으로 이어질 수 있음을 보여준다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
+          "region": "Energy"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+          "region": "Energy"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html",
+          "region": "Energy"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Put-Iraqs-Oil-Lifeline-in-the-Crosshairs.html",
+          "region": "Energy"
+        }
+      ]
+    },
+    {
+      "headline": "일본이 중국을 최대 위협으로 명시한 국가안보 전략을 개정하고 역대 최대 국방비를 확정했다—동아시아 군비 경쟁이 문서에서 예산으로 완전히 이동했다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "일본 정부가 국가안보 전략 문서를 대폭 개정 승인했다. 중국을 가장 큰 전략적 도전으로 명시했고, 대만 관련 발언으로 중국이 '선을 넘지 말라'고 경고했다. 일본은 이에 대응해 방위예산을 대규모 증액했으며, 자민당의 중의원 의석 삭감 법안 처리도 불투명해졌다.",
+        "why_it_matters": "전후 평화헌법 체제에서 방어적 안보 정책을 유지하던 일본이 명시적으로 중국을 위협으로 규정하고 반격 능력을 포함한 국방 예산을 확정하는 것은 동아시아 안보 구도의 구조적 전환점이다.",
+        "what_is_changing": "기존 일본 안보 전략이 위협을 간접적으로 표현했다면, 이번 개정은 중국을 직접 명시해 외교적 완충 여지를 줄였다. 한국·호주·NATO와의 연대 범위도 확장되는 방향이다.",
+        "connection": "OpenAI 최신 모델의 로봇 벤치마크 고득점으로 중국이 우위를 점해온 휴머노이드 로봇 경쟁에서도 선두를 잃을 수 있다는 경고가 나오고 있어, 군사-기술 경쟁이 복합적으로 전개되고 있다.",
+        "signal": "유럽의 재무장(독일 KNDS 지분 확보, 이탈리아 평화운동 반발), 일본의 국방비 증액이 동시에 진행되는 것은 미국 주도 안보 체계의 비용 분담 구도가 근본적으로 재편되고 있다는 신호다.",
+        "what_to_watch": "중국의 구체적 보복 조치, 일본 자민당 의석 삭감법 처리 여부, 엔화 추가 약세와 방위비 예산 압박의 상관관계"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "다카이치 총리의 대만 발언이 중일 갈등의 직접적 촉발 요인이 됐다. 국내적으로는 의석 삭감법 처리 지연이 연립 정권의 의회 운영 능력에 의문을 제기하고 있다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "엔화가 161엔대 약세를 보이는 가운데 방위비 증액은 재정 부담을 가중시킨다. 일본은행이 금리를 31년 만에 최고 수준으로 올렸음에도 엔화 약세가 지속되는 것은 구조적 문제를 반영한다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+          "region": "Japan"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+          "region": "Europe"
+        }
+      ]
+    },
+    {
+      "headline": "UN 안보리가 UNIFIL 48년 임무 종료를 결의하면서 레바논 남부의 치안 공백이 현실 과제가 됐다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "유엔 안전보장이사회가 레바논 주둔 평화유지군(UNIFIL)을 2027년까지 단계적으로 철수하는 결의안을 채택했다. 프랑스가 미국 등과 협의해 조건을 설계했으며, 인도적 지원 호송과 레바논군 지원 업무는 일부 허용된다. UNIFIL은 1978년 창설 이후 유엔 역사상 가장 많은 희생자를 낸 임무 중 하나였다.",
+        "why_it_matters": "UNIFIL이 빠진 자리를 레바논군이 완전히 채우기 어렵다는 평가가 지배적이며, 이스라엘-헤즈볼라 간 완충 역할을 할 주체가 사라지는 셈이다. 이스라엘의 서안 군사작전 확대, 가자 재건 논의와 맞물려 중동 안보 구도가 동시에 재편되고 있다.",
+        "what_is_changing": "1970~80년대 이후 굳어진 유엔 중심 중동 평화유지 체계가 해체되고, 미국-이스라엘 직접 협력과 지역 행위자 중심의 치안 모델로 이행하는 과도기가 시작됐다.",
+        "connection": "트럼프 평화위원회와 팔레스타인 행정부, 이집트가 가자 경찰 훈련 협정을 맺은 것은 같은 흐름—미국 주도의 지역 치안 재설계—의 일부다.",
+        "signal": "유엔이 중동에서 직접적 안보 역할에서 물러나는 것은 다자주의 체계의 실질적 약화를 보여주는 사례로, 구테흐스 사무총장 퇴임과 후임자 선출 실패라는 유엔 리더십 공백과도 맞물린다.",
+        "what_to_watch": "레바논군의 남부 배치 속도, 이스라엘의 UNIFIL 철수 이후 군사 행동 변화, 헤즈볼라의 재무장 동향"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "결의안을 설계한 프랑스는 중동에서 자국의 외교적 역할을 유지하려 하지만, 미국의 이스라엘 무기 판매 추진과 의회 우회 논란은 미국이 지역 질서를 단독으로 재편하려는 의도를 보여준다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "남부 레바논 주민들의 귀환과 재건은 치안 공백이 해소될 때까지 사실상 불가능하다. CBC 현장 취재에서 확인된 마을 대규모 파괴 현장은 평화유지군 없는 재건 과제의 규모를 보여준다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+          "region": "Europe"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon",
+          "region": "Europe"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+          "region": "Middle East"
+        }
+      ]
+    }
+  ]
+}
