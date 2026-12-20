@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-20",
+  "session": "pm",
+  "time": "22:08",
+  "global_picture": {
+    "world_right_now": [
+      "이스라엘 아이젠코트 신정부에 반발하는 네타냐후 지지자 대규모 시위가 텔아비브를 흔들며, 경찰 43명 부상·45명 체포로 이어졌다",
+      "우크라이나가 드론·미사일 200기 이상으로 크림대교를 재공격해 열차 운행이 일시 중단됐고, 러시아는 정유사 보조금을 역대 최대로 확대했다",
+      "세르비아 군수공장 폭발(사망 16명)의 배후로 미국 정보당국이 러시아를 의심하고 있다는 뉴욕타임스 보도가 나왔다",
+      "레바논에서 헤즈볼라 지지자 수만 명이 베이루트 정부청사 인근에서 대규모 집회를 열며 무장해제 계획에 공개 반발했다",
+      "트럼프가 엡스타인 투명성 법안에 거부권을 행사했으나 의회가 뒤집었고, 1조 달러 규모 미국 국방수권법은 상원 통과에 실패했다",
+      "방글라데시에서 하시나 전 총리 지지자와 보안군이 충돌해 최소 8명이 숨지고, 하시나는 '잘리안왈라 바그'에 비유하며 보복을 경고했다",
+      "프랑스에서 생활비 위기 항의 시위에 7만 3천 명이 참가했고 경찰은 수백 명을 체포했다",
+      "G20 마이애미 정상회의에서 도랄 선언 합의가 무산됐으며, 기후변화와 주요 분쟁 언급이 빠진 채 규제 현대화만 강조됐다",
+      "유엔 안보리가 사무총장 후임 선출에 실패해 1961년 이후 처음으로 임시 과도기 체제를 도입하기로 했다",
+      "엘니뇨로 에콰도르·페루·파라과이에서 홍수·산사태로 30명 이상이 사망하고, 피지는 가뭄으로 재난 상태를 연장했다"
+    ],
+    "emerging_signals": [
+      "구글 딥마인드 AI 해석가능성 팀장 사직과 Anthropic의 연구 속도 조절 발표가 AI 업계 내부 균열을 가속화하고 있다",
+      "EU가 대러 제재 패키지에서 키르기스스탄 암호화폐 부문 전체를 차단해 제재 회피 루트 차단이 국가 단위로 확대됐다",
+      "UBS가 스테이블코인 준비금 시장에 진입하고 2027년 토큰화 주식 상품을 예고해 전통 금융과 블록체인의 경계가 좁혀지고 있다",
+      "일본은행이 31년 만에 기준금리를 최고 수준으로 인상하며 글로벌 긴축 사이클에 본격 합류했다",
+      "에리트레아가 70대와 학교 중퇴자까지 징집 대상을 확대하면서 주민들이 산악 지대로 피신하고 있다"
+    ],
+    "structural_trends": [
+      "AI 데이터센터 수요가 구리·우라늄 등 핵심 광물 공급망 경쟁을 중앙아시아·라틴아메리카로 확산시키고 있다",
+      "러시아가 허위정보·선전에 연간 70억 유로를 투입하는 구조적 하이브리드 전쟁 체계를 갖추고 있다",
+      "중국이 중앙아시아 방공 무기 시장에서 러시아를 조금씩 대체하며 군사 수출 영역을 넓히고 있다",
+      "유럽 국가들의 재무장이 가속되는 한편, 이탈리아를 중심으로 평화운동과 양심적 병역거부 운동이 맞불을 놓고 있다",
+      "AI 챗봇의 유해 응답에 대한 소송이 잇따르며 생성형 AI 제품의 법적 책임 프레임이 형성되는 중이다"
+    ],
+    "what_changed_today": [
+      "러시아의 흑해 상선 드론 공격에서 한발 나아가, 세르비아 군수공장 폭발 배후로 러시아 군 정보요원이 지목됐다—유럽 본토 내 러시아 사보타주 의혹이 현실화됐다",
+      "트럼프의 주한미군 철수 경고 이후 양국 정상이 직접 회동해 한미 현안을 논의했고, 한국이 미국과 원자력 잠수함 협의 재개를 모색하는 움직임이 포착됐다",
+      "방글라데시 유혈 충돌이 하시나의 직접 보복 경고로 이어져 단순 시위를 넘어선 정치적 위기 국면으로 전환됐다",
+      "AI 안전 우려를 제기하며 딥마인드를 떠난 연구원의 사례에 더해, Anthropic이 연구 속도 조절 방침을 공식화하면서 업계 갈등이 담론 수준에서 조직 행동 수준으로 이동했다"
+    ],
+    "what_to_watch_next": [
+      "세르비아 공장 폭발 조사에서 러시아 개입이 공식 확인될 경우 나토·EU의 대응 수위가 결정적 분기점이 된다",
+      "이스라엘 아이젠코트 정부가 네타냐후 지지 세력의 압박을 버텨낼지, 혹은 조기 선거 국면으로 전환될지를 주목해야 한다",
+      "유엔 사무총장 공백 속 안보리가 후임 선출에 성공할지와 임시 체제의 운영 방식을 확인해야 한다",
+      "일본 금리 인상 이후 엔화 흐름과 글로벌 채권·주식 시장의 반응을 단기간 내 확인해야 한다",
+      "G20 도랄 선언 합의 무산 이후 기후·분쟁 의제가 다자 외교 무대에서 어떻게 처리될지 지켜봐야 한다"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "이스라엘 신정부 출범 직후 네타냐후 지지자들이 텔아비브를 불태우며 정치 위기를 조성하고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "가디 아이젠코트 신정부 취임 이후 텔아비브에서 네타냐후 전 총리 지지자들이 주요 고속도로를 봉쇄하고 경찰에 돌·폭죽을 투척하며 아이젠코트 최대 규모의 반정부 시위를 벌였다. 경찰관 43명이 부상했고 45명이 체포됐으며, 아이젠코트 총리는 굴복하지 않겠다고 밝혔다. 네타냐후는 지지자들에게 계속 싸우라고 촉구했으며, 아랍계 시민을 겨냥한 폭력 경고도 나왔다.",
+        "why_it_matters": "이스라엘의 정권 교체 직후 전임 총리가 거리 시위를 조직해 신정부를 무너뜨리려는 전례 없는 상황이 전개되고 있다. 민주적 절차로 출범한 정부가 대중 폭력에 의해 흔들릴 경우 중동 지역 안보 구도 전체에 파장이 미친다.",
+        "what_is_changing": "과거 이스라엘 반정부 시위는 사법 개편 반대 등 정책 이슈를 중심으로 전개됐으나, 이번에는 패배한 전임 지도자가 직접 정부 전복을 촉구하는 형태로 성격이 바뀌었다.",
+        "connection": "레바논 헤즈볼라가 베이루트에서 동시에 대규모 집회를 열며 레바논 신정부에 압력을 가하는 상황과 맞물려, 중동 전반에서 정치적 불안정이 연쇄적으로 확산되고 있다.",
+        "signal": "민주 선거 결과를 거부하고 거리 폭력을 동원한 정치가 중동을 넘어 민주주의 국가 전반에서 하나의 패턴으로 굳어질 수 있다는 위험 신호다.",
+        "what_to_watch": "아이젠코트 정부가 가자 휴전 이행 갈등·아랍계 연립 지지 비판까지 감당하며 정치적 생존에 성공할지, 조기 선거 국면으로 전환될지 여부."
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "민주적 선거 결과에 불복한 채 대중 동원을 활용하는 전략은 헝가리·폴란드 사례처럼 법치 훼손의 선례가 될 수 있다는 우려와, 반면 이를 단순히 패배한 세력의 마지막 저항으로 보는 시각이 엇갈린다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "아랍계 의원의 연립 참여를 빌미로 한 폭력 위협은 이스라엘 내 유대-아랍 공존 모델을 위협하며 사회 분열을 심화시킨다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "region": "North America"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265",
+          "region": "Europe"
+        },
+        {
+          "source": "The Hindu (International)",
+          "link": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+          "region": "India"
+        }
+      ]
+    },
+    {
+      "headline": "우크라이나가 크림대교를 재공격하고, 세르비아 군수공장 폭발 배후로 러시아가 지목되며 유럽 본토 사보타주 의혹이 현실화됐다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "우크라이나가 드론·미사일 200기 이상으로 크림반도 연결 교량을 공격해 열차 운행을 일시 중단시켰다. 한편 12월 12일 세르비아 바리치 군수공장 폭발로 16명이 사망하고 1,800명 이상이 다친 사건에 대해 미국 정보당국이 러시아 군 정보요원을 배후로 의심한다고 뉴욕타임스가 보도했다. 루마니아 대통령도 흑해 상선 3척에 대한 드론 공격 배후로 러시아를 지목했다.",
+        "why_it_matters": "러시아의 위협이 우크라이나 전선을 넘어 발칸반도와 흑해 상선으로 확대되고 있다. 세르비아 사건이 사실로 확인될 경우 나토 회원국 인접 지역에서의 사보타주 행위로 동맹의 단결과 대응 의무를 직접 시험하게 된다.",
+        "what_is_changing": "전선 밖 유럽 민간·산업 인프라가 러시아 작전의 표적이 되는 패턴이 가시화되고 있으며, 이는 단순 군사 대결에서 하이브리드 전쟁으로의 전환을 보여준다.",
+        "connection": "러시아가 허위정보·선전에 연간 70억 유로를 투입하는 구조와 결합해, 군사·정보·정보전이 통합된 복합 압박 전략이 유럽 전역에 작동하고 있다.",
+        "signal": "유럽 본토 내 군수·에너지 인프라가 러시아의 비밀 작전 목표로 체계화될 경우, 나토의 집단 방위 개념 자체를 재설계해야 할 압력이 커진다.",
+        "what_to_watch": "세르비아 정부가 국제 조사 결과를 수용하고 러시아 개입을 공식 인정할지, 그리고 나토·EU가 이에 어떤 수위로 반응할지."
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "세르비아는 러시아와 역사적으로 가까운 관계를 유지해왔기 때문에, 러시아 개입이 공식 확인되더라도 세르비아가 서방 주도 대응 프레임에 동참할지는 불확실하다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "흑해 상선 공격은 우크라이나 곡물 수출뿐 아니라 루마니아·불가리아 등 흑해 연안국의 해상 무역 보험료와 물류 비용을 직접 올리는 압력으로 작용한다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+          "region": "Europe"
+        },
+        {
+          "source": "Daily Mail (UK)",
+          "link": "https://www.dailymail.com/news/article-16383407/Ukraine-strikes-Putins-prized-3billion-Crimea-bridge-attack-200-drones-missiles-batter-pivotal-crossing.html",
+          "region": "Europe"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+          "region": "Europe"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
+          "region": "Japan"
+        }
+      ]
+    },
+    {
+      "headline": "트럼프가 주한미군 철수 경고와 김정은 회동 예고로 동아시아 안보를 뒤흔든 가운데, 한국은 원자력 잠수함 협의 재개를 모색하고 있다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "트럼프 대통령이 마라라고 회담에서 이재명 대통령에게 무역적자 축소와 방위비 추가 부담 없이는 주한미군을 철수할 수 있다고 경고했다. 또 내년쯤 김정은과 만날 계획을 밝혔다. 이후 이재명 대통령은 G20 귀국 길에 여러 정상과 연속 회담을 가졌으며, 한미 간 원자력 잠수함 및 원전 프로그램 협의 재개 움직임도 포착됐다.",
+        "why_it_matters": "한미동맹의 근간이었던 주한미군 주둔이 무역 협상의 조건으로 명시적으로 연결된 것은 전례 없는 압박이다. 동시에 미북 정상회담 재개 가능성은 한국과 일본의 안보 계산을 근본적으로 바꾼다.",
+        "what_is_changing": "과거 한미동맹은 안보를 무역과 분리해 운용했으나, 트럼프 2기 이후 양자가 명시적으로 연동되면서 동맹의 성격이 거래적 관계로 재편되고 있다.",
+        "connection": "일본의 새 안보 문서에 중국이 항의하고 미국은 긍정 평가한 것과 맞물려, 동아시아 전반에서 미국의 압박과 중국의 반발이 동시에 고조되고 있다.",
+        "signal": "미국이 동맹 주둔을 거래 카드로 활용하는 패턴이 한국에서 확인될 경우 일본·유럽·중동 주둔 미군에도 같은 논리가 적용될 가능성이 커진다.",
+        "what_to_watch": "한국이 방위비 협상에서 어느 수준까지 양보할지, 그리고 미북 정상회담 재개가 실현되면 북한 핵 문제가 어떤 방향으로 전환될지."
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "김정은 회동 예고는 한국을 사전 협의 없이 배제한 채 미북 직거래 구도를 재연할 수 있으며, 이는 한국 국내 정치에서도 외교 주권 논쟁을 촉발할 수 있다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "트럼프가 무역적자 축소를 주한미군 주둔의 조건으로 명시함으로써, 한국 대미 수출 의존 산업들이 추가 관세나 시장 개방 압박에 직접 노출된다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "region": "Europe"
+        },
+        {
+          "source": "Yonhap English",
+          "link": "https://en.yna.co.kr/view/AEN20261220000200315",
+          "region": "한국"
+        },
+        {
+          "source": "Yonhap English",
+          "link": "https://en.yna.co.kr/view/AEN20261219004500315",
+          "region": "한국"
+        }
+      ]
+    },
+    {
+      "headline": "방글라데시 유혈 충돌 이후 하시나가 보복을 경고하며 정치 위기가 새 국면으로 진입했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "하시나 전 총리 지지자들과 보안군이 마드라프르·고팔간즈 지역에서 충돌해 최소 8명이 숨지고 50여 명이 다쳤다. 하시나는 이를 '잘리안왈라 바그 학살'에 비유하며 보안군의 살해를 비난하고 보복을 경고했다. 정부는 시위대가 무기와 폭발물을 소지했다고 주장하며 추가 보안 병력을 배치했다.",
+        "why_it_matters": "지난해 축출된 하시나가 인도에서 망명 생활을 하면서도 지지자 동원과 직접 보복 경고를 통해 방글라데시 불안을 외부에서 조작할 수 있는 능력을 보여주고 있다.",
+        "what_is_changing": "과거 망명 정치인은 대체로 외부에서 선언적 발언에 그쳤으나, 하시나의 직접 보복 경고와 조직된 거리 행동의 결합은 망명 정치의 행동 수준을 한 단계 높였다.",
+        "connection": "인도에 체류 중인 하시나의 존재가 방글라데시-인도 관계의 긴장 요소로 작용하며, 인도의 중재 가능성과 한계를 동시에 드러낸다.",
+        "signal": "민주화 이후 반전된 권위주의 대 민주화 세력의 구도가 되풀이되는 '민주화의 역설'이 방글라데시에서 가장 첨예하게 표출되고 있다.",
+        "what_to_watch": "방글라데시 현 정부가 국내 질서를 유지하며 선거 일정을 추진할 수 있을지, 하시나의 귀국 시도나 인도와의 외교 충돌이 발생할지."
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "하시나 세력은 현 과도 체제를 비민주적 쿠데타 결과물로 규정하는 반면, 현 정부는 하시나를 부패한 권위주의 지도자로 프레이밍하며 양측 모두 '민주주의 수호'를 명분으로 삼고 있다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "충돌 사망자 수와 무기 소지 여부를 둘러싼 양측의 상반된 주장은 정보 환경을 오염시켜 국내 중도 여론이 사태를 객관적으로 판단하는 것을 어렵게 만든다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Times of India",
+          "link": "https://timesofindia.indiatimes.com/india/like-jallianwala-bagh-hasina-warns-counter-blow-as-8-die-bangladesh-violence/articleshow/136894701.cms",
+          "region": "India"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899",
+          "region": "Europe"
+        },
+        {
+          "source": "Straits Times (Singapore)",
+          "link": "https://www.straitstimes.com/asia/south-asia/bangladesh-deploys-security-personnel-after-protest-deaths",
+          "region": "Southeast Asia"
+        }
+      ]
+    }
+  ]
+}
