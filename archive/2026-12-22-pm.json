@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-22",
+  "session": "pm",
+  "time": "23:53",
+  "global_picture": {
+    "world_right_now": [
+      "미국 의회가 AI 반도체 수출통제를 입법화하자 중국은 보복을 경고하고 EU·일본은 주권 침해를 우려하며 기술 냉전이 다층 충돌로 번지고 있다",
+      "유엔 안보리가 미·러 대립으로 사무총장 후임 합의에 실패하면서 가이아나 출신 캐서린 폴라드가 역사상 첫 여성 임시 사무총장으로 지명됐다",
+      "김정은이 '궁극적 목표에 근접했다'며 2027년 핵전력 추가 확장을 선언해 한반도 긴장이 고조되고, 트럼프는 주한미군 철수 카드를 꺼내들었다",
+      "이라크 남부 드론 공습으로 이란인 3명이 숨지고 이란이 미국을 지목해 보복을 경고하면서 미·이란 군사 긴장이 직접 충돌 임계점에 근접하고 있다",
+      "이스라엘 신임 총리 아이젠코트가 트럼프와 첫 회담을 가지며 이스라엘 외교가 네타냐후 시대에서 새로운 국면으로 전환하고 있다",
+      "세르비아 폭발 사망자가 20명으로 늘고 러시아 사보타주 의혹이 계속되면서 유럽 내 하이브리드 전쟁 위협의 실재성이 재확인되고 있다",
+      "OpenAI·Anthropic이 2027년을 앞두고 모델 출시를 급가속하는 가운데, 구글 딥마인드 연구원이 '개발 속도가 너무 빠르다'며 공개 사직해 AI 내부 균열이 표면화됐다",
+      "중국 국채 금리가 사상 최저로 떨어지며 일본식 장기 침체 우려가 현실화 조짐을 보이고 있다",
+      "아르메니아가 EU 가입 대 러시아 경제권 잔류를 묻는 국민투표를 2027년에 추진하겠다고 밝혀 옛 소련권 국가의 지정학적 재편이 가속되고 있다",
+      "2026년 전 지구 기온이 한 달간 산업화 이전 대비 2도 이상 높았으며, 슈퍼 엘니뇨가 정점에 달하면서 기후 임계점 논의가 본격화되고 있다"
+    ],
+    "emerging_signals": [
+      "구글·Anthropic 내부 연구자들이 잇따라 AI 개발 속도를 공개 비판하며 사직하면서 빅테크 AI 거버넌스에 내부 균열 신호가 나타나고 있다",
+      "DeepSeek 등 중국계 저가 AI 모델이 서방 AI 기업의 가격 경쟁력을 압박하는 구조적 힘으로 부상하고 있다",
+      "일본이 독자 군사위성 발사, 외국 대리인 등록제, 외국인 부동산 취득 규제 강화를 동시에 추진하며 안보 국가화 속도를 높이고 있다",
+      "양자컴퓨터 위협에 대응해 비트코인·이더리움이 각기 다른 보안 전략을 취하면서 블록체인 보안의 분기점이 가시화되고 있다",
+      "호주 희토류 정제 시설 추진과 중국의 갈륨 미소량 수출 재개가 맞물리며 핵심 광물 공급망 재편의 첫 조각이 맞춰지고 있다"
+    ],
+    "structural_trends": [
+      "미국의 AI·반도체 수출통제가 행정 명령에서 의회 입법으로 격상되며 기술 패권 경쟁이 되돌리기 어려운 법적 구조로 굳어지고 있다",
+      "일본·대만·인도가 각각 독자 군사력·해안 방어·서방 무역 협력을 강화하며 중국 견제를 위한 인도태평양 안보 구조 재편이 진행되고 있다",
+      "유엔 안보리 교착이 상시화되면서 글로벌 거버넌스 공백이 구조적 문제로 자리 잡고 있다",
+      "OpenAI·Anthropic 등 최전선 AI 기업들이 모델 출시를 가속하면서 안전 연구와 개발 속도 간 갈등이 산업 전반의 긴장 구조로 고착되고 있다",
+      "이란이 에너지 봉쇄와 내부 위기 속에서 카스피해 우회로를 모색하며 중동 지정학의 압력이 중앙아시아까지 파급되고 있다"
+    ],
+    "what_changed_today": [
+      "AI 칩 수출통제 법안이 상·하원을 통과해 대통령 서명을 앞두게 되면서 어제의 '입법 추진' 단계에서 '입법 완료 직전' 단계로 넘어갔다",
+      "세르비아 폭발 사망자가 추가 증가해 20명으로 확인됐고 미국 정보당국이 러시아 개입 가능성을 공식 보고하기 시작했다",
+      "이라크 드론 공습 이후 이란이 단순 비난에서 유엔 안보리 회부와 보복 경고로 대응 수위를 높였다",
+      "유엔 임시 사무총장 후보로 캐서린 폴라드가 최종 지명되면서 교착이 임시 해소 단계로 진입했다",
+      "레바논에서 헤즈볼라의 대규모 반정부 시위와 마크롱의 현지 방문이 겹치며 레바논 권력 재편 논의가 외교 무대로 올라왔다"
+    ],
+    "what_to_watch_next": [
+      "트럼프 대통령의 AI 반도체 수출통제 법안 서명 여부 및 중국의 실제 보복 조치 내용",
+      "이란의 이라크 공습 보복 여부와 미국의 공식 입장 발표",
+      "트럼프-아이젠코트 회담 결과물과 가자·이란 정책 방향 변화",
+      "김정은 핵전력 확장 선언에 대한 한미 안보 협의 재개 속도",
+      "유엔 총회의 캐서린 폴라드 임시 사무총장 최종 승인",
+      "OpenAI GPT-Ada 테스트 파트너 모집 결과 및 2027년 초 모델 공개 일정",
+      "아르메니아 국민투표 추진 일정 구체화와 러시아의 반응"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "미국 AI·반도체 수출통제가 입법 완성 단계에 도달하자 중국은 보복을, 동맹국은 주권 침해를 경고하고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국 상·하원이 AI용 첨단 반도체와 관련 장비의 대중 수출을 엄격히 제한하는 법안을 만장일치에 가깝게 통과시켰다. 엔비디아 프로세서의 우회 유출 의혹이 입법 압박의 직접 계기가 됐으며, 법안은 현재 대통령 서명을 기다리고 있다.",
+        "why_it_matters": "이 법은 행정부 차원의 수출통제 명령과 달리 번복이 훨씬 어려운 의회 입법으로 격상됐다는 점에서 미중 기술 분리의 법적 기반이 굳어지는 역사적 전환점이다. 중국뿐 아니라 ASML(네덜란드), 도쿄일렉트론(일본) 등 동맹국 기업들도 직접 타격을 받는 역외 적용 조항이 포함돼 동맹 균열 위험도 내포하고 있다.",
+        "what_is_changing": "기존에는 미국 행정부가 재량으로 수출 허가를 조절했지만, 이제는 의회가 금지 대상 품목과 국가를 법으로 못 박는 구조로 바뀐다. 중국 AI 기업들의 신규 모델 개발 주기도 연장될 가능성이 크다.",
+        "connection": "말레이시아, 베트남 등 미국과 중국 사이에 위치한 동남아 국가들의 반도체 허브 전략에도 영향을 줄 수 있다. EU는 유럽 기업에 대한 역외 적용에 항의했고, 일본도 주권 침해 우려를 공식 제기했다.",
+        "signal": "기술 경쟁이 '더 좋은 칩을 만들기' 위한 혁신 경쟁에서 '상대방이 좋은 칩을 갖지 못하게 막기' 위한 공급망 봉쇄 경쟁으로 성격이 바뀌고 있다는 신호다.",
+        "what_to_watch": "트럼프 대통령의 최종 서명 여부, 중국의 갈륨·게르마늄 등 핵심 광물 보복 수출 제한 조치 여부, ASML의 중국 내 서비스 계약 처리 방식"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "단기적으로 중국 AI 기업들의 개발 비용과 기간이 늘어나지만, 중장기적으로는 중국 내 대체 반도체 산업 육성을 가속해 오히려 미국 기업들의 시장 기회를 영구히 줄일 수 있다는 역설이 존재한다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "초당적 만장일치 통과는 미국 내에서 '중국 기술 견제'가 더 이상 정쟁 사안이 아니라 국가 전략적 합의에 도달했음을 보여주며, 행정부 교체와 무관하게 지속될 가능성이 높다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "규제는 최첨단 칩에 집중되지만 중국은 이미 더 많은 에너지를 쓰는 구형 칩으로 AI를 돌리는 우회 경로를 발전시키고 있어, 통제의 실효성에 의문이 제기된다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+          "region": "North America"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+          "region": "Europe"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/business/2026/12/22/japan-trade-minister-remark-us-chip-curbs/",
+          "region": "Japan"
+        },
+        {
+          "source": "Straits Times (Singapore)",
+          "link": "https://www.straitstimes.com/asia/east-asia/china-threatens-countermeasures-over-us-chip-export-bill-as-allies-object",
+          "region": "Southeast Asia"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "region": "Business"
+        }
+      ]
+    },
+    {
+      "headline": "AI 개발 최전선에서 내부 균열이 드러났다: 연구자들이 속도를 경고하며 공개 사직하고, 모델 경쟁은 오히려 가속되고 있다",
+      "trend_status": "Emerging",
+      "insight": {
+        "what_happened": "구글 딥마인드의 해석가능성 연구원 닐 난다가 AI 발전 속도가 기존 안전장치를 무력화할 수 있다며 공개적으로 사직했다. 이는 같은 이유로 사직한 두 번째 구글 직원 사례다. 반면 OpenAI와 Anthropic은 연말에 오히려 모델 출시를 가속하고 있으며, Anthropic은 Claude Opus·Sonnet 신규 버전을, OpenAI는 미공개 모델 GPT-Ada의 외부 테스트 파트너를 모집하고 있다.",
+        "why_it_matters": "AI 안전 문제를 가장 잘 이해하는 내부 연구자들이 경고를 보내는 동시에 기업들이 경쟁에서 뒤처질 수 없다는 논리로 출시를 늘리는 구조는, 안전과 속도 사이의 긴장이 해소되기보다 고착화되고 있음을 보여준다.",
+        "what_is_changing": "AI 위험 경고가 외부 연구자나 규제 당국이 아니라 모델을 직접 만드는 최전선 엔지니어 내부에서 반복적으로 나오기 시작했다는 점에서 질적 변화다. 기업 내부의 반발이 개인 차원을 넘어 집단적 압력으로 발전할 가능성이 주목된다.",
+        "connection": "DeepSeek 등 중국계 저가 모델의 급부상이 서방 AI 기업들로 하여금 '속도를 늦출 여유가 없다'는 압박을 가중시키고 있어, 기술 경쟁과 안전 사이의 딜레마가 지정학적 차원과도 연결된다.",
+        "signal": "최전선 AI 개발의 내부 반발이 반복적으로 표면화된다면, 이는 향후 AI 규제 입법의 가장 강력한 근거가 될 수 있는 신호다.",
+        "what_to_watch": "GPT-Ada 공개 일정과 성능 수준, 구글 딥마인드 내 안전 연구팀의 추가 이탈 여부, 미국 AI 안전 규제 입법 논의에 내부 고발자 증언이 포함될지 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Technology View",
+          "summary": "모델이 강력해질수록 의도치 않은 행동을 이해하고 제어하기가 더 어려워지는데, 그 이해를 연구하는 사람들이 조직을 떠나고 있다는 사실 자체가 안전 연구의 공백을 만든다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "DeepSeek의 저비용 모델이 가격 압박을 가하는 상황에서 OpenAI·Anthropic 등은 출시를 늦추면 시장과 투자를 잃는다는 논리에 갇혀 있으며, 안전 우려는 경쟁 압박 앞에서 뒤로 밀리고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "region": "Technology"
+        },
+        {
+          "source": "The Hindu (International)",
+          "link": "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece",
+          "region": "India"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+          "region": "Business"
+        },
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "region": "Technology"
+        }
+      ]
+    },
+    {
+      "headline": "이라크 드론 공습과 이란의 미국 지목, 미·이란 군사 긴장이 직접 충돌의 임계점에 근접하고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "이라크 남부에서 차량을 겨냥한 드론 공습으로 카타입 헤즈볼라 지휘관을 포함해 이란인 3명과 이라크인 1명이 사망했다. 이란은 미국을 공습 주체로 지목했고, 이란 최고 안보 책임자는 보복을 공언했다. 미국은 아직 공식 입장을 밝히지 않았으며, 이란은 UAE의 관련 발언을 문제 삼아 유엔 안보리 회부까지 예고했다.",
+        "why_it_matters": "미국이 적시하지 않은 상태에서 이란이 미국을 지목하고 보복을 선언한 것은 양국 간 충돌의 위험 수위를 직접 높인다. 이란이 실제 보복에 나설 경우 호르무즈 해협 긴장과 에너지 시장에 즉각적인 파급이 예상된다.",
+        "what_is_changing": "트럼프 2기 행정부가 이란에 대한 군사적 압박과 경제 봉쇄를 동시에 강화하면서, 이란의 대응이 협상이 아닌 비대칭 군사 행동 쪽으로 기울고 있다. 미 상원이 국방수권법에서 이란 추가 공습 권한 제한 조항을 삭제하려는 민주당 시도를 부결시킨 것도 이 긴장 구조를 반영한다.",
+        "connection": "이란이 카스피해 무역로를 모색하고 중앙아시아가 연료 공급난에 처한 상황과 맞물려, 미국의 이란 압박이 중앙아시아 에너지 공급망에도 간접 영향을 미치고 있다.",
+        "signal": "2026년 미·이스라엘-이란 갈등이 해소되지 않은 상황에서 이라크가 대리 충돌의 새 무대로 부상하고 있다는 신호다.",
+        "what_to_watch": "미국의 이라크 공습 공식 인정 또는 부인, 이란의 구체적 보복 조치 내용, 호르무즈 해협 항행 상황, 이라크 총리의 조사 결과"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "미국이 공식 확인을 피하는 전략적 모호성을 유지하는 동안, 이란은 국내 강경파를 달래기 위해서라도 가시적 보복 행동을 취할 압박을 받고 있다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "이란 보복이 호르무즈 해협 통제로 이어질 경우 하루 2000만 배럴 이상의 원유 통행이 위협받아 국제 유가가 급등할 수 있으며, RBC는 이미 고위험 시나리오로 브렌트유 120달러를 제시하고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
+          "region": "Middle East"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872",
+          "region": "Europe"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+          "region": "Business"
+        }
+      ]
+    },
+    {
+      "headline": "김정은이 핵전력 '목표 근접'을 선언하고 트럼프가 주한미군 철수 카드를 꺼내들면서 한반도 외교가 위험한 복합 방정식에 직면했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "김정은은 연말 당 전원회의에서 북한의 군사 역량이 궁극적 목표에 근접했다고 주장하며 2027년 핵무기고 추가 확장을 지시했다. 같은 시기 트럼프 대통령은 이재명 대통령과의 회담에서 무역 적자 해소와 더 많은 방위비 분담 없이는 주한미군을 철수할 수 있다고 경고하면서, 동시에 김정은과의 2027년 정상회담 계획을 언급했다.",
+        "why_it_matters": "북한의 핵 고도화 가속 선언과 미국의 한국 방어 의지 약화 신호가 동시에 나온 것은 한국이 가장 위험한 안보 환경에 놓일 수 있음을 의미한다. 주한미군 철수 경고는 무역 협상 카드이자 대북 협상 레버리지로 함께 작동하는 복합 외교 압박이다.",
+        "what_is_changing": "트럼프 1기에서는 북미 정상회담이 대화 주도권을 가졌다면, 이번에는 한미 무역 갈등이 안보 동맹과 연동되는 전례 없는 구조가 만들어지고 있다. 한미가 핵추진잠수함 협의를 재개하기로 했지만, 이는 동맹 불확실성에 대한 한국의 자체 보험 성격도 갖는다.",
+        "connection": "일본의 4100억 달러 국방 증강 계획, 대만의 해안 방어 개편과 맞물려 동북아 전체가 군비 경쟁 사이클에 진입하는 구조적 압력이 가중되고 있다.",
+        "signal": "트럼프의 동맹 조건부 거래 외교가 북한 비핵화 협상과 한국 방위 의지를 하나의 패키지로 묶으려는 전략적 의도의 초기 신호일 수 있다.",
+        "what_to_watch": "트럼프-김정은 2027년 정상회담 구체화 여부, 한국의 무역 양보 조치 범위, 북한의 추가 미사일 시험 일정, 한미 핵추진잠수함 협의 내용"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프의 주한미군 철수 경고는 김정은과의 협상을 위한 대가를 한국에게 먼저 치르게 하는 구조를 만들어, 한국이 미국과 북한 양쪽 모두에게 양보해야 하는 최악의 외교 상황을 연출한다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "한국 입장에서는 무역 흑자 축소와 방위비 증액이 경제적 비용이지만, 주한미군 철수 시 자체 방위력 증강에 들어가는 비용과 비교하면 여전히 작은 대가일 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+          "region": "North America"
+        },
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "region": "Europe"
+        },
+        {
+          "source": "Straits Times (Singapore)",
+          "link": "https://www.straitstimes.com/asia/south-korea-us-to-resume-nuclear-submarine-talks-after-summit-seoul-official-says",
+          "region": "Southeast Asia"
+        }
+      ]
+    }
+  ]
+}
