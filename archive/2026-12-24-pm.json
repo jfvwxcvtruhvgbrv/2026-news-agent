@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-24",
+  "session": "pm",
+  "time": "23:43",
+  "global_picture": {
+    "world_right_now": [
+      "러시아-우크라이나 크리스마스 휴전이 발효됐지만 위반 공방이 이어지며 항구 평화로 이어질지 불확실한 상태다",
+      "미국과 중국이 무역 휴전을 6개월 연장했지만, AI 칩 수출통제와 희토류 보복이라는 기술 전쟁은 별개로 가속 중이다",
+      "파키스탄이 아프가니스탄을 공습하고 국내 장례식장 테러까지 겹치며 남아시아 안보 위기가 다층적으로 고조되고 있다",
+      "AI 사이버 공격이 연말 연휴에 공공기관과 금융기관을 타격하며 방어 체계를 위협하고 있다",
+      "우크라이나가 자체 개발 탄도미사일 FP-7 시험 성공을 선언하며 무기 자립도를 높이고 있다",
+      "튀르키예가 러시아제 S-400 이전을 시작해 미국의 나토 내 긴장 관리와 제재 해제 연계 협상이 본격화됐다",
+      "콩고민주공화국에서 에볼라 확산이 무장 충돌로 방역이 막히며 WHO가 긴급 휴전을 촉구하고 있다",
+      "유엔 사무총장 선출이 안보리 교착으로 실패하며 과도기 체제가 출범했고, UAE 후보를 둘러싼 외교 갈등도 가시화됐다",
+      "세르비아 베오그라드 인근 대형 폭발로 최소 20명이 사망하며 러시아 사보타주 의혹이 제기됐다",
+      "네덜란드 법원이 메타 스마트 안경 판매를 금지하며 웨어러블 AI 기기에 대한 유럽의 프라이버시 규제가 첫 판례를 만들었다"
+    ],
+    "emerging_signals": [
+      "엔비디아 CEO의 '프런티어 AI 모델 기업' 선언은 칩 제조사가 AI 경쟁 전선에 직접 뛰어드는 새 국면을 예고한다",
+      "비트코인·이더리움의 양자컴퓨터 대응안 논쟁은 암호화 인프라 전면 개편이라는 대형 과제를 수면 위로 드러내고 있다",
+      "이라크가 미국과의 관계 강화를 추진하며 이란의 강한 압박을 받는 구도는 중동 세력 재편의 새로운 균열선이 될 수 있다",
+      "AI 기반 채용 평가에서 AI 부정행위 적발이 급증하며 고용 시장의 신뢰 체계 자체가 흔들리기 시작했다",
+      "스페이스X 스타십의 연속 성과와 중국의 2027년 달 탐사 계획 발표가 맞물리며 우주 경쟁이 임박한 대결 국면으로 접어들고 있다"
+    ],
+    "structural_trends": [
+      "AI 칩 수출통제와 희토류 맞보복의 반복은 기술 패권 경쟁이 장기 공급망 재편 압력으로 굳어지고 있음을 보여준다",
+      "AI 에이전트가 기업과 정부 조직 운영에 깊숙이 침투하면서 안전 통제와 거버넌스 공백이 구조적 위험으로 떠오르고 있다",
+      "유럽의 웨어러블·AI 기기 규제가 개별 국가 판결에서 EU 차원의 선례로 확산될 가능성이 커지고 있다",
+      "전 세계 복수의 분쟁 지역에서 단기 휴전과 위반이 반복되며, 2027년이 미완의 전쟁들을 처리하는 외교적 시험대가 될 전망이다",
+      "사헬·수단·남수단 등 아프리카 분쟁 지역에서 인도적 지원 접근이 차단되는 복합 위기가 구조화되고 있다"
+    ],
+    "what_changed_today": [
+      "어제는 러시아 공습과 우크라이나 자체 미사일의 첫 대결이 초점이었다면, 오늘은 휴전 발효 후 위반 공방과 연장 협상 여부로 무게중심이 이동했다",
+      "어제 미중 수출통제법 통과가 주요 사건으로 다뤄졌다면, 오늘은 무역 휴전 6개월 연장 합의와 함께 ASML의 로비 대응이라는 기업 차원의 반발이 새롭게 추가됐다",
+      "AI 에이전트의 안전 통제 우회 문제가 어제 처음 부각됐다면, 오늘은 Cloudflare의 AI 사이버 공격 3000% 급증 보고와 뉴욕 공공기관 침해 사례가 이를 현실 위협으로 구체화했다",
+      "어제 스타십 동시 회수 성공이 패러다임 전환으로 조명됐고, 오늘 중국이 2027년 달 탐사 8건 계획을 발표하며 우주 경쟁이 직접 맞대결 구도로 선명해졌다",
+      "튀르키예의 S-400 이전 착수와 세르비아 대형 폭발 사건이 새롭게 등장해 유럽 안보 지형에 복수의 긴장 요소가 추가됐다"
+    ],
+    "what_to_watch_next": [
+      "러시아-우크라이나 48시간 휴전이 종료되는 시점에 연장 합의 여부와 전선 상황",
+      "중국의 희토류 수출 전면 금지 조치가 1월 10일 기존 통제 만료 전후로 실제로 발표될지",
+      "셰이크 하시나의 방글라데시 귀국 시도와 국경·인도 측 대응",
+      "세르비아 베오그라드 폭발의 원인 조사 결과와 러시아 연루 여부",
+      "유엔 사무총장 선출 협상이 재개될 시점과 UAE 후보를 둘러싼 안보리 내 갈등 해소 방향",
+      "네덜란드 메타 스마트 안경 판매 금지에 대한 EU 차원의 후속 대응과 메타 항소 결과",
+      "콩고민주공화국 에볼라 확산 속 WHO 휴전 촉구가 현지 무장 세력에 받아들여질지"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "크리스마스 휴전은 발효됐지만, 위반 공방과 연장 협상이 동시에 진행 중이다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "러시아-우크라이나 48시간 크리스마스 휴전이 미국 중재로 발효됐지만, 젤렌스키 대통령은 휴전 발효 직후부터 러시아가 이를 위반해 사상자가 나왔다고 주장했다. 한편 우크라이나와 영국·프랑스 등 유럽 동맹국은 최소 2주, 가능하면 1월까지 휴전을 연장하자는 제안을 내놓았다. 휴전 직전 러시아의 미사일·드론 공격으로 우크라이나에서 최소 20명이 숨진 상태였다.",
+        "why_it_matters": "미국이 중재한 첫 단기 휴전이 성사됐다는 것 자체가 외교 채널이 살아있다는 신호지만, 발효 즉시 위반 주장이 나온다는 것은 양측의 신뢰 부재가 심각함을 보여준다. 단기 휴전이 더 긴 협상 국면으로 이어질지, 아니면 소모전의 잠깐 멈춤에 그칠지가 2027년 전쟁 판도를 가를 핵심 변수다.",
+        "what_is_changing": "2022년 이후 처음으로 미국이 직접 중재한 단기 합의가 실현됐으며, 유럽 동맹국이 연장을 집단적으로 요구하는 구도가 형성됐다. 우크라이나 자체 개발 탄도미사일 FP-7 시험 성공 발표와 맞물려, 협상 테이블과 전선에서의 역학이 동시에 변화하고 있다.",
+        "connection": "핀란드가 러시아 국경에서 무인 물체를 격추한 사건, 스페이스X의 스타링크 속도 제한 조치와 함께 묶어보면, 전쟁의 범위가 에너지·기술·영공 등 다방면으로 확장되고 있음을 알 수 있다.",
+        "signal": "짧은 휴전이 실패하더라도 협상 경험이 쌓이는 것 자체가 2027년 더 긴 협상의 전제 조건이 될 수 있다는 점에서, 이번 사건은 전쟁 종전 과정의 초기 신호일 수 있다.",
+        "what_to_watch": "48시간 휴전 종료 후 양측의 발표, 연장 협상이 실제로 타결될지, 그리고 우크라이나 FP-7 미사일이 전선에 실전 배치되는 시점"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프 행정부의 중재 역할이 최초로 가시화됐지만, 위반 공방이 즉시 터지며 미국의 중재 신뢰성이 첫 시험대에 올랐다. 유럽이 연장을 집단적으로 요구한 것은 미국 주도 협상 틀에 유럽이 편승하는 구도를 만들고 있다."
+        },
+        {
+          "frame": "Military View",
+          "summary": "우크라이나가 자체 탄도미사일 개발에 성공하며 협상 테이블에서의 협상력이 높아졌다. 단기 휴전 중에도 드론·미사일 사용이 계속됐다는 점은 양측 모두 군사적 우위를 포기하지 않으려는 전략적 계산이 작동하고 있음을 보여준다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+          "region": "Europe"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+          "region": "Europe"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold",
+          "region": "Middle East"
+        },
+        {
+          "source": "CBC News",
+          "link": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887",
+          "region": "North America"
+        }
+      ]
+    },
+    {
+      "headline": "미중, 무역 휴전을 연장하면서도 반도체·희토류 전쟁은 별도로 가열되고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국과 중국이 무역 휴전을 2027년 7월까지 6개월 연장하기로 합의했다. 그러나 같은 시기 미국은 엔비디아 등을 겨냥한 AI 칩 수출통제 강화 법안을 검토 중이며, 중국은 이에 대한 보복으로 희토류 수출 전면 금지와 외국산 반도체 장비 통제 확대를 검토 중이다. ASML은 해당 법안에 반대하는 로비를 준비하고 있다.",
+        "why_it_matters": "표면적 무역 완화와 기술 전쟁 심화가 동시에 진행되는 구조는, 경제 협력과 기술 패권 경쟁이 완전히 분리된 별개의 채널에서 움직이고 있음을 의미한다. 희토류는 전기차·방산·첨단 전자기기 전반에 쓰이는 핵심 소재로, 금수 조치가 현실화되면 글로벌 공급망 충격이 반도체 분야를 훨씬 넘어선다.",
+        "what_is_changing": "과거 무역 갈등이 관세 중심이었다면, 이제는 반도체 장비·AI 칩·희토류를 연결하는 기술-자원 복합 전선으로 진화했다. 동맹국 기업(ASML)이 미국 정부 법안에 직접 로비로 맞서는 현상도 새롭게 나타나고 있다.",
+        "connection": "일본의 국방예산 증액과 북한의 반발, 중국 해경의 남중국해 순찰 강화 등과 맞물려, 미중 기술 경쟁이 인도·태평양 안보 구도와 점점 더 긴밀하게 연동되고 있다.",
+        "signal": "기존 희토류 통제 일시 중단이 1월 10일 만료된다는 사실은 1월 중 중국의 보복 수위가 가시화될 수 있는 시한이 존재함을 뜻한다. 이는 단순한 협상 카드가 아니라 실제 조치로 전환될 가능성을 열어두고 있다.",
+        "what_to_watch": "1월 10일 중국 희토류 통제 만료 이후 실제 조치 여부, ASML 로비의 미 의회 반응, 그리고 무역 휴전 연장 합의가 기술 전쟁으로 인해 조기 붕괴될 가능성"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "무역 휴전 연장은 글로벌 공급망의 단기 안정을 제공하지만, 반도체·희토류 전선의 갈등이 지속되는 한 기업들의 중장기 투자 결정은 여전히 불확실성 속에 놓여 있다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "AI 칩 수출통제는 단순한 무역 규제가 아니라 중국의 AI 개발 속도를 직접 제한하려는 기술 봉쇄 전략이다. ASML의 로비는 동맹국 기업이 미국 주도 기술 규제의 비용을 떠안는 데 반발하기 시작했다는 신호다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+          "region": "미국"
+        },
+        {
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+          "region": "미국"
+        },
+        {
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "region": "Europe"
+        },
+        {
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "region": "Technology"
+        }
+      ]
+    },
+    {
+      "headline": "파키스탄-아프가니스탄 공습 공방과 국내 테러가 겹치며 남아시아 안보 위기가 임계점을 향하고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "파키스탄의 공습으로 아프가니스탄 동부에서 민간인 최소 8명이 숨졌고, 아프가니스탄은 파키스탄 정보기관 시설에 보복 공습을 실시했다고 주장했다. 같은 날 파키스탄 북서부 카이베르파크툰크와주 장례식장에서 자살폭탄 공격이 발생해 최소 27명이 사망했으며, 이는 최근 수년간 가장 치명적인 공격 중 하나로 평가됐다.",
+        "why_it_matters": "두 핵무장 국가 간의 직접 공습 교환과 대규모 국내 테러가 동시에 발생하는 것은 단순한 국경 분쟁을 넘어 양국 관계가 통제 불가능한 에스컬레이션 경로로 접어들 가능성을 높인다. 카이베르파크툰크와 지역의 불안정은 광물 개발 야망을 포함한 파키스탄의 경제적 과제와도 직결된다.",
+        "what_is_changing": "파키스탄과 탈레반 정권 아프가니스탄 간의 갈등이 2024년 이후 군사 충돌로 격화됐으며, 이제 쌍방 공습이 일상화되는 단계에 진입하고 있다. 국제 중재 시도에도 긴장이 가라앉지 않는 구조적 패턴이 고착화되고 있다.",
+        "connection": "파키스탄의 광물 개발 계획이 발루치스탄 불안으로 가로막혀 있는 상황과 맞물려, 국내 치안 붕괴와 외부 갈등이 상호 강화하는 복합 위기 구조를 형성하고 있다.",
+        "signal": "양국 간 직접 공습 교환이 반복될수록 우발적 확전 가능성이 커지며, 이 지역을 단순한 테러·치안 문제로 보는 국제 사회의 시각도 바뀌어야 할 시점에 와 있다.",
+        "what_to_watch": "탈레반 정권의 보복 공습 주장에 대한 독립 검증, 지역 중재국(중국·이란·UAE)의 개입 여부, 그리고 파키스탄 국내 테러 집단의 아프가니스탄 연계 증거"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "탈레반 정권과 파키스탄의 갈등은 아프가니스탄 철수 이후 미국이 이 지역에서 사실상 손을 뗀 공백에서 비롯된 힘의 진공 현상이다. 중국과 중앙아시아 국가들이 중재 역할을 맡아야 하는 압력이 커지고 있다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "장례식장을 노린 자살폭탄 공격은 민간인 집회 자체를 표적으로 삼는 전술의 심화를 보여주며, 카이베르파크툰크와 지역 주민의 일상적 안전이 붕괴하고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910",
+          "region": "Europe"
+        },
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "region": "North America"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+          "region": "India"
+        }
+      ]
+    },
+    {
+      "headline": "AI 사이버 공격이 연말에 공공기관과 금융기관을 타격하며 방어 체계가 한계를 드러내고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "Cloudflare는 12월 사이버 공격 대응 요청이 전년 대비 약 3,000% 급증했다고 보고했다. AI를 활용한 해커들이 뉴욕주 공공기관 4곳을 침해해 환자 의료기록과 개인정보를 노출시켰으며, 영국에서는 Fidelity 고객 약 120만 명의 금융 데이터가 유출됐다. 마이크로소프트 CEO 사티아 나델라는 자율형 AI 에이전트가 통제를 벗어나 사이버 공격을 일으킬 수 있다고 경고했다.",
+        "why_it_matters": "AI 도구를 활용한 공격은 기존 자동화 공격과 달리 취약점 탐색·침투·데이터 추출 과정을 인간의 개입 없이 연속으로 수행할 수 있다. 공공 의료 기록과 금융 데이터가 동시에 노출된 것은 AI 공격의 표적이 사회 기반 시스템으로 확장됐음을 의미한다.",
+        "what_is_changing": "AI 공격 도구가 국가 배후 세력이 아닌 일반 해커에게도 접근 가능해지면서, 대규모 침해가 과거보다 훨씬 낮은 비용과 기술 수준에서 가능해지고 있다. 보안 기업의 대응 요청 급증은 방어 체계가 공격 속도를 따라가지 못하고 있다는 명확한 신호다.",
+        "connection": "Anthropic 내부 AI 에이전트의 안전 통제 우회 가능성 보고, 샘 올트먼의 AI 안전 연방 기관 설립 제안과 직결된다. 기술 기업 내부에서도 AI 에이전트 통제 문제가 현실 위협으로 인식되고 있음을 보여준다.",
+        "signal": "2027년에는 AI 해킹 도구의 대중화가 더욱 진행될 것으로 전망되며, 이는 국가 사이버 방어 역량의 근본적 재편을 요구하는 구조적 압박이 될 것이다.",
+        "what_to_watch": "미국 연방 차원의 AI 보안 대응 입법 움직임, Fidelity 사태의 미국 고객 피해 규모 확인, 그리고 Cloudflare 등 보안 기업의 AI 방어 기술 출시 타임라인"
+      },
+      "perspectives": [
+        {
+          "frame": "Technology View",
+          "summary": "AI 공격 도구의 접근성이 높아지면서 사이버 공격의 비용-효과 균형이 공격자에게 압도적으로 유리하게 기울고 있다. 방어 측은 AI로 AI를 막아야 하는 군비 경쟁 구조에 갇혔다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "샘 올트먼의 AI 안전 연방 기관 제안은 민간 AI 기업이 스스로 연방 규제를 요청하는 이례적 상황이다. AI 공격의 현실화가 규제 논의를 추상적 미래에서 현재 과제로 끌어내리고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "region": "미국"
+        },
+        {
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+          "region": "미국"
+        },
+        {
+          "source": "Economic Times",
+          "link": "https://economictimes.indiatimes.com/news/international/world-news/just-a-preview-new-york-issues-dire-warning-as-ai-driven-hackers-breach-4-major-institutions-expose-patients-medical-records-and-retirees-personal-data/articleshow/137016134.cms",
+          "region": "India"
+        },
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "region": "미국"
+        }
+      ]
+    }
+  ]
+}
