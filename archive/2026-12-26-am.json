@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-26",
+  "session": "am",
+  "time": "08:25",
+  "global_picture": {
+    "world_right_now": [
+      "미중 반도체 전쟁이 수출통제법 서명, 희토류 보복 경고, 무역 휴전 연장이 동시에 진행되는 복합 국면으로 진입했다",
+      "핀란드 영공에 러시아 순항미사일이 격추되며 우크라이나 전쟁의 물리적 경계가 NATO 회원국까지 확장됐다",
+      "방글라데시 사형수 하시나의 귀국 시도가 전국 폭력 충돌을 야기하며 남아시아 정치 위기가 최고조에 달하고 있다",
+      "AI가 가속화한 사이버 공격이 12월 한 달간 3,000% 급증하며 국가·기업 모두 방어 한계에 직면했다",
+      "트럼프가 쿠바 군사 행동 가능성을 열어두자 중국이 즉각 반발하며 미국의 대서양·태평양 동시 압박 전략이 가시화됐다",
+      "일본이 역대 최대 1,074억 달러 국방예산을 승인하며 아시아 군비 경쟁이 새로운 단계로 넘어섰다",
+      "콩고민주공화국 킨샤사 홍수 115명 사망, 엘니뇨 연동 중남미 복합 재해 등 기후 재난이 동시다발로 발생했다",
+      "AI 사이버 공격이 한국 여행자 86만 명, 일본 국민 ID 30만 명 정보를 동시에 노출시키며 국가 디지털 인프라 취약성을 드러냈다",
+      "테슬라 Cybercab 첫 고객 인도와 SpaceX Starship 성과로 자율주행·우주 상업화가 규제 공백 속에서 가속되고 있다"
+    ],
+    "emerging_signals": [
+      "이란이 걸프 AI 인프라를 전쟁 재개 시 표적으로 지목하며 AI 인프라가 새로운 군사 억제 수단이 됐다",
+      "동남아시아에서 미국 AI 데이터센터 구상에 대한 '디지털 식민주의' 반발이 가시화되고 있다",
+      "중국이 비트코인 채굴기 제조·판매·보관까지 금지를 추진하며 암호화폐 산업의 지리적 재편이 본격화되고 있다",
+      "AI 무기화 사이버 공격에 대한 벤처 투자가 급증하며 사이버보안이 2027년 최대 성장 산업으로 부상하고 있다",
+      "NixOS 오픈소스 생태계에서 위장 백도어가 발견되며 소프트웨어 공급망 보안 위기가 고조되고 있다"
+    ],
+    "structural_trends": [
+      "미중 기술 분리가 반도체에서 희토류, 무역 휴전, AI 칩 수출통제로 전방위 확산되며 공급망 재편이 되돌릴 수 없는 국면에 진입했다",
+      "AI 가속 사이버 공격이 국가 디지털 인프라의 구조적 취약점을 전 세계적으로 동시에 노출시키고 있다",
+      "일본의 최대 국방예산과 새 국가안보전략이 군사·경제안보를 통합하며 아시아 안보 구조가 근본적으로 재편되고 있다",
+      "러시아 에너지 수입이 6년 만에 최저 수준으로 떨어지며 전쟁 지속 가능성에 대한 재정 압박이 가시화되고 있다",
+      "AI 에이전트가 기업 운영을 주도하는 구조가 선도 기업에서 나타나며 조직의 인간-AI 역할 분담이 질적으로 변화하고 있다"
+    ],
+    "what_changed_today": [
+      "미중 무역 휴전이 7월까지 6개월 연장 합의되며 반도체 충돌 속에서도 전면 무역전쟁을 잠시 유예하는 이중 국면이 형성됐다",
+      "방글라데시 하시나 귀국 시도가 지지자-보안군 충돌로 최소 9명 사망을 야기하며 위기가 외교 단계에서 물리적 충돌로 격화됐다",
+      "핀란드 영공 미사일 격추 사건에 캐나다 총리까지 공개 규탄하며 NATO 전체의 집단적 대응 신호가 확산됐다",
+      "SpaceX가 Starlink 우크라이나 드론 사용 제한에 대해 미 공군 동의를 주장하며 민간 위성의 군사 통제권 소재가 공식 쟁점으로 부상했다",
+      "테슬라 Cybercab이 연방 조사 진행 중에 첫 고객 인도를 강행하며 자율주행 규제 공백이 현실 문제로 전환됐다"
+    ],
+    "what_to_watch_next": [
+      "트럼프 AI 칩 수출통제법 최종 서명 시점과 중국의 희토류·장비 보복 조치 실행 여부",
+      "12월 28일 하시나 귀국 시도 성사 여부와 방글라데시 인도 국경 대응",
+      "핀란드 미사일 사건에 대한 NATO 차원의 공식 대응과 러시아 입장 표명",
+      "미국의 쿠바 군사 행동 여부 및 중국의 추가 외교 개입 수위",
+      "일본 역대 최대 국방예산에 대한 중국·북한의 반응과 동북아 긴장 고조 여부",
+      "LNG 가격 급등과 호르무즈 해협 이란 위협 현실화 여부"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "미중 반도체 전쟁, 수출통제·희토류·무역 휴전이 동시에 충돌하는 복합 국면으로 진입했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국 의회가 만장일치로 통과시킨 수출통제현대화법에 트럼프 대통령이 서명할 의사를 밝혔다. 중국은 이 법이 글로벌 공급망을 혼란에 빠뜨릴 수 있다며 '단호한 대응' 조치를 경고하고, 희토류 수출 제한 및 외국산 반도체 장비 통제 검토에 나섰다. 동시에 양국은 무역 휴전을 7월까지 6개월 연장하기로 합의하며 전면 충돌을 일시 유예했다.",
+        "why_it_matters": "AI 칩은 군사력·경제 패권의 핵심 자원이 됐고, 희토류는 반도체 생산 전반에 필수적이다. 양국 모두 상대를 완전히 배제할 수 없는 상호의존 구조에서 무기화가 진행되며 세계 공급망 전체에 충격이 전달된다.",
+        "what_is_changing": "과거 무역 분쟁이 관세 위주였다면, 이제는 반도체 장비·AI 칩·희토류·데이터 흐름을 각각 다른 속도로 차단하는 '선택적 디커플링'이 동시에 진행되고 있다. ASML 같은 제3국 기업이 미·중 사이에서 로비 전선을 펼치는 구조도 등장했다.",
+        "connection": "네덜란드 ASML은 이 법안에 직접 타격을 받아 로비를 강화하고 있으며, 한국·일본 반도체 기업도 간접 영향권에 든다. 일본의 역대 최대 국방예산이 반도체 공급망 안보와 연동되는 흐름도 주목할 만하다.",
+        "signal": "미중이 무역 휴전을 연장하면서도 첨단 기술 차단을 강화하는 이중 구조는, 전면 대결이 아닌 '기술 냉전' 고착화의 신호다.",
+        "what_to_watch": "트럼프 최종 서명 시점, 중국의 희토류 수출 금지 발동 여부, 한국·일본·네덜란드 반도체 기업의 공급망 재편 속도"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "무역 휴전 연장은 단기 시장 안정 신호이지만, 수출통제 강화와 중국의 희토류 카드가 동시에 작동하면 반도체 생산 비용이 전 세계적으로 상승하고 2027년 칩 공급 부족이 현실화될 수 있다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "AI 연산 자원에 대한 국가 통제 시도가 가속되면서, 엔비디아·ASML 등 플랫폼 기업은 지정학적 리스크를 제품 설계와 고객 관계에 내재화해야 하는 새로운 환경에 직면했다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "트럼프 행정부는 최첨단 칩만 보호하고 구형 칩 거래는 허용한다는 입장으로 동맹국의 우려를 흡수하려 하지만, 중국은 어떤 양보도 패배로 읽힐 수 없어 강경 대응 압박이 내부적으로 크다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "region": "North America"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "region": "Europe"
+        },
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "region": "Europe"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+          "region": "North America"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+          "region": "North America"
+        },
+        {
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "region": "North America"
+        }
+      ]
+    },
+    {
+      "headline": "핀란드 영공에 러시아 순항미사일이 떨어졌다, 전쟁이 NATO 영토에 물리적으로 닿았다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "핀란드 공군 전투기가 자국 영공을 침범한 러시아 Kh-101 순항미사일을 격추했다. 핀란드 대통령은 폭발물 탑재가 확인됐으며 의도적 공격 증거는 없다고 밝혔고, 외무부는 러시아 대사를 초치해 항의했다. 캐나다 총리도 즉각 규탄했으며 국방부는 추가 러시아 군용기의 영공 접근도 탐지했다고 발표했다.",
+        "why_it_matters": "NATO 회원국 영토에 러시아 무장 미사일이 물리적으로 도달한 것은 우크라이나 전쟁의 경계가 명목상이 됐음을 보여준다. 집단방위 조항(5조) 적용 가능성 논의를 현실 의제로 끌어올린다.",
+        "what_is_changing": "우크라이나 전쟁은 지금까지 대리 충돌과 무기 지원 경쟁 형태였지만, 이제 NATO 회원국 영토에 러시아 무기가 직접 도달하는 단계로 진입했다. 과거 발트해 국가들의 영공 위반 사례와 달리 폭발물 탑재 확인이 갈등의 무게를 질적으로 높인다.",
+        "connection": "크리스마스 48시간 휴전이 동시에 진행되는 상황에서 미사일이 격추됐다는 점은 러시아의 전략적 계산이 복잡해졌음을 시사한다. 우크라이나 전쟁 종전 협상 교착과 맞물려 있다.",
+        "signal": "우크라이나 전선에서 러시아의 미사일 궤적 관리 역량이 약화되고 있거나, NATO를 향한 의도적 경계 테스트가 시작됐을 수 있다는 두 가지 해석이 모두 중대한 함의를 갖는다.",
+        "what_to_watch": "NATO의 공식 집단 대응 여부, 러시아 측 해명 또는 침묵, 핀란드의 방어 태세 강화 조치"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "핀란드는 의도적 공격이 아니라고 선을 그으며 갈등 확산을 억제하고 있지만, 이 사건이 우발적이든 의도적이든 NATO 내부에서 집단방위 의무에 관한 논의를 가속한다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "러시아 장거리 순항미사일의 궤적 정확도 저하가 반복 확인되며, 소진된 정밀유도탄을 보완하는 대체 무기 체계의 한계가 드러나고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        },
+        {
+          "source": "CBC News Top Stories",
+          "link": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss",
+          "region": "North America"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+          "region": "Middle East"
+        }
+      ]
+    },
+    {
+      "headline": "우크라이나-러시아 크리스마스 휴전, 상호 위반 공방 속 종료…종전 협상 교착 지속",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "미국 중재로 성립된 48시간 크리스마스 휴전이 종료됐다. 양측은 서로 위반 행위를 주장했으며, 휴전 직전 러시아 공격으로 최소 2명이 사망했다. 이는 연말 계획된 세 차례 휴전 중 첫 번째였다.",
+        "why_it_matters": "미국 중재로 연속 휴전이 설계됐지만 실질적 군사 압력 감소가 없다는 점이 확인됐다. 휴전이 외교적 절차로서의 의미는 갖지만 종전으로 가는 경로를 열지 못하고 있다.",
+        "what_is_changing": "트럼프 행정부 중재가 가시화되며 우크라이나 전쟁에 미국의 직접 외교 개입이 본격화됐지만, 단기 휴전과 구조적 종전 협상은 여전히 별개 궤도를 달리고 있다.",
+        "connection": "핀란드 미사일 격추 사건이 같은 시기 발생하며 휴전 국면과 긴장 고조가 동시에 진행되는 모순된 국면이 형성됐다.",
+        "signal": "연속 단기 휴전 시도가 실질적 평화로 이어지지 못할 경우, 2027년 협상 구도가 소진전 양상으로 고착될 가능성이 커진다.",
+        "what_to_watch": "새해와 정교회 크리스마스 휴전 이행 여부, 트럼프 행정부의 종전 로드맵 구체화 시점"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "미국이 중재자로 나선 연속 휴전은 협상 테이블의 기반을 마련하려는 시도이지만, 우크라이나와 러시아 모두 군사적 우위를 포기하지 않는 한 형식적 절차에 머물 가능성이 높다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "현지 주민들은 휴전이 실질적 안도감을 주지 못한다고 증언하며, 전쟁 피로가 심화되고 있지만 이것이 협상 압력으로 전환되지 않는 구조적 한계가 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        },
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "region": "North America"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "region": "Europe"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+          "region": "Europe"
+        }
+      ]
+    },
+    {
+      "headline": "사형수 하시나의 귀국 시도가 방글라데시를 내전 직전 상태로 몰고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "사형 선고를 받은 셰이크 하시나 전 총리의 아와미연맹이 12월 28일 귀국을 선언했다. 이에 반발한 세력과 지지자들 사이에 충돌이 발생해 최소 9명이 사망했으며, 방글라데시 정부는 고도 경계 태세를 발령했다. 방글라데시 정부는 인도가 송환하지 않는 한 귀국을 반대하고 있다.",
+        "why_it_matters": "하시나 귀국이 성사되면 방글라데시 정치 질서가 근본적으로 재편되거나, 대규모 폭력 사태로 이어질 수 있다. 인도와 방글라데시의 관계, 남아시아 전체 정치 역학에 직접 영향을 준다.",
+        "what_is_changing": "2026년 하반기 이후 방글라데시는 정치 공백과 임시 체제 하에 있었지만, 하시나의 귀국 시도로 구체제와 현 체제 간 직접 충돌 국면으로 전환됐다.",
+        "connection": "인도는 하시나를 사실상 보호하고 있어 방글라데시와의 외교 갈등이 고조되고 있다. 스리랑카 집권당까지 방글라데시 정부에 하시나 안전 보장을 촉구하며 남아시아 전체가 이 사안에 주목하고 있다.",
+        "signal": "민주적으로 선출됐다가 축출된 지도자의 귀국 시도가 가져오는 정치 위기는 미얀마, 태국 등 남아시아·동남아 패턴과 연동되는 구조적 불안 신호다.",
+        "what_to_watch": "12월 28일 실제 귀국 성사 여부, 인도-방글라데시 국경 통제 대응, 방글라데시 임시 정부의 법적 대응"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "하시나 귀국이 성사될 경우 방글라데시 현 정부는 사법 처리와 정치적 정당성 위기를 동시에 직면하며, 실패할 경우 아와미연맹의 복귀 명분이 약화된다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "지지자와 반대 세력 간 충돌로 사망자가 발생하면서, 방글라데시 시민 사회는 정치 폭력의 일상화 가능성에 대한 공포가 커지고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+          "region": "Europe"
+        },
+        {
+          "source": "Straits Times (Singapore)",
+          "link": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
+          "region": "Southeast Asia"
+        },
+        {
+          "source": "Times of India",
+          "link": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-set-to-return-on-dec-28-bangladesh-on-high-alert/articleshow/137050817.cms",
+          "region": "India"
+        },
+        {
+          "source": "The Hindu (International)",
+          "link": "https://www.thehindu.com/news/international/bangladesh-on-high-alert-as-hasinas-return-deadline-nears/article71856186.ece",
+          "region": "India"
+        }
+      ]
+    }
+  ]
+}
