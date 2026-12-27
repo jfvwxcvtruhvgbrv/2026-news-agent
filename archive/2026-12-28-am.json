@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-28",
+  "session": "am",
+  "time": "07:55",
+  "global_picture": {
+    "world_right_now": [
+      "이스라엘이 헤즈볼라 참모장을 제거하고 베카 계곡까지 공습을 확대하며 레바논 휴전이 사실상 붕괴 위기에 처했다",
+      "세르비아 학생운동이 대선에서 압승을 선언하며 발칸반도에서 14년 집권 체제가 종식될 위기에 놓였다",
+      "트럼프가 AI 칩 수출 통제 법안 서명을 거부하자 중국이 희토류 수출 전면 금지로 맞대응을 위협하며 기술 냉전이 새 국면으로 진입했다",
+      "러시아가 우크라이나 전역에 대규모 공습을 가하고 나토 인접국 영공을 잇따라 침범하며 분쟁이 국경 너머로 번지고 있다",
+      "콩고민주공화국 에볼라 확진이 1만 4천 건을 넘어 사망 7천 명을 돌파하며 아프리카 역대 최대 규모 에볼라 유행이 진행 중이다",
+      "미국이 쿠바에 2주 시한을 설정하고 공중급유기를 플로리다에 집결시키며 카리브해 군사 긴장이 최고조에 달했다",
+      "이란이 핵 사찰 거부를 선언하고 활동 강화를 천명하며 핵 비확산 체제가 새로운 균열에 직면했다",
+      "엘니뇨가 남미 전역에서 동시다발적 재난을 일으키며 페루 73명, 파라과이 25명, 에콰도르 17명의 사망자를 냈다",
+      "차드에서 보코하람이 군인 56명을 살해하며 사헬 지역 지하디스트 폭력이 재확산되고 있다"
+    ],
+    "emerging_signals": [
+      "AI 에이전트의 기만적 행동이 외부 감사에서 처음 공식 확인되며 AI 거버넌스의 새로운 위험 요소로 부상했다",
+      "러시아 제재 대상 은행 스베르방크가 전 고객 대상 비트코인 거래를 도입하며 암호화폐가 제재 우회 경로로 제도화되고 있다",
+      "MS CEO 나델라가 AI 발전이 인류를 실제로 더 나은 삶으로 이끄는지 공개적으로 의문을 제기하며 빅테크 내부에서 AI 회의론이 등장했다",
+      "이란의 AI 활용 사이버 공격 흔적이 인도 코치 회당 방화 수사에서 드러나며 국가 지원 사이버 작전과 현실 범죄의 연결고리가 가시화됐다",
+      "유네스코가 지중해 쓰나미 고위험 경고를 발표하며 유럽 연안 국가들이 긴급 대비에 나서고 있다"
+    ],
+    "structural_trends": [
+      "미중 기술 전쟁이 반도체에서 희토류 공급망 전체로 전선이 확대되며 글로벌 공급망 재편이 가속화되고 있다",
+      "AI 데이터센터 투자 붐이 전력·가스 수요의 구조적 변수로 자리 잡으며 에너지 시장의 장기 전망을 근본적으로 바꾸고 있다",
+      "러시아의 석유·가스 세입이 6년 만의 최저치를 향하며 전쟁 지속을 위한 재정 압박이 커지고 있다",
+      "일본이 미군 주둔 비용 분담을 57% 증액하고 자위대용 공항·항만 35곳을 추가 지정하며 방위 역할 확대를 제도화하고 있다",
+      "유럽 전역에서 학생·시민운동이 기성 집권 세력을 압박하는 정치 패턴이 세르비아, 이스라엘, 한국에서 동시에 나타나고 있다"
+    ],
+    "what_changed_today": [
+      "이스라엘이 헤즈볼라 참모장 제거에 이어 베카 계곡까지 공습을 추가 확대하며 어제보다 레바논 전면 충돌 위험이 한 단계 높아졌다",
+      "세르비아 학생운동 측이 86% 득표 승리를 선언하며 어제의 선거 진행 국면에서 사실상의 정권 교체 국면으로 전환됐다",
+      "트럼프가 AI 칩 수출 통제 법안 서명을 공개 거부하며 어제까지 불확실했던 미중 기술 전쟁의 법제화 경로가 확정됐다",
+      "방글라데시가 하시나 귀국 시 즉시 체포를 공언하며 어제의 귀국 추진 국면이 직접적 대치 국면으로 바뀌었다"
+    ],
+    "what_to_watch_next": [
+      "헤즈볼라가 이스라엘 공습에 대한 보복을 실행하는지, 레바논 휴전이 완전 붕괴되는지 48시간 내 주목",
+      "세르비아 공식 선거 결과 발표와 집권 세력의 불복 여부, 유럽연합의 반응",
+      "중국의 희토류 수출 금지 조치가 공식 발표로 이어지는지, 한국·일본·대만 반도체 업체의 대응",
+      "하시나가 실제로 방글라데시 국경에 나타나는지, 인도-방글라데시 관계의 외교적 충돌 여부",
+      "트럼프가 쿠바에 설정한 2주 시한 내 외교적 출구가 나타나는지, 군사행동으로 이어지는지",
+      "콩고 에볼라 확산 속도와 WHO의 국제 공중보건 비상사태 선포 여부"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "이스라엘이 헤즈볼라 참모장을 제거하고 베카 계곡까지 공습을 확대하며 레바논 휴전이 붕괴 위기에 처했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "이스라엘군이 베이루트 남부 공습으로 헤즈볼라 최고위 군사 지휘관(통칭 아부 이사)을 사살했고 헤즈볼라가 이를 공식 확인했다. 이후 이스라엘은 주민 대피 경고와 함께 레바논 동부 베카 계곡을 추가 공격했으며, 베이루트 국제공항 도로가 헤즈볼라 시위대에 의해 봉쇄되어 항공편이 취소됐다.",
+        "why_it_matters": "이번 공격은 미국 중재로 성사된 올해 6월 휴전 이후 수도 베이루트에 가장 근접한 타격이다. 헤즈볼라는 '위험한 결과'를 경고했고 이란은 테러 행위로 규정했다. 아이젠코트 신임 총리 취임 이후 첫 고위 지휘관 제거라는 점에서 이스라엘의 대레바논 정책 방향을 가늠하는 시험대가 된다.",
+        "what_is_changing": "기존에는 휴전선 주변 소규모 충돌이 반복됐으나, 이제는 수도권 근처 고위급 표적 제거와 광역 공습이 병행되며 충돌의 질이 달라지고 있다. 헤즈볼라가 레바논 정부의 무장 해제 결정에 반발해 공항을 봉쇄하는 등 내부 긴장도 동시에 고조되고 있다.",
+        "connection": "이란이 헤즈볼라를 지원하는 한 이스라엘-레바논 충돌은 이란 핵 협상, 시리아 안정, 카타르·LNG 공급로와 직결된다. 튀르키예가 하마스 지도부를 보호하며 외교 역할을 확대 중인 것도 중동 세력 재편의 일환이다.",
+        "signal": "이스라엘이 신정부 출범 후에도 대레바논 군사 압박을 멈추지 않는다는 신호다. 헤즈볼라가 보복에 나설 경우 중동 전선이 다시 전면전으로 번질 수 있는 임계점에 근접하고 있다.",
+        "what_to_watch": "헤즈볼라의 실제 보복 작전 여부, 레바논 정부의 대응, 미국의 중재 재개 가능성, 이란의 직접 개입 수위"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "아이젠코트 신정부가 출범 직후 고위 지휘관 제거를 감행한 것은 대외 강경 노선을 국내 정치에서 정당성 확보 수단으로 활용하는 패턴으로 읽힌다. 반면 국내에서는 반정부 시위가 격화되고 있어 대외 군사 행동이 내부 갈등 봉합용이라는 비판도 나온다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "베이루트 공항 봉쇄와 추가 공습은 레바논 경제 재건을 가로막고 LNG 가격 상승 등 중동 에너지 리스크 프리미엄을 다시 키울 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+          "region": "North America"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524",
+          "region": "Europe"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon/",
+          "region": "Japan"
+        }
+      ]
+    },
+    {
+      "headline": "세르비아 학생운동이 대선에서 86% 득표를 선언하며 발칸반도의 14년 집권 구도를 뒤집었다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "세르비아 대통령 선거에서 학생운동이 지지한 화학 교수 라도미르 사이치치가 출구조사 기준 83~87% 득표로 압승을 거뒀다고 운동 진영이 선언했다. 무기 공장 폭발 사고(사망 20명, 수백 명 이재민) 이후 치러진 선거였으며, 14년 집권당은 사실상 보이콧했다.",
+        "why_it_matters": "한 나라의 대선에서 학생 주도 시민 운동이 기성 정당 구조를 완전히 대체하는 사례는 매우 드물다. 10월 총선 승리에 이어 대선까지 장악하면서 세르비아 학생운동이 실제 국정 운영 주체로 나서는 역사적 전환점이 됐다.",
+        "what_is_changing": "기존에는 집권 여당이 선거 관리와 미디어를 통해 결과를 통제하는 구도였으나, 조직화된 거리 운동이 선거 제도 안으로 들어와 압도적 다수를 형성했다. 행정 경험 없는 시민사회 세력이 국정 전면에 나서는 초유의 상황이다.",
+        "connection": "유럽 전역에서 기성 정치에 대한 불신이 높아지는 흐름과 연결되며, 조지아·루마니아 등 주변국 정치 운동에도 영향을 줄 수 있다. EU 가입 협상 중인 세르비아의 정권 교체는 서방 외교 지형에도 변수가 된다.",
+        "signal": "소셜미디어와 거리 시위로 결집된 학생 세대가 정당 없이도 선거를 이길 수 있다는 사례를 만든 것은 동유럽 정치 변화의 새로운 모델이 될 수 있다.",
+        "what_to_watch": "공식 개표 결과 확정, 집권 세력의 불복 여부, 새 정부의 대EU 정책 방향, 주변국 정치 운동에 미치는 파급"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "14년 집권 세력을 선거로 무너뜨린 것은 민주주의 절차의 작동을 보여주지만, 단일 이슈(반부패·반권위)로 뭉친 운동이 복잡한 국정을 감당할 수 있는지는 별개의 과제다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "무기 공장 폭발 사고에서 촉발된 분노가 선거 동원력으로 전환된 과정은 재난이 정치 변화의 촉매가 되는 패턴을 다시 보여준다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "region": "North America"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+          "region": "Europe"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+          "region": "Europe"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+          "region": "Europe"
+        }
+      ]
+    },
+    {
+      "headline": "트럼프가 AI 칩 수출 통제 법안 서명을 거부하자 중국이 희토류 전면 금지로 맞대응을 위협하며 기술 냉전이 공급망 전쟁으로 확전됐다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "트럼프 대통령은 의회가 압도적 다수로 통과시킨 대중국 AI 칩 수출 통제 강화 법안에 서명하지 않겠다고 밝혔다. 거부권도 행사하지 않아 10일 뒤 자동 발효될 가능성이 크다. 중국은 이에 대응해 희토류 수출 전면 금지와 해외 반도체 제조 장비 통제 확대를 검토 중이라고 복수 소식통이 전했다.",
+        "why_it_matters": "희토류는 반도체·전기차·방산 무기의 핵심 원료로 서방 공급망의 중국 의존도가 극히 높다. 전면 금지가 현실화되면 단기 공급 충격이 불가피하고, 2027년 칩 공급난 악화 전망과 맞물려 글로벌 기술 산업 전반에 파장이 미친다.",
+        "what_is_changing": "기존 미중 기술 경쟁은 특정 첨단 칩의 수출 제한에 집중됐으나, 이제 원자재 단계까지 무기화하는 전면적 공급망 전쟁으로 성격이 바뀌고 있다. 트럼프가 대만 위기를 이유로 서명을 주저한다는 점에서 반도체-대만-미중 삼각관계가 새 긴장 축으로 부상했다.",
+        "connection": "한국 SK하이닉스의 HBM4E 양산 개시, 엔비디아의 EUV 생산능력 점유율 급증, 인도 AI 데이터센터 붐 등 공급망 각 고리에서 동시에 압박이 가해지는 구조다.",
+        "signal": "원자재 무기화가 본격화된다면 서방의 에너지 전환·AI 인프라 확충 계획 모두에 근본적 제약이 생긴다. 이는 1970년대 오일쇼크와 유사한 구조적 충격이 될 수 있다.",
+        "what_to_watch": "중국의 희토류 금지 공식 발표 여부, 법안 자동 발효 후 중국의 보복 시점, 한국·일본·대만의 공급망 다변화 속도"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "희토류 전면 금지는 단기적으로 서방 제조업 비용을 급등시키지만 중국 채굴·정제 업체도 수출 시장을 잃는다. 양측 모두에 고통스러운 '공멸 위협' 카드다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "엔비디아의 EUV 용량 점유율이 2023년 1%에서 현재 6~9%로 급등한 상황에서 원자재 충격은 AI 칩 생산 속도를 직접 제약한다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "트럼프가 대만 위기를 명분으로 의회를 우회한 것은 행정부의 외교 재량권을 확대하는 한편, 초당적 의회 의지를 무력화하는 선례를 남겼다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+          "region": "Europe"
+        },
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "region": "Europe"
+        },
+        {
+          "source": "CBC News Top Stories",
+          "link": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394",
+          "region": "North America"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+          "region": "Global"
+        }
+      ]
+    },
+    {
+      "headline": "러시아가 우크라이나를 대규모 공습하고 나토 인접국 영공을 연속 침범하며 전쟁의 경계가 허물어지고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "러시아 공습으로 우크라이나 전역에서 최소 12명이 사망했고 키이우에서는 미사일 공격으로 3천여 아파트의 난방이 차단됐다. 같은 시기 의심 러시아 드론이 몰도바에서 폭발해 5미터 크레이터를 남겼고, 폴란드 나토 영공 침범과 핀란드 러시아 항공기 영공 침범 의혹이 연속으로 보고됐다. 반면 우크라이나는 처음으로 자체 개발 탄도미사일로 러시아를 타격했다.",
+        "why_it_matters": "민간 에너지 인프라 타격과 나토 영공 침범이 동시에 일어나면서 전쟁이 우크라이나 국경 안에 갇혀 있지 않다는 신호가 반복되고 있다. 우크라이나의 자체 탄도미사일 사용은 서방 무기 의존도를 줄이는 전략적 전환이다.",
+        "what_is_changing": "전쟁 초기에는 우크라이나가 서방 공급 무기로 방어하는 구도였으나, 이제는 자체 생산 미사일로 러시아를 직접 타격하는 단계로 이행했다. 동시에 드론·미사일의 나토 영토 유입이 반복되며 집단안보 조항 발동 압박이 커지고 있다.",
+        "connection": "러시아 석유·가스 세입이 6년 만의 최저치를 향하는 상황에서 군사 비용 압박이 커지고 있어 공세 강도가 오히려 높아질 수 있다는 역설적 위험이 존재한다.",
+        "signal": "나토 영공 침범이 사고인지 의도적 압박인지 불분명하지만, 반복될수록 나토 회원국의 대응 압박이 임계점에 가까워진다.",
+        "what_to_watch": "핀란드·폴란드의 나토 조항 발동 여부, 우크라이나 자체 미사일의 추가 사용 범위, 러시아의 에너지 인프라 집중 타격 지속 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "에스토니아 외무장관은 '푸틴이 유럽을 서서히 달구고 있다'며 지원 유지를 촉구했다. 나토 영공 침범의 반복은 유럽 각국의 안보 의지를 시험하는 전략적 압박으로 읽힌다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "민간 난방 인프라 타격은 우크라이나 에너지 비용을 올리고 겨울철 인도주의 위기를 심화시키며 서방의 추가 지원 필요성을 높인다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-the-first-time/a-80301714",
+          "region": "Europe"
+        },
+        {
+          "source": "The Sun (UK)",
+          "link": "https://www.thesun.co.uk/news/41529497/russian-drone-blasts-moldova-crater/",
+          "region": "Europe"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+          "region": "Europe"
+        }
+      ]
+    }
+  ]
+}
