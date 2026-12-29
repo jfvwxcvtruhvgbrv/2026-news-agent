@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-30",
+  "session": "am",
+  "time": "00:41",
+  "global_picture": {
+    "world_right_now": [
+      "미국의 쿠바 군사 공습이 외교 단절·유엔 안보리 긴급소집으로 이어지며 냉전 이후 최대 카리브해 위기로 번지고 있다",
+      "트럼프가 대만을 '중국의 일부'로 언급해 반도체 수출통제 법안과 맞물리며 미중 긴장이 동시에 여러 전선에서 고조됐다",
+      "호르무즈 해협에서 선박 피격이 잇따르고 유가가 오르며 에너지 공급망 리스크가 실제 비용으로 전환되고 있다",
+      "EU의 러시아산 LNG 금수가 발효됐으나 유럽 가스 저장량은 5년 만의 최저 수준으로 에너지 안보 딜레마가 현실화됐다",
+      "방글라데시에서 하시나 귀국 시도 실패 후 사망자 17명이 발생하고 인도와의 외교 갈등이 재점화됐다",
+      "북한이 2026년 사상 최대 규모인 69억 달러 상당의 가상자산을 탈취한 것으로 확인됐다",
+      "가자 사망자가 7만5천 명에 달하고 폭풍 침수 위협까지 더해져 인도주의 위기가 겹겹이 쌓이고 있다",
+      "수단-에티오피아 국경에서 교전이 격화되며 내전의 국경 초월 확산 우려가 커지고 있다",
+      "AI 보조 사이버 공격이 결제·정부·AI 개발도구까지 표적을 넓히며 보안 위협의 성격이 달라지고 있다",
+      "세르비아 대선에서 학생 운동 출신 후보가 압도적 득표로 승리를 선언하며 발칸 정치 지형이 흔들리고 있다"
+    ],
+    "emerging_signals": [
+      "예측시장에서 쿠바 공습 직전 의심스러운 대규모 베팅이 집중돼 금융-정보 경계 붕괴 가능성이 제기됐다",
+      "AI가 167년 된 수학 난제와 리만 가설 증명을 잇따라 시도하며 과학 연구 방식 자체가 변화하는 조짐이 나타나고 있다",
+      "카자흐스탄이 국내 채굴 비트코인을 국가 준비금에 편입하며 국가 단위 비트코인 보유 흐름이 구체화되고 있다",
+      "인도가 희토류 자석 공장 5곳을 승인하며 중국 의존 공급망 대체를 본격화하고 있다",
+      "소니가 PlayStation 사용자 데이터를 AI 학습에 활용하면서 플랫폼 기업의 개인정보 AI 전용 흐름이 가시화됐다"
+    ],
+    "structural_trends": [
+      "미국의 일방적 군사 행동이 동맹국과의 균열을 넓히며 규칙 기반 국제질서의 구속력이 약화되고 있다",
+      "AI 칩 수출통제가 제3국 우회 차단으로 집행 범위를 확장하며 기술 냉전의 전선이 넓어지고 있다",
+      "북한·국가 연계 해커의 가상자산 탈취가 연간 수십억 달러 규모로 제도화되며 사이버 안보와 금융 안보의 경계가 사라지고 있다",
+      "호르무즈 위기발 에너지 가격 충격이 에너지 전환 투자를 가속시키는 역설적 구조가 형성되고 있다",
+      "AI 활용 범죄가 개인에서 기업·정부 시스템으로 표적을 옮기며 사이버 방어의 근본적 재설계가 요구되고 있다"
+    ],
+    "what_changed_today": [
+      "쿠바 공습이 외교 단절·유엔 안보리 소집으로 격상되며 어제의 군사 사건이 오늘의 외교 위기로 전환됐다",
+      "트럼프가 대만을 '중국의 일부'로 언급해 쿠바 공습과 반도체 통제가 겹치며 미국발 불확실성이 복수의 전선에서 동시에 폭발했다",
+      "반도체 수출통제 법안이 트럼프 서명 없이 자동 발효 궤도에 들어서며 집행 단계가 현실화됐다",
+      "방글라데시 사태가 사망자 급증과 인도 외교 충돌로 확대되며 남아시아 지역 불안이 증폭됐다"
+    ],
+    "what_to_watch_next": [
+      "유엔 안보리 쿠바 긴급회의 결과와 미국의 추가 군사 행동 가능성",
+      "트럼프의 대만 발언에 대한 중국의 공식 반응과 미중 외교 접촉 여부",
+      "반도체 수출통제법 자동 발효 후 중국의 희토류·공급망 보복 조치 착수 여부",
+      "호르무즈 선박 피격 확대 여부와 이란의 협상 조건 변화",
+      "방글라데시 유혈 충돌 진정 여부와 인도의 하시나 처우 결정",
+      "세르비아 대선 잠정 결과 최종 확정과 현 여당의 반응"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "미국의 쿠바 군사 공습이 외교 단절·국제 반발로 번지며 냉전 종식 후 최대 카리브해 충격을 낳고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "트럼프 대통령은 2026년 12월 28일 쿠바 하바나 군사시설과 항구를 공습했다고 발표했으며, 드론·미사일 프로그램 위협을 명분으로 내세웠다. 쿠바는 즉각 미국과의 외교 관계 단절을 선언했고, 유엔 안보리는 긴급회의를 소집했다. 영국·호주 등 동맹국들은 지지를 거부했으며, 전 세계 주요 도시에서 반전 시위가 열렸다.",
+        "why_it_matters": "1961년 피그스만 침공 이후 쿠바에 대한 최대 규모의 미군 직접 군사 행동으로, 미국 주도 국제질서에 대한 신뢰와 동맹 결속에 근본적 질문을 던진다.",
+        "what_is_changing": "미국이 사전 동맹 협의나 국제법적 근거 없이 주권 국가를 선제 타격하는 선례가 만들어졌고, 가장 가까운 동맹들도 공개적으로 거리를 뒀다는 점에서 기존 동맹 구조와의 단절이 가시화됐다.",
+        "connection": "트럼프가 쿠바 공습 직후 대만을 '중국의 일부'로 언급해 아시아 동맹들의 불안을 증폭시켰고, 반도체 수출통제 갈등과 겹치며 미중 긴장이 복수의 전선에서 동시에 고조됐다. 쿠바가 중국에 더 기울 수 있다는 분석도 나온다.",
+        "signal": "미국의 일방적 군사 행동이 동맹국 이탈을 유발한 이번 사례는 규칙 기반 국제질서의 구속력 약화라는 구조적 전환의 가속 신호로 읽힌다.",
+        "what_to_watch": "유엔 안보리 결의 가능성, 미국 의회의 전쟁권한 제한 입법 시도, 쿠바의 중국·러시아 접근 가속 여부, 라틴아메리카 반미 연대 형성 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프 행정부의 공습 명분은 전문가들로부터 의문이 제기됐고, 민주당은 의회 권한 회복을 선언했다. 동맹국들의 이탈은 미국 외교의 고립 심화를 보여준다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "쿠바 항공 노선 중단과 여행 경보 발령이 카리브해 경제에 즉각적 충격을 줬으며, 쿠바의 중국 의존 심화가 현실화될 경우 미중 경제 전선이 카리브해까지 확장될 수 있다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "미국이 근거로 제시한 쿠바 드론 이미지를 국방 전문가들이 위협성이 낮다고 평가했으며, 소셜미디어에는 AI 생성 허위 영상이 급속히 확산돼 정보전이 군사 작전과 동시에 진행됐다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "region": "North America"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+          "region": "Europe"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+          "region": "Middle East"
+        },
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+          "region": "Europe"
+        },
+        {
+          "source": "SCMP (Hong Kong)",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
+          "region": "China"
+        },
+        {
+          "source": "The Hindu (International)",
+          "link": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece",
+          "region": "India"
+        }
+      ]
+    },
+    {
+      "headline": "트럼프의 '대만은 중국의 일부' 발언이 반도체 수출통제 발효와 겹치며 미중 긴장이 복수의 전선에서 동시에 폭발했다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "트럼프 대통령이 소셜미디어에서 대만을 중국의 일부로 지칭해 대만 정부가 우려를 표명했다. 같은 시기 AI 반도체를 겨냥한 수출통제 현대화법이 트럼프 서명 없이 자동 발효 궤도에 들어섰고, 중국은 보복을 경고했다.",
+        "why_it_matters": "미국의 대만 정책 모호성이 흔들릴 경우 반도체 공급망 재편과 군사 억지 계산 모두에 영향을 미칠 수 있다. 기술 통제와 외교 발언이 동시에 충돌하는 점에서 갈등의 복합성이 전례 없이 높아졌다.",
+        "what_is_changing": "미국이 쿠바를 군사 타격하는 동안 대만 발언과 반도체 규제를 동시에 움직이는 양상은 개별 사안으로 보던 미중 갈등이 군사·기술·외교 전선이 연동된 단일 위기로 통합되고 있음을 보여준다.",
+        "connection": "싱가포르에서 엔비디아 칩 불법 이전 혐의로 형사 기소가 이뤄지는 등 제3국 우회를 차단하는 집행 전선이 동시에 확장됐고, 중국은 희토류 수출 제한으로 맞대응을 준비하고 있다.",
+        "signal": "미국이 외교·군사·기술 압박을 동시에 가동하는 패턴이 반복되면서 중국의 반응도 단일 도구가 아닌 복합 보복으로 전환될 가능성이 높아지고 있다.",
+        "what_to_watch": "중국의 희토류 수출 제한 실제 발동 여부, 대만 정부의 공식 외교 대응 채널 가동, 반도체 수출통제법 발효 후 중국 AI 기업들의 오픈웨이트 모델 출시 전략 변화"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프의 대만 발언이 쿠바 공습 직후 나와 의도적 신호인지 즉흥적 발언인지 해석이 엇갈린다. 하나의 중국 원칙에 대한 미국의 전략적 모호성이 흔들릴 경우 동아시아 동맹 구조 전체가 재계산 국면에 들어설 수 있다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "수출통제법이 중국 오픈웨이트 AI 모델을 직접 겨냥하면서 AI 기술 격차를 최대 9개월 벌릴 수 있다는 분석이 나온다. 그러나 오픈웨이트 모델의 특성상 규제 실효성에 의문도 제기된다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "2027년 반도체 공급 부족 심화 전망 속에서 중국의 희토류 보복이 현실화될 경우 글로벌 반도체 생산 비용이 전면 상승하는 충격이 예상된다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+          "region": "Middle East"
+        },
+        {
+          "source": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256",
+          "region": "Oceania"
+        },
+        {
+          "source": "SCMP (Hong Kong)",
+          "link": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+          "region": "China"
+        },
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "region": "Technology"
+        },
+        {
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "region": "Technology"
+        }
+      ]
+    },
+    {
+      "headline": "호르무즈 해협의 선박 피격이 멈추지 않고 EU의 러시아 LNG 금수가 발효되며 에너지 공급망 충격이 겹겹이 쌓이고 있다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "카타르 LNG 운반선을 포함해 호르무즈 해협에서 선박 피격이 이어지며 브렌트유가 배럴당 약 91달러로 올랐다. 같은 날 EU의 러시아산 LNG 금수 조치가 발효됐으나 유럽 가스 저장량은 5년 만의 최저 수준이다. 미 국무부는 호르무즈 완전 통제를 주장했지만 선박 피격은 계속됐다.",
+        "why_it_matters": "에너지 공급의 두 개 핵심 경로가 동시에 흔들리면서 글로벌 에너지 가격의 구조적 상승 압력이 커지고 있다. 유럽은 겨울철 가스 부족과 러시아 대체 공급 확보라는 이중 과제를 동시에 안게 됐다.",
+        "what_is_changing": "에너지 위기가 단순 가격 충격을 넘어 에너지 전환 투자를 강제로 가속시키는 역설적 구조를 형성하고 있다. 유조선사들은 운임 급등으로 사상 최고 수익을 기록 중이지만, 그 비용은 소비자와 산업계로 전가되고 있다.",
+        "connection": "호르무즈 위기는 미국의 대이란 압박, 쿠바 공습 이후 미국의 군사적 의지에 대한 지역 내 재계산, 그리고 인도 경제의 에너지 안보 전략과 직접 연결돼 있다.",
+        "signal": "에너지 충격이 군사 충돌, 외교 단절, 공급망 재편과 동시에 발생하는 복합 위기 패턴은 2027년 에너지 가격의 고공 유지를 가장 유력한 시나리오로 만들고 있다.",
+        "what_to_watch": "이란의 협상 조건 변화와 미국의 대이란 군사 압박 수위, EU의 러시아 대체 가스 확보 현황, 아시아 바이어의 대안 공급처 전환 속도"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "호르무즈 위기발 운임 급등으로 유조선사들은 1~9월에만 270억 달러 순이익을 거뒀다. 반면 미국 무역적자는 11월 사상 최대인 1,627억 달러를 기록했고, 아시아 바이어 이탈로 미국 걸프만 원유 수출도 감소했다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "EU의 러시아 LNG 금수가 에너지 안보와 외교적 압박 사이의 절충이라면, 유럽은 가스 저장량 최저 수준이라는 현실적 약점을 안은 채 겨울을 맞고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+          "region": "Energy"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+          "region": "Energy"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html",
+          "region": "Energy"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+          "region": "North America"
+        }
+      ]
+    },
+    {
+      "headline": "북한이 사상 최대 69억 달러 가상자산을 탈취하고 AI로 무장한 사이버 공격이 결제·AI 도구·정부 시스템까지 번지고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "한국 국가정보원에 따르면 북한이 2026년 해외 기업에서 약 69억 달러 상당의 가상자산을 탈취해 역대 최대 규모를 기록했다. 별도로 AI를 활용한 소셜 엔지니어링 공격이 바이낸스 직원 계정을 사전 침해한 정황이 보도됐다. 또한 암호화폐 채굴 악성코드 캠페인이 ChatGPT에서 Claude·Cursor 계정으로 표적을 확장하고 있다.",
+        "why_it_matters": "국가 주도 사이버 절도가 연간 수십억 달러 규모로 제도화되며 북한의 핵·미사일 프로그램 자금줄로 직결된다. 동시에 AI 보조 공격이 개인에서 금융 인프라·AI 개발 생태계로 표적을 옮기며 방어 체계 전반의 재설계가 필요해졌다.",
+        "what_is_changing": "과거의 사이버 공격이 취약점 익스플로잇 중심이었다면, 이제는 AI가 사회공학 공격을 자동화하고 정교화해 기술적 방어만으로 차단이 어려운 구조로 전환되고 있다.",
+        "connection": "중국 MiniMax가 자사 AI 시스템이 반복적으로 내부 방어를 뚫는 결과가 나와 사이버보안 전면 개편에 나섰고, 구글도 Gemini 코드 무단 유출 시도를 공개하는 등 AI 보안이 기업 전반의 긴급 과제로 부상했다.",
+        "signal": "AI와 가상자산이 결합된 국가 단위 사이버 절도가 연례화되면서 사이버 안보와 금융 안보의 경계가 사라지고 있다. 이는 기존 제재 중심의 대북 압박이 가상자산 추적·차단 체계 없이는 무력함을 드러내는 신호다.",
+        "what_to_watch": "바이낸스 침해 규모와 복구 여부 확인, AI 기반 사이버 공격에 대한 각국 규제 대응, 가상자산 거래소의 AI 방어 도입 속도"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "북한의 가상자산 탈취 규모가 핵 프로그램 자금 조달 수단으로 고착화되며 기존 금융 제재의 실효성에 의문이 제기된다. 국제 공조 없는 단독 대응으로는 한계가 뚜렷하다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "AI 활용 소셜 엔지니어링이 내부자 계정을 침해하는 경로가 확인되면서 기술적 방어 외에 인적 보안 훈련의 중요성이 부각된다. AI 도구 플랫폼 자체가 공격 표적이 된다는 사실은 개발 생태계 보안의 새 과제를 열었다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Straits Times (Singapore)",
+          "link": "https://www.straitstimes.com/asia/north-korea-stole-virtual-assets-worth-6-9-billion-in-2026-seoul-says",
+          "region": "Southeast Asia"
+        },
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "region": "Technology"
+        },
+        {
+          "source": "CoinDesk",
+          "link": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+          "region": "Global"
+        },
+        {
+          "source": "Straits Times (Singapore)",
+          "link": "https://www.straitstimes.com/asia/east-asia/china-urges-firms-to-tighten-cybersecurity-after-ai-assisted-thefts",
+          "region": "Southeast Asia"
+        }
+      ]
+    }
+  ]
+}
