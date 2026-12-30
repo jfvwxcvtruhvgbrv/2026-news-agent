@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-30",
+  "session": "pm",
+  "time": "23:58",
+  "global_picture": {
+    "world_right_now": [
+      "미국의 쿠바 공습이 외교 단절과 국제법 논쟁으로 확대되며 트럼프의 군사 단독행동 패턴이 서반구 질서를 흔들고 있다",
+      "러시아가 48시간 새해 휴전 직전 우크라이나 에너지 인프라를 대규모 타격했고, 양측은 350명씩 포로 교환에 합의했다",
+      "후티 반군이 사우디 에너지 시설과 홍해 항구를 동시 타격 주장하며 중동 에너지 위기가 다시 고조되고 있다",
+      "구글 Gemini AI 코드가 사이버 침해로 유출되고 아시아 은행 4곳이 사이버 공격으로 2천만 달러를 잃는 등 AI·금융 인프라 공격이 동시다발로 발생하고 있다",
+      "튀르키예가 러시아제 S-400을 국외 반출하며 미국과의 7년 묵은 갈등을 해소하고 F-35 협상 재개 길을 열었다",
+      "중국이 남중국해 분쟁 섬에 3.2km 활주로를 완공 직전 단계까지 건설하고 스카버러 암초 순찰을 강화하며 남중국해 군사화를 가속하고 있다",
+      "미 의회는 AI 주요 기업 CEO를 2월 청문회에 소환할 예정으로, 프런티어 AI 규제 입법이 본격화 단계에 진입했다",
+      "SMBC의 인도 Yes Bank 경영권 인수(57억 달러)와 삼성SDI의 미국 배터리 합작법인 완전 인수가 동시에 이뤄지며 아시아 자본의 글로벌 재편이 진행되고 있다",
+      "이란·미국 긴장 속 호르무즈 해협에서 유조선 2척 추가 폭발이 보고되며 글로벌 에너지 수송 위기가 지속되고 있다",
+      "방글라데시 하시나 전 총리 귀국 시도가 폭력 사태로 번졌고, 셰이크 하시나 문제로 인도-방글라데시 외교 갈등이 고조되고 있다"
+    ],
+    "emerging_signals": [
+      "쿠바 공습에 대한 국제 비판이 아프리카·중남미·유럽에서 동시에 나오며 미국의 단독 군사행동에 대한 반발 연대가 형성될 수 있다",
+      "AI 모델 코드 탈취(구글 Gemini)가 전례 없는 유형의 무기화로 이어질 수 있다는 전문가 경고가 나왔다",
+      "김정은이 일본을 '가장 심각한 위협'으로 지목하면서 트럼프에게 대화 신호를 동시에 보내 미북 접촉 재개 가능성이 열리고 있다",
+      "중국 C919 여객기가 에티하드 코드쉐어를 통해 국제 노출을 넓히는 등 중국 항공 국산화의 글로벌 진출이 시작됐다",
+      "카자흐스탄의 국가 비트코인 준비금 편입이 국가 단위 암호화폐 보유의 새로운 선례가 될 수 있다"
+    ],
+    "structural_trends": [
+      "미국이 군사적 단독행동을 중남미와 중동 전역에서 동시에 전개하며 국제기구 기반 질서와의 충돌이 구조화되고 있다",
+      "AI 인프라가 사이버 공격의 최우선 표적이 되면서 AI 보안이 국가안보 의제로 격상되는 흐름이 가속되고 있다",
+      "일본·인도의 군사협력 심화, 튀르키예의 나토 재결합, 중국 남중국해 활주로 완공이 맞물리며 인도·태평양 안보 구도가 재편되고 있다",
+      "아시아 전반에서 저출생·고령화가 교육·노동·재정 정책을 동시에 압박하는 구조적 인구 위기가 본격화되고 있다",
+      "AI가 수학 난제를 해결하고 과학 연구 방식을 바꾸며 연구 생태계의 역할 분담 자체가 재정의되고 있다"
+    ],
+    "what_changed_today": [
+      "미국-쿠바 외교 단절이 공식화됐고 트럼프가 쿠바와 협상이 '매우 좋다'는 모순된 메시지를 동시에 발신하며 상황이 더 혼란스러워졌다",
+      "러시아-우크라이나가 각 350명 포로 교환에 합의하고 48시간 휴전을 예고했으나, 직전까지 대규모 미사일·드론 공습이 계속됐다",
+      "튀르키예의 S-400 국외 이전이 공식 확인되며 미국-튀르키예 관계에서 가장 큰 걸림돌이 제거됐다",
+      "구글 Gemini 코드 유출이 공식 보고됐고 FBI 공조 수사가 시작됐다",
+      "후티 반군이 사우디 에너지 시설과 홍해 항구를 동시 타격 주장하며 사우디-후티 분쟁이 에너지 인프라 국면으로 확대됐다"
+    ],
+    "what_to_watch_next": [
+      "쿠바와의 협상이 실제로 진행 중인지, 미국이 추가 군사행동을 취할지 여부",
+      "러시아-우크라이나 48시간 새해 휴전이 실제로 이행될지, 추가 포로 교환이 완료될지",
+      "후티의 사우디 에너지 시설 공격으로 아람코 정유 시설이 실제로 피해를 입었는지 교차 확인",
+      "구글 Gemini 코드 유출의 피해 범위와 유출 주체 FBI 수사 결과",
+      "미 하원 AI 청문회 최종 소환 대상과 입법 의제 확정 여부",
+      "튀르키예 S-400 이전 후 F-35 구매 협상 재개 공식 일정 발표"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "미국의 쿠바 군사 공습이 외교 단절·국제법 논쟁·의회 반발로 번지며 단독 군사행동의 한계가 드러나고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국 F-35 전투기가 2026년 12월 28일 아바나 항만 군사시설을 공습했고 쿠바는 즉각 외교 관계 단절을 선언했다. 트럼프는 쿠바 드론·미사일 위협 제거가 목적이라 밝혔으나, 전문가들은 제시된 이미지에서 기초 항공기만 확인됐다며 위협 근거에 의문을 제기했다. 유엔 안보리, 교황 레오 14세, 아프리카·유럽 각국 정부가 국제법 위반을 규탄했고, 미국 민주당은 전쟁권한법 표결을 추진 중이다.",
+        "why_it_matters": "냉전 종식 이후 미국이 서반구 국가에 대해 개전 선포 없이 선제 군사 타격을 가한 첫 사례로, 국제법과 미국 헌법상 전쟁권한 모두에서 전례 없는 도전이다. 라틴아메리카 동맹의 균열(아르헨티나·콜롬비아 지지 vs 브라질·멕시코 규탄)이 지역 질서를 재편할 수 있다.",
+        "what_is_changing": "과거 미국은 중동·아프가니스탄 등에서 단독 군사행동을 했지만 서반구에서는 외교·제재를 우선했다. 이번 공습은 그 경계를 허물며 군사 단독행동의 지리적 범위가 확장됐음을 보여준다. 쿠바 내에서도 변화 기대와 혼란 우려가 공존하며 체제 전환 시나리오가 현실 의제로 떠올랐다.",
+        "connection": "미국의 쿠바 행동은 대만 해협 긴장과 연결돼 중국이 '다음 차례'를 의식하게 만든다. 베네수엘라 정보기관이 쿠바 드론 프로그램 첩보를 제공했다는 보도는 미국-베네수엘라 비밀 협력 가능성을 열었다. 국제유가·미 10년물 국채 수익률도 쿠바 리스크로 반응했다.",
+        "signal": "미국이 '위협 증거'보다 '전략적 의지'를 우선하는 방식으로 군사행동 기준을 낮추고 있다는 더 큰 패턴의 신호일 수 있다.",
+        "what_to_watch": "미국의 추가 군사행동 여부, 쿠바와의 비밀 협상 진행 상황, 미 의회 전쟁권한법 표결 결과, 라틴아메리카 연대 형성 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프는 공산주의 제거라는 이념적 명분과 '매우 좋은 협상'이라는 실용적 메시지를 동시에 발신하고 있어, 군사행동이 2028년 공화당 내부 결집을 겨냥한 국내 정치적 계산과 맞닿아 있다는 분석이 나온다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "에너지 분석가들은 쿠바가 미국 걸프 연안 정유시설을 실질적으로 위협할 능력이 없다고 보며, 공습이 에너지 안보가 아닌 지정학적 신호 발신임을 시사한다. 비트코인·금 동반 하락과 미 10년물 금리 상승은 쿠바 리스크가 금융시장에 불안을 전달하고 있음을 보여준다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "유엔 안보리에서 미국이 고립되는 장면이 반복되며, 단독 군사행동이 국제기구 내 미국의 외교 자본을 소진시키는 역설적 효과를 낳고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "MercoPress",
+          "link": "https://en.mercopress.com/2026/12/28/four-f-35s-32-bombs-nine-minutes-how-the-us-strike-on-havana-unfolded",
+          "region": "Latin America"
+        },
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+          "region": "North America"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339",
+          "region": "Europe"
+        },
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+          "region": "Europe"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+          "region": "Business"
+        }
+      ]
+    },
+    {
+      "headline": "러시아가 새해 휴전 직전 우크라이나 에너지 인프라를 집중 타격했고, 350명 포로 교환이 동시에 성사됐다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "러시아가 대규모 미사일·드론으로 우크라이나 전력망과 수도 시설을 타격해 키이우 등 여러 지역이 정전됐다. 같은 날 미국 중재로 벨라루스에서 러시아와 우크라이나가 각각 350명의 전쟁포로를 교환했으며, 48시간 새해 휴전이 예고됐다.",
+        "why_it_matters": "한겨울 에너지 인프라 공격은 민간인 생존을 직접 위협하는 전술로, 군사적 압박과 외교적 협상이 동시에 진행되는 모순된 국면을 보여준다. 미국 중재의 최대 규모 포로 교환은 트럼프 행정부가 종전 협상에 실질적으로 개입하고 있음을 확인시킨다.",
+        "what_is_changing": "과거 포로 교환은 단기 소강의 계기였지만, 이번에는 단기 휴전과 세트로 연결되며 더 큰 외교적 틀의 전조일 수 있다. 그러나 공습과 포로 교환의 동시 발생은 러시아가 협상 테이블에 앉으면서도 군사적 압박을 늦추지 않는 패턴을 반복하고 있음을 보여준다.",
+        "connection": "미국이 쿠바 공습을 감행한 직후 우크라이나 중재에도 적극적으로 나선 모습은 트럼프 행정부가 복수의 군사·외교 전선을 동시에 운영하고 있음을 보여준다. 스페이스X의 스타링크 우크라이나 사용 제한 공개도 이 맥락에서 의회 감시 대상이 됐다.",
+        "signal": "48시간 휴전이 성공적으로 이행된다면, 더 긴 정전 협상의 시험대가 될 수 있다.",
+        "what_to_watch": "48시간 휴전의 실제 이행 여부, 추가 포로 교환 완료, 미국-러시아-우크라이나 3자 협상 구도 본격화 가능성"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "러시아는 협상에 응하면서도 군사 압박을 유지해 협상 주도권을 놓지 않으려 하고 있으며, 트럼프는 이를 '중재자'로 활용하며 국내 외교 성과로 포장하는 구도다."
+        },
+        {
+          "frame": "Social View",
+          "summary": "한겨울 전력·수도 차단은 우크라이나 민간인의 생존 조건을 직접 무너뜨리는 전술로, 전선 상황과 무관하게 민심 붕괴를 노린 심리전 성격도 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+          "region": "Europe"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855",
+          "region": "Europe"
+        },
+        {
+          "source": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466",
+          "region": "Oceania"
+        }
+      ]
+    },
+    {
+      "headline": "후티 반군이 사우디 에너지 시설과 홍해 항구를 동시 타격하며 중동 에너지 위기가 다층화되고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "예멘 후티 반군이 사우디 나즈란·잔잔 에너지 저장시설과 아람코 펌프장을 공격했다고 주장했으며, 영국 해사기관은 잔잔 정유시설 인근 유조선 피격을 보고했다. 후티는 홍해 항구 전체를 군사작전 지역으로 선포하고 대피를 촉구했으며, 사우디 연합군의 예멘 모카 공습으로 최소 35명이 사망했다는 후티 측 발표도 나왔다.",
+        "why_it_matters": "사우디 아람코 시설 직격은 글로벌 원유 공급 차질로 연결될 수 있다. 이란·미국 긴장으로 호르무즈 해협에서 유조선 2척 추가 폭발까지 보고되며, 중동 에너지 수송 경로 전체가 동시 위협을 받고 있다.",
+        "what_is_changing": "2024~2025년 홍해 선박 공격이 주로 이스라엘 연계 선박을 겨냥했다면, 이번에는 사우디 에너지 인프라와 항구 전체로 표적이 확대됐다. 사우디가 2027년까지 분쟁이 길어질 수 있다고 대비하는 것으로 보도되면서 단기 종전 가능성이 낮아졌다.",
+        "connection": "미국·이스라엘의 이란 공격, 호르무즈 봉쇄, 러시아 정제시설 손상이 겹치며 에너지 수입국들이 올해 6,800억 달러를 추가 지출한 것으로 집계됐다. 사우디-후티 분쟁 확대는 유럽의 가스 의존 취약성과 함께 글로벌 에너지 가격 상방 압력을 더한다.",
+        "signal": "후티가 홍해 전체를 작전 구역으로 선포한 것은 분쟁 범위를 사우디-예멘 양자에서 국제 해상 교통로 전체로 확대하는 에스컬레이션 신호다.",
+        "what_to_watch": "아람코 시설 실제 피해 규모 확인, 사우디의 군사 보복 수위, 국제 유가 반응, 사우디-후티 휴전 협상 가능성"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "사우디 에너지 시설 직격이 확인될 경우 국제 유가는 즉각 상방 압력을 받으며, 이미 고유가·고금리 환경에 처한 에너지 수입국들에 추가 충격이 가해진다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "후티가 이란 공격을 받은 상황에서도 사우디 타격 능력을 유지하고 있다는 점은, 이란의 프록시 네트워크가 직접 타격 이후에도 작동하는 구조임을 보여준다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+          "region": "Europe"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
+          "region": "미국"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
+          "region": "미국"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+          "region": "미국"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+          "region": "미국"
+        }
+      ]
+    },
+    {
+      "headline": "구글 Gemini 코드 탈취와 아시아 은행 사이버 공격이 동시에 발생하며 AI·금융 인프라가 가장 취약한 표적임이 드러났다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "구글은 공격자가 직원 계정 인증정보를 이용해 Gemini AI 모델 2종의 코드를 탈취했다고 밝혔으며 FBI와 공조 수사에 착수했다. 같은 시기 아시아 은행 4곳이 사이버 공격으로 약 2,000만 달러의 무단 송금 피해를 입었고, 캐나다 혈액원도 사이버 사고로 운영이 마비됐다.",
+        "why_it_matters": "AI 모델 코드 탈취는 단순 데이터 유출과 차원이 다르다. 모델 가중치와 아키텍처가 외부에 노출되면 취약점 역설계, 적대적 공격 설계, 모델 복제에 활용될 수 있어 AI 경쟁 구도 자체를 왜곡할 수 있다.",
+        "what_is_changing": "과거 사이버 공격이 사용자 데이터나 금융 정보를 노렸다면, 이제 AI 모델 자체가 가장 가치 있는 탈취 표적으로 부상했다. 인도와 중국 금융당국이 동시에 AI 기반 사이버 위협 대응을 강화하는 조치를 취한 것은 이 위협이 아시아 전반에 퍼져 있음을 보여준다.",
+        "connection": "Anthropic의 Claude Desktop 기기 데이터 수집 논란, ChatGPT를 겨냥했던 크립토 채굴 공격이 AI 코딩 도구로 이동한 사례, 리눅스 glibc 26년 묵은 취약점 발견이 같은 날 보도되며 사이버 보안 취약성이 AI 생태계 전반으로 확산되고 있음을 보여준다.",
+        "signal": "AI 모델이 국가·기업 경쟁력의 핵심 자산으로 인식되면서, AI 인프라 보호가 단순 IT 보안이 아닌 국가 안보 의제로 격상되는 전환점이 될 수 있다.",
+        "what_to_watch": "구글 Gemini 유출 코드의 실제 활용 여부, FBI 수사 결과 및 공격 주체 특정, AI 모델 보안 규제 논의 본격화"
+      },
+      "perspectives": [
+        {
+          "frame": "Technology View",
+          "summary": "AI 모델 코드 유출은 모델 성능 역설계와 적대적 공격 설계를 가능하게 해 단순 IP 침해를 넘어 AI 군비경쟁의 판도를 바꿀 수 있는 사건이다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "구글의 신뢰도 타격과 보험·법적 비용은 단기적이지만, 경쟁사들이 유출 코드를 분석해 기술 격차를 좁힐 가능성은 장기적 경쟁 리스크다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "region": "Business"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827",
+          "region": "Europe"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+          "region": "Business"
+        },
+        {
+          "source": "Straits Times (Singapore)",
+          "link": "https://www.straitstimes.com/asia/south-asia/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
+          "region": "Southeast Asia"
+        }
+      ]
+    }
+  ]
+}
