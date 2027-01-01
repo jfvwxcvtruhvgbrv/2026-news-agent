@@ -1,0 +1,236 @@
+{
+  "date": "2027-01-02",
+  "session": "am",
+  "time": "00:39",
+  "global_picture": {
+    "world_right_now": [
+      "미국이 쿠바 공습 이후 '돈로 독트린'을 앞세우며 서반구 군사 개입 기조를 공식화하고, 국제사회는 지지와 규탄으로 양분됐다",
+      "미-이란 긴장이 추가 대규모 타격 검토 보도로 에너지 시장을 흔들며 중동 전역의 지정학 리스크 프리미엄이 급등했다",
+      "트럼프의 캐나다산 자동차 관세 35% 인상과 중국산 자동차 2042년 금지 법안 서명이 거의 동시에 이루어지며 북미·미중 무역전선이 동시 점화됐다",
+      "러시아-우크라이나 신년 48시간 휴전이 민간인 사망과 포로 교환을 동시에 기록하며 '전투 없는 협상'이 아닌 '협상 속 전투'의 구조를 드러냈다",
+      "이스라엘의 가자 공습이 새해 첫날 최다 사망자를 기록하며 이스탄불 수십만 명 시위를 촉발했다",
+      "EU가 러시아산 LNG 제재를 임박 시행 예고하고, 독일 송전망이 매일 사이버·물리 공격을 받고 있다는 사실이 공개됐다",
+      "구글의 최첨단 AI 모델 코드가 해킹으로 유출됐고, 뉴욕주 AI 안전법 RAISE Act가 동시 발효돼 AI 보안 규제의 새 시대가 열렸다",
+      "김정은이 미사일 방어 '중대 돌파구'를 주장하며 2027년 트럼프와의 정상회담 가능성이 분석 대상으로 부상했다",
+      "한국 12월 수출이 반도체 호조로 역대 최대 수준을 기록하며 AI 수요가 아시아 제조업 경기의 핵심 변수로 자리 잡았다",
+      "엘니뇨 지속으로 지구 평균기온이 산업화 이전 대비 2도 이상 올라 태평양 양안에서 동시다발 자연재해가 발생하고 있다"
+    ],
+    "emerging_signals": [
+      "미국의 쿠바·이란 연속 군사 행동이 '선제 개입' 독트린으로 굳어질 경우, 2028년 대선 전까지 최소 1~2건의 추가 서반구 작전이 검토될 수 있다",
+      "아이보리코스트 군의 아이티 파병—아프리카 군대의 대륙 밖 첫 출동—이 새로운 지역 안보 협력 모델의 시험대가 됐다",
+      "중국 신장 만다린어 우선 규정 도입이 소수민족 동화 정책의 '언어 단계'로 진입했다는 신호일 수 있다",
+      "파키스탄의 아프가니스탄 내 표적 공습이 탈레반 정권과의 국경 분쟁을 새로운 국면으로 끌어올렸다",
+      "존재하지 않는 문헌을 인용하는 AI 환각 논문이 학술계 전반에서 급증하며 과학 지식 생산 체계에 구조적 위협이 되고 있다"
+    ],
+    "structural_trends": [
+      "트럼프 행정부가 관세·군사 행동·자동차 금지를 동시에 구사하며 경제·안보 수단을 하나의 외교 패키지로 통합하는 방식이 정착되고 있다",
+      "러-우 전쟁에서 명절 휴전이 반복되지만 실질 교전이 멈추지 않는 패턴이 고착화되며, 협상 테이블 없는 '관리된 전쟁' 구조가 장기화하고 있다",
+      "AI 모델 보안 침해, 기업 인프라 해킹, 국가 송전망 공격이 동시에 증가하며 사이버 위협이 전방위 구조적 리스크로 전환되고 있다",
+      "미중 무역 갈등이 전기차·희토류·AI 칩·자동차 판매 전면 금지로 확산되며 글로벌 공급망의 블록화가 소비재 수준까지 내려오고 있다",
+      "기후변화로 자연재해 빈도가 높아지면서 카슈미르 눈사태, 태평양 홍수·가뭄 등 동시다발 인도적 위기가 연간 상시 패턴이 되고 있다"
+    ],
+    "what_changed_today": [
+      "쿠바 공습에 대한 국제사회 반응이 구체화됐다—나이지리아 유엔 대사 소환, 러·중 규탄, 아르헨티나·콜롬비아 지지로 국제 분열이 공식화됐다",
+      "이란 긴장이 '추가 타격 검토' 단계에서 '임박하지 않다'는 트럼프 발언으로 일시 진정됐지만, 옵션 논의는 마러라고에서 계속됐다",
+      "캐나다산 자동차 관세가 35%로 확정되며 어제 '검토' 단계에서 '시행' 단계로 넘어갔다",
+      "젤렌스키가 2월 스웨덴산 그리펜 전투기 도입을 공식 예고하며 우크라이나의 제공권 전략이 새 국면에 진입했다",
+      "뉴욕주 AI 안전법 RAISE Act가 발효돼 주요 AI 기업에 사고 보고 의무가 법적으로 부과됐다"
+    ],
+    "what_to_watch_next": [
+      "트럼프 행정부가 이란 추가 타격을 실제로 승인할지—마러라고 국가안보 회의 결과가 48~72시간 내 핵심 변수",
+      "캐나다가 35% 자동차 관세에 대응 보복 조치를 시행할지, 그리고 그 규모와 품목",
+      "러시아-우크라이나 3차 연휴 휴전(1월 6~8일, 정교회 성탄절)이 2차보다 더 많은 위반을 기록할지",
+      "중국이 자동차 금지법에 대한 구체적 '대응 조치' 내용을 발표할지, 그리고 미중 무역 휴전 6개월 연장과의 충돌 여부",
+      "구글 AI 모델 유출 수사에서 해커 신원과 피해 범위가 공개될지, 그리고 다른 AI 기업으로의 유사 공격 확산 여부",
+      "김정은이 주장한 미사일 방어 '돌파구'의 실체 확인—추가 시험 발사 또는 기술 공개 여부"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "미국의 쿠바 공습이 '돈로 독트린'으로 공식화되며 서반구 군사 개입이 구조화되고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국 군이 쿠바 하바나 시설을 공습한 뒤, 트럼프 대통령은 카스트로 일가 퇴진을 요구하고 라틴아메리카 동맹국 회의에서 '돈로 독트린'을 천명했다. 쿠바 디아스-카넬 대통령과 라울 카스트로는 항복을 거부하며 반박했고, JD 밴스 부통령은 침묵을 유지했다. 나이지리아는 자국 유엔 대사가 공습을 국제법 위반으로 비판하자 소환 조치를 취했다.",
+        "why_it_matters": "미국이 서반구 국가에 일방적으로 군사력을 행사한 것은 수십 년 만의 사건이며, 이는 단순 쿠바 문제를 넘어 미국의 서반구 '영향권' 재설정 선언으로 읽힌다. 러시아·중국의 유엔 규탄, 아르헨티나·콜롬비아의 지지, 브라질·멕시코의 비판으로 국제사회가 공식 양분됐다.",
+        "what_is_changing": "2026년 베네수엘라 작전에 이어 쿠바까지 연속된 군사 개입이 '예외적 사건'이 아니라 '패턴'으로 확립되는 국면이다. 밴스의 침묵은 외교 불개입 원칙과 행정부 노선 간의 내부 긴장을 보여주며, 2028년 대선 변수로 부상했다.",
+        "connection": "이란 타격 검토, 캐나다 관세 압박과 함께 트럼프 행정부가 군사·경제 수단을 통합해 지역 패권을 재편하는 '돈로 독트린' 체계의 일부로 연결된다. 의회 내 승인 절차 논란은 권력분립 쟁점으로도 이어진다.",
+        "signal": "미국이 자국 안보 프레이밍 없이도 서반구 군사 개입을 정당화할 수 있다는 선례가 만들어지고 있으며, 이는 향후 니카라과·베네수엘라 등 다른 지역으로 확장될 수 있는 초기 신호다.",
+        "what_to_watch": "의회의 사후 승인 여부, 밴스의 공개 입장 발표 시점, 쿠바에 대한 추가 제재 또는 군사 옵션 검토 내용"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "돈로 독트린 부활은 냉전식 영향권 논리의 재현이며, 유엔 헌장과 지역 조약 위반 논란을 낳는다. 밴스의 침묵은 행정부 내부 노선 불일치 또는 2028년 대선을 위한 전략적 거리두기로 해석된다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "러시아·중국의 규탄과 아르헨티나·콜롬비아의 지지는 라틴아메리카 외교 지형의 재편을 보여준다. 나이지리아 유엔 대사 소환은 아프리카 국가들이 미국 일방주의에 대해 자국 정부 입장과 유엔 외교 사이에서 복잡한 계산을 한다는 신호다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "region": "North America"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/cuba-trump-spheres-of-influence/",
+          "region": "Japan"
+        },
+        {
+          "source": "MercoPress",
+          "link": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack",
+          "region": "Latin America"
+        },
+        {
+          "source": "The Hindu (International)",
+          "link": "https://www.thehindu.com/news/international/nigeria-recalls-un-envoy-over-cuba-remarks/article71880257.ece",
+          "region": "India"
+        }
+      ]
+    },
+    {
+      "headline": "미-이란 군사 긴장이 '임박하지 않은 타격'과 '대비 완료' 사이에서 유가를 흔들고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "트럼프 대통령은 이란에 대한 추가 공습이 임박하지 않았다고 밝혔지만, 마러라고에서 대규모 타격 옵션 논의가 계속됐다는 보도가 나왔다. 이란 외무장관은 추가 공격에 완전히 대비가 됐다고 경고했고, 이 보도 이후 국제 유가가 5% 이상 급등했다.",
+        "why_it_matters": "타격 여부와 무관하게 '검토 보도' 하나가 에너지 시장을 5년 만의 최대 연간 상승으로 이끌었다는 것은 지정학 리스크가 실물 경제에 미치는 속도가 극도로 빨라졌음을 보여준다. 호르무즈 해협 인근 긴장과 후티 기뢰 제거 작업이 동시에 진행 중이다.",
+        "what_is_changing": "미-이란 관계가 6월 합의 붕괴 이후 '제재+해상 봉쇄'에서 '군사 타격 검토 단계'로 격상됐다. 과거에는 외교 채널이 존재했지만, 현재 이란은 지역 차원 대화를 모색하는 수세적 포지션에 있다.",
+        "connection": "쿠바 공습, 사우디 연합군의 홍해 후티 기뢰 26개 제거, 러시아 제재 확대 등과 맞물려 미국이 여러 전선에서 동시에 군사·경제 압박을 구사하는 구조가 형성되고 있다. 유가 급등은 유럽과 아시아 제조업 비용에 직접 파급된다.",
+        "signal": "미국의 '모호한 위협' 전략이 외교 수단보다 시장 프리미엄과 상대국 내부 비용을 높이는 수단으로 기능하고 있다는 초기 신호다.",
+        "what_to_watch": "마러라고 국가안보 회의 결과 공개, 이란의 핵 프로그램 관련 추가 움직임, 유가가 배럴당 특정 임계선을 넘을 경우 유럽·아시아 중앙은행 대응"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "지정학 리스크 프리미엄이 '실제 타격'이 아닌 '보도'만으로도 유가를 5% 이상 끌어올린다는 사실은 에너지 시장이 지정학 불확실성 자체를 가격에 선반영하는 구조로 완전히 전환됐음을 보여준다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "트럼프의 '임박하지 않다'는 발언은 시장 진정보다 협상 레버리지 유지를 위한 전략적 모호성으로 읽힌다. 이란이 지역 대화를 모색하는 것은 군사 옵션 비용이 높다는 인식에서 비롯된 외교적 후퇴다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+          "region": "United States"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+          "region": "International"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+          "region": "Japan"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        }
+      ]
+    },
+    {
+      "headline": "미국이 중국산 자동차를 2042년까지 금지하고 캐나다 관세를 35%로 올리며 자동차 무역전쟁이 동시 점화됐다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "트럼프 대통령이 중국산 자동차의 미국 내 판매를 최소 2042년까지 금지하는 법안에 서명했다. 같은 날 캐나다산 자동차·부품 관세가 기존 25%에서 35%로 올랐고, 협정 보호 부품도 과세 대상에 포함됐다. 중국은 WTO 위반을 주장하며 대응 조치를 예고했다.",
+        "why_it_matters": "세계 최대 소비 시장에서 두 나라의 자동차가 동시에 차별적 장벽에 부딪혔다. 15년짜리 법적 금지는 협상 레버리지가 아니라 구조적 디커플링 선언에 가깝다. 북미 자동차 공급망은 캐나다·멕시코와 수십 년간 통합되어 있어 35% 관세는 부품 흐름 자체를 재편할 수 있다.",
+        "what_is_changing": "기존 자동차 무역은 관세율 협상 수준의 갈등이었지만, 2042년까지의 법적 금지는 시장 접근 자체를 차단하는 차원의 전환이다. 캐나다는 협정으로 보호받던 부품까지 과세되면서 CUSMA(USMCA) 틀 자체가 흔들리는 상황이다.",
+        "connection": "정제 구리 15% 관세(2028년 30% 예정), 미중 무역 휴전 6개월 연장과 병행 추진되면서 '한 손엔 부분 휴전, 다른 손엔 구조적 봉쇄'라는 이중 전략이 드러난다. 일본의 희토류 탈중국 추진, EU의 러시아 LNG 제재와도 공급망 재편이라는 맥락에서 연결된다.",
+        "signal": "소비재 단계까지 내려온 미중 디커플링이 이제 '어떤 물건을 파느냐'의 문제가 됐다는 것이 핵심 전환점이다.",
+        "what_to_watch": "캐나다의 구체적 보복 조치 발표, 중국의 대응 조치 내용(희토류·배터리 수출 제한 가능성), 미중 무역 휴전 6개월 연장과의 충돌 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "2042년까지의 법적 금지는 기업 투자 계획 수명(10~15년)을 초과하는 기간이어서 중국 자동차 기업의 미국 시장 진입 전략을 근본적으로 차단한다. 캐나다 35% 관세는 연간 수백억 달러 규모의 북미 부품 물류 비용을 즉각 인상한다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "GM·포드 등 북미 완성차 업체는 캐나다 부품 관세로 원가 상승 압력을 받는 동시에, 중국 경쟁자 차단으로 미국 내 점유율 방어 기회를 얻는 모순적 상황에 놓인다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "region": "Europe"
+        },
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
+          "region": "Europe"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+          "region": "Japan"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
+          "region": "Middle East"
+        }
+      ]
+    },
+    {
+      "headline": "러-우 신년 휴전이 포로 700명 교환과 민간인 6명 사망을 동시에 기록하며 '관리된 교착'의 구조를 굳혔다",
+      "trend_status": "Developing",
+      "insight": {
+        "what_happened": "러시아와 우크라이나의 신년 48시간 휴전이 대체로 유지되는 가운데 양측은 서로의 위반을 주장했다. 벨라루스에서 포로 700명이 교환됐고, 민간인 6명이 휴전 기간 사망했다. 젤렌스키는 2월 스웨덴산 그리펜 전투기 도입을 예고하며 방공 역량 강화를 강조했다.",
+        "why_it_matters": "세 차례 연휴 휴전(성탄, 신년, 정교회 성탄)이 반복되고 있지만 실질적 전선 변화나 협상 진전 없이 교전이 병행되고 있다. 이는 '휴전'이 인도적 제스처이자 군사 재배치 기회로 동시에 활용되는 구조임을 보여준다.",
+        "what_is_changing": "그리펜 전투기 도입 예고는 우크라이나가 지상전 방어에서 제공권 경쟁으로 전략 축을 확장하고 있다는 신호다. 러시아 드론의 중국산 엔진 사용 정황이 확인되면서 서방의 대중국 압박 논리가 강화되고 있다.",
+        "connection": "EU의 러시아 LNG 제재 강화, 독일의 역대 최대 방위 예산 편성, 북한의 러시아 군사협력 부인 등이 모두 우크라이나 전쟁 주변에서 동시에 전개되며 유럽 안보 지형을 재편하고 있다.",
+        "signal": "명절마다 반복되는 '단기 휴전-포로 교환-재개전' 패턴이 정착되면, 이것이 더 긴 협상으로 이어지는 디딤돌인지, 아니면 종전 없는 소모전의 의식화인지가 2027년 핵심 질문이 된다.",
+        "what_to_watch": "1월 6~8일 정교회 성탄절 3차 휴전의 위반 수준, 그리펜 전투기 2월 실전 배치 여부, 러시아 드론 중국산 부품 제재를 둘러싼 서방-중국 외교 마찰"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "휴전이 협상이 아닌 인도적 포장지 역할에 그친다는 것은 양측 모두 종전보다 현 전선 유지를 선호하고 있다는 의미다. 포로 교환은 국내 여론 관리와 외교 신호 발신의 수단으로 기능한다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "러시아 드론에 중국산 엔진이 사용되고 있다는 분석은 서방 제재의 실효성에 의문을 제기하며, 이중용도 기술 수출 통제의 구조적 허점을 드러낸다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "NPR News",
+          "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "region": "North America"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+          "region": "Japan"
+        },
+        {
+          "source": "SCMP (Hong Kong)",
+          "link": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february",
+          "region": "Hong Kong"
+        },
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+          "region": "Europe"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite",
+          "region": "Middle East"
+        }
+      ]
+    }
+  ]
+}
