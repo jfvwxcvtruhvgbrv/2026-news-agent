@@ -1,0 +1,258 @@
+{
+  "date": "2027-01-02",
+  "session": "pm",
+  "time": "23:21",
+  "global_picture": {
+    "world_right_now": [
+      "미국·이스라엘이 이란에 대규모 합동 공습을 재개하며 중동 전면전 국면이 열렸다",
+      "이란이 걸프 지역 유조선 접안을 금지하고 미군 기지를 보복 타격하면서 호르무즈 해협 에너지 공급망이 마비 위기에 처했다",
+      "유가가 주말 거래에서 10% 급등하며 글로벌 에너지 충격이 현실화되고 있다",
+      "이란 최고지도자 하메네이의 생사가 확인되지 않은 채 중동 권력 공백 우려가 커지고 있다",
+      "미국이 쿠바 하바나 군사시설을 공습한 후 쿠바 정권 교체 절차를 가속화하고 있다",
+      "트럼프 행정부가 캐나다산 자동차에 35% 관세를 확정하며 북미 무역 갈등이 심화되고 있다",
+      "중국 주도 세계AI협력기구가 미국의 AI 패권에 도전하는 다자 플랫폼으로 부상하고 있다",
+      "2027년 들어 민주당이 미국 의회 다수를 장악하며 트럼프의 군사 행동에 대한 견제가 본격화될 전망이다",
+      "콩고민주공화국 동부에서 에볼라 대응을 위한 1개월 인도적 휴전이 발효됐다",
+      "뉴욕주 AI 안전법이 시행되며 AI 기업 사고 보고 의무가 강화됐다"
+    ],
+    "emerging_signals": [
+      "중국의 우주 기반 미사일 요격 시험이 우주 군비경쟁의 새로운 국면을 예고하고 있다",
+      "AI 에이전트의 소규모 오류가 안전 붕괴로 이어진다는 연구가 거버넌스 논의를 앞당길 수 있다",
+      "2027년 강한 엘니뇨 전망이 식량 가격 및 해운비 상승 위험을 키우고 있다",
+      "열대 야간 구름 증가가 온난화를 증폭하는 새로운 기후 피드백일 수 있다는 연구가 나왔다",
+      "미 로봇 시스템으로 앙골라 환자를 원격 수술한 성공 사례가 글로벌 원격의료의 가능성을 열었다"
+    ],
+    "structural_trends": [
+      "미국이 동맹 네트워크를 통해 반도체, 자동차, 구리, AI에 걸쳐 대중국 기술·무역 봉쇄를 구조화하고 있다",
+      "AI가 수학·과학 연구 방식을 바꾸는 동시에 허위 인용 등 연구 신뢰성 위기도 키우고 있다",
+      "유럽 전역에서 이민·망명 제도가 동시에 강화되며 국경 관리 패러다임이 전환되고 있다",
+      "러-우 전쟁이 '관리된 교착'의 틀 속에서 포로 교환과 드론 기술 경쟁이 공존하는 구조로 고착되고 있다",
+      "중동 분쟁 확산이 항공·해운·에너지 3중 공급망 리스크를 동시에 촉발하는 패턴이 반복되고 있다"
+    ],
+    "what_changed_today": [
+      "미-이란 긴장이 '임박하지 않은 타격 검토' 단계에서 실제 대규모 공습 재개로 전환됐다",
+      "이란 최고지도자를 직접 겨냥한 타격이 이뤄지며 정권 붕괴 가능성이 처음으로 현실적 쟁점이 됐다",
+      "호르무즈 해협 에너지 수송이 차단되며 유가 급등이 에너지 시장 위기로 확대됐다",
+      "캐나다 자동차 관세가 위협에서 확정 시행으로 넘어가며 북미 무역 분쟁이 새 단계에 진입했다",
+      "콜롬비아 군 공습으로 31명이 사망하며 라틴아메리카 안보 불안이 동시 부각됐다"
+    ],
+    "what_to_watch_next": [
+      "이란 최고지도자 하메네이의 생사와 후계 구도가 확인되는 시점",
+      "이란의 호르무즈 봉쇄가 유지될 경우 국제 유가 및 인도·동아시아 에너지 수급에 미치는 파급",
+      "1월 3일 출범하는 미국 민주당 다수 의회가 이란 전쟁 수권 여부를 놓고 트럼프와 충돌하는 방식",
+      "쿠바 정권 교체 절차의 속도와 라틴아메리카 국가들의 연대 여부",
+      "캐나다의 대미 관세 보복 조치 및 USMCA 재협상 요구 가능성"
+    ]
+  },
+  "issues": [
+    {
+      "headline": "미·이스라엘이 이란을 대규모 타격하며 중동 전면전이 현실이 됐다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "2027년 1월 1~2일 미국과 이스라엘이 이란 27개 도시 이상을 겨냥한 합동 공습을 재개했다. 이란 보건 당국은 사망 97명, 부상 389명을 발표했으며, 이스라엘은 나탄즈 핵시설과 최고지도자 하메네이를 표적으로 삼았다고 밝혔다. 이란은 걸프 4개국 미군 기지와 이라크 내 미국 대사관을 보복 공격했으며, UAE에서 이란 미사일 잔해로 1명이 사망했다.",
+        "why_it_matters": "이란 최고지도자를 직접 겨냥한 공격은 중동 질서의 근본을 흔드는 수준의 사건이다. 이란 핵시설 타격이 확인될 경우 핵 비확산 체제 전체에 영향을 미치며, 걸프 지역 전체가 분쟁 지역화되면 세계 에너지 공급의 핵심 동맥이 마비된다.",
+        "what_is_changing": "기존의 제한적 억제 작전에서 정권 수뇌부와 핵 인프라를 동시에 겨냥하는 전략으로 전환됐다. 이란도 걸프 동맹국을 직접 타격하는 방식으로 전선을 확대하며, 국지전 프레임이 붕괴되고 있다.",
+        "connection": "호르무즈 해협 봉쇄와 연동되어 인도·한국·일본 등 원유 의존도 높은 아시아 국가들의 에너지 안보에 직접 충격이 가해지고 있다. 모디 인도 총리와 카니 캐나다 총리가 즉각 자국 정책 대응에 나섰다.",
+        "signal": "미국의 '비핵 최강 폭탄(MOAB)' 투하와 최고지도자 표적 설정은 단순 억제를 넘어 정권 교체 목표로의 전환을 시사하는 초기 신호다.",
+        "what_to_watch": "이란 최고지도자 생사 공식 확인, 이란의 호르무즈 봉쇄 지속 여부, 미 의회의 전쟁 수권 쟁점, 걸프 동맹국의 자체 개입 수위"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "트럼프 행정부가 협상 의사 없음을 선언하고 정권 교체 목표를 노골화하면서, 이란 핵 협상 복원을 원했던 유럽·중국 외교가 선택지를 잃고 있다. 민주당 다수 의회가 1월 3일 출범하면 전쟁 수권 여부가 즉각 쟁점화될 전망이다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "유가가 주말 거래에서 10% 급등하며 에너지 시장에 즉각적 충격을 줬다. 호르무즈를 통과하는 원유의 약 20%가 막힐 경우 글로벌 인플레이션 재점화 리스크가 생긴다."
+        },
+        {
+          "frame": "Technology View",
+          "summary": "미국이 '비핵 최강 폭탄'을 이란 섬 지역에 투하했다는 보도는 정밀 유도 초대형 폭발물의 실전 검증이라는 측면에서 군사기술 전환점이기도 하다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "France24 English",
+          "link": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+          "region": "Middle East"
+        },
+        {
+          "source": "The Hindu (International)",
+          "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+          "region": "India"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+          "region": "US"
+        },
+        {
+          "source": "ABC News Australia",
+          "link": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+          "region": "Australia"
+        }
+      ]
+    },
+    {
+      "headline": "호르무즈 해협이 막히며 세계 에너지 공급망이 벼랑 끝에 섰다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "이란은 미·이스라엘 공습에 대한 보복으로 페르시아만과 오만만 터미널에 유조선 접안을 금지했다. 미국도 호르무즈 해협 통항 지원을 중단했다고 밝혔으며, 유가는 주말 거래에서 10% 가까이 급등했다. 사우디 연합군은 같은 시기 홍해에서 후티 기뢰 26개를 제거했다.",
+        "why_it_matters": "호르무즈 해협은 세계 원유 수송의 약 20%, LNG의 상당 부분이 통과하는 핵심 동맥이다. 봉쇄가 현실화되면 아시아 수입국, 특히 에너지 수입 의존도가 높은 한국·일본·인도에 직격탄이 된다.",
+        "what_is_changing": "2026년까지 간헐적 위협에 그쳤던 호르무즈 봉쇄가 실제 유조선 접안 금지 조치와 미국의 지원 철회로 현실화 단계에 진입했다. 에너지 시장의 '지정학 프리미엄'이 구조적으로 복귀하고 있다.",
+        "connection": "한국 산업부와 일본 경제산업성이 에너지 비축 및 대체 공급망 점검에 착수했다. 인도는 자국 원유·LPG 비축량이 충분하다고 발표하며 시장 안정 메시지를 내놨다.",
+        "signal": "이란의 봉쇄 카드 실행은 단순 협박이 아닌 실질적 에너지 무기화의 첫 번째 실전이라는 점에서 에너지 안보 패러다임 전환의 신호다.",
+        "what_to_watch": "이란의 봉쇄 유지 기간, 아시아 국가별 비축 여력과 대체 공급처 확보 속도, 원유 선물 시장의 추가 급등 여부"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "브렌트유 90달러 돌파 가능성이 제기되며 2024~2025년 안정됐던 글로벌 인플레이션이 재점화될 위험이 커졌다. 에너지 수입 비중이 높은 신흥국 통화가 우선 타격을 받는다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "이란이 봉쇄를 협상 레버리지로 활용하려는 의도가 있지만, 미국이 '협상 의사 없음'을 공개 선언한 상황에서 외교적 출구가 좁아지고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/business/2027/01/02/economy/hormuz-shipping-halts-iran-us-attacks/",
+          "region": "Japan"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Triggers-Widespread-Disruptions-Across-Gulf-Energy-Ports.html",
+          "region": "Energy"
+        },
+        {
+          "source": "Economic Times (India)",
+          "link": "https://economictimes.indiatimes.com/news/international/world-news/us-suspends-hormuz-transit-support-as-iran-conflict-reignites/articleshow/137243054.cms",
+          "region": "India"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+          "region": "US"
+        },
+        {
+          "source": "CoinDesk",
+          "link": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+          "region": "US"
+        }
+      ]
+    },
+    {
+      "headline": "미국이 쿠바 공습에 이어 정권 교체를 공식 목표로 올려놓고 있다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "미국의 하바나 군사시설 공습 이후 트럼프 행정부는 카스트로 형제의 쿠바 퇴진을 공개적으로 언급하고, 쿠바 정권 지지자를 1950년대 반공법으로 처벌하는 방안을 검토하도록 지시했다. 미 정보당국은 쿠바가 드론 프로그램을 확대하고 있다고 의회에 보고했으며, 라울 카스트로는 공개 메시지로 저항 의지를 밝혔다.",
+        "why_it_matters": "미국이 서반구 국가에 직접 군사 행동을 취하고 정권 교체를 목표로 명시한 것은 냉전 이후 수십 년의 외교 관행과 단절되는 사건이다. 라틴아메리카 국가들의 광범위한 반발이 미국의 지역 리더십을 약화시킬 수 있다.",
+        "what_is_changing": "미국 외교의 레드라인이 비군사 수단에서 선제 군사 행동으로 이동하고 있다. 쿠바의 코발트·니켈 광물 자산과 중국과의 연계가 미국 행동의 경제·안보 동기로 동시에 거론된다.",
+        "connection": "베네수엘라 마두로 축출 이후 쿠바 드론 프로그램 강화 보도가 함께 나오며, 미국의 서반구 군사 개입이 연쇄적으로 확대되는 양상이다. 중남미 국가들의 G20 외교 공조 가능성이 높아지고 있다.",
+        "signal": "루비오 국무장관의 오랜 쿠바 정권 교체 목표가 실제 정책으로 구현되고 있다는 점은 서반구 민주주의 질서 재편의 초기 신호다.",
+        "what_to_watch": "쿠바 정권의 내부 결속력, 라틴아메리카 국가들의 연대 수위, 중국의 쿠바 지원 방식 변화"
+      },
+      "perspectives": [
+        {
+          "frame": "Political View",
+          "summary": "JD 밴스 부통령의 침묵은 대외 군사 개입을 둘러싼 트럼프 행정부 내 노선 차이를 드러낸다. 2028년 대선을 겨냥하는 밴스로서는 '전쟁 대통령' 프레임을 원하지 않을 수 있다."
+        },
+        {
+          "frame": "Economic View",
+          "summary": "쿠바의 코발트·니켈 매장량이 광물 안보 맥락에서 주목받으면서, 이번 공습의 동기에 대한 자원 지정학 해석이 부상하고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+          "region": "Europe"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "region": "UK"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/vance-presidential-bid-cuba/",
+          "region": "Japan"
+        },
+        {
+          "source": "OilPrice.com",
+          "link": "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html",
+          "region": "Energy"
+        },
+        {
+          "source": "MercoPress",
+          "link": "https://en.mercopress.com/2027/01/02/maduro-was-set-to-remove-delcy-rodriguez-two-days-after-the-operation-that-ousted-him",
+          "region": "Latin America"
+        }
+      ]
+    },
+    {
+      "headline": "트럼프의 관세 공세가 자동차·구리·반도체까지 확대되며 무역 전쟁이 다층화됐다",
+      "trend_status": "Accelerating",
+      "insight": {
+        "what_happened": "트럼프 행정부는 캐나다산 자동차 관세를 35%로 확정하고, 구리 수입에 15% 관세를 부과하기 시작했으며, 중국산 자동차 판매를 2042년까지 금지하는 법안에 서명했다. 동시에 대중국 반도체 수출 통제 법안은 서명 없이 발효시켜 초당적 기술 봉쇄 기조를 유지했다.",
+        "why_it_matters": "자동차·원자재·반도체라는 세 개의 핵심 산업군에 동시에 관세·수출 통제가 적용되면서 글로벌 공급망 재편이 구조적 속도를 높이고 있다. 캐나다는 무역협정 위반을 주장하며 보복 검토에 들어갔다.",
+        "what_is_changing": "트럼프 1기의 관세가 특정 품목 협박에 그쳤다면, 이번에는 산업군 단위로 법제화·장기화하는 방식으로 진화했다. 중국산 차량의 15년 판매 금지는 단순 관세가 아닌 시장 접근 자체를 차단하는 구조적 조치다.",
+        "connection": "중국 자동차 시장은 전기차 출고량이 전년 대비 20% 이상 줄어든 상황에서 미국 시장마저 막히며 이중 압박에 처했다. 일본의 희토류 자립 노력, 미국의 아시아 동맹 방산 협력 확대와 함께 경제안보 블록화 흐름이 수렴하고 있다.",
+        "signal": "구리 관세 부과는 전기차·배터리·전력망 인프라 원자재까지 봉쇄 대상이 확장됐다는 신호로, 에너지 전환과 산업 정책이 지정학 무기가 되는 흐름의 가속을 보여준다.",
+        "what_to_watch": "캐나다의 대미 보복 조치 내용, USMCA 협정 분쟁 해결 절차 개시 여부, 중국의 자동차 시장 침체와 유럽·동남아 시장 우회 전략"
+      },
+      "perspectives": [
+        {
+          "frame": "Economic View",
+          "summary": "구리 선물이 2025년 7월 이후 최대 급등폭을 기록했다. 관세가 원자재 시장 전반으로 확산되면 제조업 비용 구조가 전방위적으로 흔들린다."
+        },
+        {
+          "frame": "Political View",
+          "summary": "캐나다 카니 총리는 국내 정치적으로 자동차 산업 밀집 지역을 지켜야 하는 압박을 받고 있어, 미국에 협상 레버리지를 내주기 어려운 구도다."
+        },
+        {
+          "frame": "Business View",
+          "summary": "중국산 차량 15년 판매 금지는 미국 딜러·부품 업계에도 공급선 재편 비용을 강요한다. 단기적으로는 국산 차량 가격 인상 압력으로 이어질 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "region": "US"
+        },
+        {
+          "source": "CNBC Top News",
+          "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "region": "US"
+        },
+        {
+          "source": "The Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "region": "Europe"
+        },
+        {
+          "source": "DW English",
+          "link": "https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-all-1573-rdf",
+          "region": "Europe"
+        },
+        {
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/",
+          "region": "Japan"
+        }
+      ]
+    }
+  ]
+}
